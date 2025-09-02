@@ -1,0 +1,10 @@
+# Vẽ biểu đồ phân tán với đường phân chia
+plt.figure(figsize=(10, 7))
+plt.contourf(xx, yy, Z, alpha=0.3, cmap=plt.cm.Paired)
+sns.scatterplot(x=X_2D[:, 0], y=X_2D[:, 1], hue=df['Sentiment'], palette='Set3', edgecolor='k', alpha=0.9)
+plt.title("Biểu đồ phân tán + đường phân chia (SVM, PCA 2D)")
+plt.xlabel("PCA thành phần 1")
+plt.ylabel("PCA thành phần 2")
+plt.legend(title="Cảm xúc")
+plt.tight_layout()
+plt.show()

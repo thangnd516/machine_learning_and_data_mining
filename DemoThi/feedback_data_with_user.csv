@@ -1,0 +1,5001 @@
+User,Feedback,Sentiment
+user_0164,Hỗ trợ khách hàng tuyệt vời,1
+user_0071,Tôi hài lòng với dịch vụ,1
+user_0189,Hỗ trợ khách hàng tuyệt vời,1
+user_0140,Nhanh chóng và chuyên nghiệp,1
+user_0009,Tôi hài lòng với dịch vụ,1
+user_0060,Dịch vụ tệ,0
+user_0144,Hỗ trợ khách hàng tuyệt vời,1
+user_0180,Sản phẩm kém chất lượng,0
+user_0115,Dịch vụ tệ,0
+user_0195,Hỗ trợ không phản hồi,0
+user_0109,Tôi hài lòng với dịch vụ,1
+user_0056,Tôi không hài lòng,0
+user_0027,Sản phẩm rất tốt,1
+user_0092,Không giống mô tả,0
+user_0068,Hỗ trợ không phản hồi,0
+user_0118,Giao hàng chậm,0
+user_0021,Hỗ trợ không phản hồi,0
+user_0159,Tôi không hài lòng,0
+user_0148,Sản phẩm rất tốt,1
+user_0012,Tôi không hài lòng,0
+user_0021,Dịch vụ tệ,0
+user_0098,Hỗ trợ khách hàng tuyệt vời,1
+user_0094,Chất lượng tuyệt vời,1
+user_0054,Hỗ trợ không phản hồi,0
+user_0175,Không giống mô tả,0
+user_0163,Hỗ trợ khách hàng tuyệt vời,1
+user_0063,Nhanh chóng và chuyên nghiệp,1
+user_0070,Hỗ trợ không phản hồi,0
+user_0177,Hỗ trợ không phản hồi,0
+user_0084,Dịch vụ tệ,0
+user_0059,Tôi không hài lòng,0
+user_0103,Tôi hài lòng với dịch vụ,1
+user_0146,Tôi không hài lòng,0
+user_0055,Giao hàng chậm,0
+user_0165,Chất lượng tuyệt vời,1
+user_0036,Rất đáng tiền,1
+user_0138,Rất đáng tiền,1
+user_0110,Giao hàng chậm,0
+user_0093,Tôi hài lòng với dịch vụ,1
+user_0131,Sản phẩm rất tốt,1
+user_0029,Tôi hài lòng với dịch vụ,1
+user_0175,Sản phẩm rất tốt,1
+user_0099,Nhanh chóng và chuyên nghiệp,1
+user_0136,Rất đáng tiền,1
+user_0003,Dịch vụ tệ,0
+user_0175,Tôi không hài lòng,0
+user_0197,Dịch vụ tệ,0
+user_0076,Nhanh chóng và chuyên nghiệp,1
+user_0001,Hỗ trợ không phản hồi,0
+user_0068,Sản phẩm kém chất lượng,0
+user_0130,Hỗ trợ không phản hồi,0
+user_0077,Không giống mô tả,0
+user_0156,Chất lượng tuyệt vời,1
+user_0196,Rất đáng tiền,1
+user_0001,Giao hàng chậm,0
+user_0005,Chất lượng tuyệt vời,1
+user_0079,Tôi hài lòng với dịch vụ,1
+user_0146,Dịch vụ tệ,0
+user_0188,Sản phẩm rất tốt,1
+user_0195,Sản phẩm kém chất lượng,0
+user_0033,Không giống mô tả,0
+user_0043,Rất đáng tiền,1
+user_0109,Không giống mô tả,0
+user_0194,Sản phẩm kém chất lượng,0
+user_0183,Hỗ trợ khách hàng tuyệt vời,1
+user_0167,Rất đáng tiền,1
+user_0116,Tôi hài lòng với dịch vụ,1
+user_0017,Rất đáng tiền,1
+user_0142,Tôi hài lòng với dịch vụ,1
+user_0002,Hỗ trợ khách hàng tuyệt vời,1
+user_0016,Sản phẩm rất tốt,1
+user_0085,Tôi hài lòng với dịch vụ,1
+user_0072,Sản phẩm kém chất lượng,0
+user_0139,Rất đáng tiền,1
+user_0148,Nhanh chóng và chuyên nghiệp,1
+user_0105,Sản phẩm rất tốt,1
+user_0169,Nhanh chóng và chuyên nghiệp,1
+user_0106,Hỗ trợ khách hàng tuyệt vời,1
+user_0014,Hỗ trợ không phản hồi,0
+user_0026,Hỗ trợ khách hàng tuyệt vời,1
+user_0087,Dịch vụ tệ,0
+user_0064,Rất đáng tiền,1
+user_0115,Tôi hài lòng với dịch vụ,1
+user_0072,Sản phẩm rất tốt,1
+user_0114,Không giống mô tả,0
+user_0026,Rất đáng tiền,1
+user_0004,Sản phẩm kém chất lượng,0
+user_0043,Nhanh chóng và chuyên nghiệp,1
+user_0055,Dịch vụ tệ,0
+user_0043,Nhanh chóng và chuyên nghiệp,1
+user_0068,Giao hàng chậm,0
+user_0074,Hỗ trợ khách hàng tuyệt vời,1
+user_0143,Giao hàng chậm,0
+user_0040,Tôi hài lòng với dịch vụ,1
+user_0015,Không giống mô tả,0
+user_0016,Dịch vụ tệ,0
+user_0013,Không giống mô tả,0
+user_0136,Rất đáng tiền,1
+user_0021,Dịch vụ tệ,0
+user_0153,Tôi hài lòng với dịch vụ,1
+user_0104,Rất đáng tiền,1
+user_0064,Dịch vụ tệ,0
+user_0159,Hỗ trợ khách hàng tuyệt vời,1
+user_0150,Tôi không hài lòng,0
+user_0067,Hỗ trợ khách hàng tuyệt vời,1
+user_0081,Nhanh chóng và chuyên nghiệp,1
+user_0034,Tôi không hài lòng,0
+user_0118,Sản phẩm rất tốt,1
+user_0003,Rất đáng tiền,1
+user_0026,Tôi hài lòng với dịch vụ,1
+user_0130,Chất lượng tuyệt vời,1
+user_0018,Tôi không hài lòng,0
+user_0073,Rất đáng tiền,1
+user_0181,Hỗ trợ khách hàng tuyệt vời,1
+user_0136,Rất đáng tiền,1
+user_0077,Dịch vụ tệ,0
+user_0035,Sản phẩm rất tốt,1
+user_0191,Tôi không hài lòng,0
+user_0073,Hỗ trợ không phản hồi,0
+user_0088,Hỗ trợ khách hàng tuyệt vời,1
+user_0068,Tôi không hài lòng,0
+user_0014,Nhanh chóng và chuyên nghiệp,1
+user_0071,Chất lượng tuyệt vời,1
+user_0198,Chất lượng tuyệt vời,1
+user_0042,Không giống mô tả,0
+user_0181,Sản phẩm rất tốt,1
+user_0029,Hỗ trợ khách hàng tuyệt vời,1
+user_0039,Tôi không hài lòng,0
+user_0150,Giao hàng chậm,0
+user_0033,Chất lượng tuyệt vời,1
+user_0011,Sản phẩm kém chất lượng,0
+user_0175,Sản phẩm rất tốt,1
+user_0091,Giao hàng chậm,0
+user_0159,Sản phẩm kém chất lượng,0
+user_0042,Sản phẩm kém chất lượng,0
+user_0106,Hỗ trợ khách hàng tuyệt vời,1
+user_0086,Giao hàng chậm,0
+user_0172,Sản phẩm kém chất lượng,0
+user_0069,Hỗ trợ khách hàng tuyệt vời,1
+user_0028,Sản phẩm rất tốt,1
+user_0121,Nhanh chóng và chuyên nghiệp,1
+user_0090,Tôi hài lòng với dịch vụ,1
+user_0058,Tôi hài lòng với dịch vụ,1
+user_0103,Sản phẩm rất tốt,1
+user_0198,Hỗ trợ khách hàng tuyệt vời,1
+user_0131,Rất đáng tiền,1
+user_0085,Dịch vụ tệ,0
+user_0067,Chất lượng tuyệt vời,1
+user_0010,Nhanh chóng và chuyên nghiệp,1
+user_0089,Tôi không hài lòng,0
+user_0112,Không giống mô tả,0
+user_0030,Rất đáng tiền,1
+user_0049,Hỗ trợ khách hàng tuyệt vời,1
+user_0112,Rất đáng tiền,1
+user_0176,Hỗ trợ không phản hồi,0
+user_0189,Tôi không hài lòng,0
+user_0111,Hỗ trợ khách hàng tuyệt vời,1
+user_0085,Hỗ trợ không phản hồi,0
+user_0032,Tôi không hài lòng,0
+user_0130,Nhanh chóng và chuyên nghiệp,1
+user_0084,Chất lượng tuyệt vời,1
+user_0142,Nhanh chóng và chuyên nghiệp,1
+user_0171,Hỗ trợ không phản hồi,0
+user_0192,Không giống mô tả,0
+user_0146,Rất đáng tiền,1
+user_0001,Tôi hài lòng với dịch vụ,1
+user_0111,Không giống mô tả,0
+user_0168,Nhanh chóng và chuyên nghiệp,1
+user_0114,Không giống mô tả,0
+user_0122,Hỗ trợ không phản hồi,0
+user_0044,Tôi không hài lòng,0
+user_0132,Không giống mô tả,0
+user_0086,Tôi hài lòng với dịch vụ,1
+user_0173,Tôi hài lòng với dịch vụ,1
+user_0038,Tôi hài lòng với dịch vụ,1
+user_0122,Dịch vụ tệ,0
+user_0117,Hỗ trợ khách hàng tuyệt vời,1
+user_0148,Hỗ trợ khách hàng tuyệt vời,1
+user_0099,Tôi hài lòng với dịch vụ,1
+user_0038,Dịch vụ tệ,0
+user_0193,Dịch vụ tệ,0
+user_0200,Tôi hài lòng với dịch vụ,1
+user_0179,Dịch vụ tệ,0
+user_0143,Sản phẩm rất tốt,1
+user_0117,Nhanh chóng và chuyên nghiệp,1
+user_0171,Không giống mô tả,0
+user_0153,Nhanh chóng và chuyên nghiệp,1
+user_0157,Không giống mô tả,0
+user_0110,Không giống mô tả,0
+user_0115,Hỗ trợ không phản hồi,0
+user_0122,Tôi hài lòng với dịch vụ,1
+user_0164,Rất đáng tiền,1
+user_0125,Tôi không hài lòng,0
+user_0113,Chất lượng tuyệt vời,1
+user_0061,Chất lượng tuyệt vời,1
+user_0139,Tôi hài lòng với dịch vụ,1
+user_0060,Tôi hài lòng với dịch vụ,1
+user_0181,Nhanh chóng và chuyên nghiệp,1
+user_0105,Nhanh chóng và chuyên nghiệp,1
+user_0107,Nhanh chóng và chuyên nghiệp,1
+user_0100,Không giống mô tả,0
+user_0179,Rất đáng tiền,1
+user_0098,Chất lượng tuyệt vời,1
+user_0077,Giao hàng chậm,0
+user_0138,Không giống mô tả,0
+user_0155,Giao hàng chậm,0
+user_0057,Nhanh chóng và chuyên nghiệp,1
+user_0008,Hỗ trợ khách hàng tuyệt vời,1
+user_0174,Hỗ trợ không phản hồi,0
+user_0043,Sản phẩm kém chất lượng,0
+user_0160,Giao hàng chậm,0
+user_0152,Dịch vụ tệ,0
+user_0022,Sản phẩm kém chất lượng,0
+user_0119,Chất lượng tuyệt vời,1
+user_0098,Nhanh chóng và chuyên nghiệp,1
+user_0084,Nhanh chóng và chuyên nghiệp,1
+user_0072,Giao hàng chậm,0
+user_0065,Giao hàng chậm,0
+user_0005,Dịch vụ tệ,0
+user_0090,Sản phẩm rất tốt,1
+user_0200,Dịch vụ tệ,0
+user_0194,Tôi hài lòng với dịch vụ,1
+user_0052,Không giống mô tả,0
+user_0040,Nhanh chóng và chuyên nghiệp,1
+user_0172,Tôi hài lòng với dịch vụ,1
+user_0120,Tôi không hài lòng,0
+user_0043,Hỗ trợ không phản hồi,0
+user_0184,Tôi hài lòng với dịch vụ,1
+user_0080,Sản phẩm rất tốt,1
+user_0080,Giao hàng chậm,0
+user_0102,Sản phẩm kém chất lượng,0
+user_0020,Hỗ trợ không phản hồi,0
+user_0063,Chất lượng tuyệt vời,1
+user_0176,Dịch vụ tệ,0
+user_0145,Tôi không hài lòng,0
+user_0137,Chất lượng tuyệt vời,1
+user_0018,Tôi không hài lòng,0
+user_0004,Giao hàng chậm,0
+user_0028,Chất lượng tuyệt vời,1
+user_0163,Giao hàng chậm,0
+user_0182,Tôi hài lòng với dịch vụ,1
+user_0188,Hỗ trợ không phản hồi,0
+user_0070,Không giống mô tả,0
+user_0199,Nhanh chóng và chuyên nghiệp,1
+user_0188,Tôi không hài lòng,0
+user_0063,Dịch vụ tệ,0
+user_0072,Sản phẩm kém chất lượng,0
+user_0193,Rất đáng tiền,1
+user_0172,Sản phẩm rất tốt,1
+user_0127,Sản phẩm kém chất lượng,0
+user_0125,Chất lượng tuyệt vời,1
+user_0088,Rất đáng tiền,1
+user_0180,Không giống mô tả,0
+user_0003,Sản phẩm kém chất lượng,0
+user_0022,Nhanh chóng và chuyên nghiệp,1
+user_0126,Sản phẩm kém chất lượng,0
+user_0177,Hỗ trợ khách hàng tuyệt vời,1
+user_0126,Sản phẩm rất tốt,1
+user_0024,Nhanh chóng và chuyên nghiệp,1
+user_0178,Hỗ trợ khách hàng tuyệt vời,1
+user_0149,Rất đáng tiền,1
+user_0136,Hỗ trợ khách hàng tuyệt vời,1
+user_0141,Hỗ trợ khách hàng tuyệt vời,1
+user_0117,Chất lượng tuyệt vời,1
+user_0060,Tôi hài lòng với dịch vụ,1
+user_0081,Rất đáng tiền,1
+user_0196,Sản phẩm kém chất lượng,0
+user_0056,Tôi không hài lòng,0
+user_0186,Không giống mô tả,0
+user_0153,Sản phẩm rất tốt,1
+user_0050,Chất lượng tuyệt vời,1
+user_0046,Hỗ trợ khách hàng tuyệt vời,1
+user_0137,Sản phẩm rất tốt,1
+user_0014,Hỗ trợ không phản hồi,0
+user_0033,Giao hàng chậm,0
+user_0027,Không giống mô tả,0
+user_0073,Nhanh chóng và chuyên nghiệp,1
+user_0088,Sản phẩm rất tốt,1
+user_0065,Giao hàng chậm,0
+user_0030,Giao hàng chậm,0
+user_0126,Hỗ trợ khách hàng tuyệt vời,1
+user_0176,Tôi hài lòng với dịch vụ,1
+user_0145,Dịch vụ tệ,0
+user_0064,Nhanh chóng và chuyên nghiệp,1
+user_0156,Không giống mô tả,0
+user_0058,Giao hàng chậm,0
+user_0116,Tôi không hài lòng,0
+user_0151,Tôi không hài lòng,0
+user_0146,Không giống mô tả,0
+user_0190,Tôi hài lòng với dịch vụ,1
+user_0161,Hỗ trợ khách hàng tuyệt vời,1
+user_0021,Tôi hài lòng với dịch vụ,1
+user_0142,Sản phẩm rất tốt,1
+user_0105,Rất đáng tiền,1
+user_0121,Tôi hài lòng với dịch vụ,1
+user_0074,Hỗ trợ không phản hồi,0
+user_0117,Tôi hài lòng với dịch vụ,1
+user_0068,Hỗ trợ không phản hồi,0
+user_0151,Sản phẩm kém chất lượng,0
+user_0109,Tôi hài lòng với dịch vụ,1
+user_0166,Chất lượng tuyệt vời,1
+user_0037,Tôi hài lòng với dịch vụ,1
+user_0079,Không giống mô tả,0
+user_0074,Nhanh chóng và chuyên nghiệp,1
+user_0177,Nhanh chóng và chuyên nghiệp,1
+user_0070,Giao hàng chậm,0
+user_0113,Sản phẩm rất tốt,1
+user_0111,Không giống mô tả,0
+user_0065,Tôi hài lòng với dịch vụ,1
+user_0173,Không giống mô tả,0
+user_0151,Hỗ trợ không phản hồi,0
+user_0069,Sản phẩm kém chất lượng,0
+user_0121,Giao hàng chậm,0
+user_0072,Rất đáng tiền,1
+user_0112,Giao hàng chậm,0
+user_0024,Nhanh chóng và chuyên nghiệp,1
+user_0086,Sản phẩm rất tốt,1
+user_0042,Hỗ trợ khách hàng tuyệt vời,1
+user_0127,Nhanh chóng và chuyên nghiệp,1
+user_0195,Giao hàng chậm,0
+user_0023,Chất lượng tuyệt vời,1
+user_0030,Giao hàng chậm,0
+user_0132,Dịch vụ tệ,0
+user_0169,Giao hàng chậm,0
+user_0106,Rất đáng tiền,1
+user_0093,Giao hàng chậm,0
+user_0161,Sản phẩm rất tốt,1
+user_0053,Tôi hài lòng với dịch vụ,1
+user_0074,Hỗ trợ khách hàng tuyệt vời,1
+user_0125,Hỗ trợ khách hàng tuyệt vời,1
+user_0156,Hỗ trợ không phản hồi,0
+user_0041,Sản phẩm rất tốt,1
+user_0142,Tôi hài lòng với dịch vụ,1
+user_0030,Sản phẩm rất tốt,1
+user_0166,Giao hàng chậm,0
+user_0184,Hỗ trợ khách hàng tuyệt vời,1
+user_0070,Nhanh chóng và chuyên nghiệp,1
+user_0121,Rất đáng tiền,1
+user_0038,Rất đáng tiền,1
+user_0131,Sản phẩm kém chất lượng,0
+user_0018,Nhanh chóng và chuyên nghiệp,1
+user_0088,Không giống mô tả,0
+user_0069,Tôi không hài lòng,0
+user_0186,Rất đáng tiền,1
+user_0149,Giao hàng chậm,0
+user_0039,Nhanh chóng và chuyên nghiệp,1
+user_0089,Rất đáng tiền,1
+user_0097,Chất lượng tuyệt vời,1
+user_0049,Sản phẩm kém chất lượng,0
+user_0147,Nhanh chóng và chuyên nghiệp,1
+user_0012,Nhanh chóng và chuyên nghiệp,1
+user_0181,Giao hàng chậm,0
+user_0099,Hỗ trợ không phản hồi,0
+user_0039,Sản phẩm rất tốt,1
+user_0033,Không giống mô tả,0
+user_0085,Giao hàng chậm,0
+user_0026,Giao hàng chậm,0
+user_0004,Giao hàng chậm,0
+user_0168,Dịch vụ tệ,0
+user_0121,Tôi không hài lòng,0
+user_0087,Giao hàng chậm,0
+user_0167,Chất lượng tuyệt vời,1
+user_0173,Giao hàng chậm,0
+user_0082,Giao hàng chậm,0
+user_0139,Sản phẩm rất tốt,1
+user_0061,Tôi không hài lòng,0
+user_0059,Giao hàng chậm,0
+user_0026,Hỗ trợ không phản hồi,0
+user_0026,Hỗ trợ khách hàng tuyệt vời,1
+user_0077,Dịch vụ tệ,0
+user_0084,Tôi không hài lòng,0
+user_0092,Tôi hài lòng với dịch vụ,1
+user_0063,Không giống mô tả,0
+user_0175,Sản phẩm kém chất lượng,0
+user_0045,Nhanh chóng và chuyên nghiệp,1
+user_0159,Giao hàng chậm,0
+user_0150,Nhanh chóng và chuyên nghiệp,1
+user_0164,Chất lượng tuyệt vời,1
+user_0171,Nhanh chóng và chuyên nghiệp,1
+user_0074,Sản phẩm kém chất lượng,0
+user_0019,Chất lượng tuyệt vời,1
+user_0151,Nhanh chóng và chuyên nghiệp,1
+user_0177,Chất lượng tuyệt vời,1
+user_0051,Giao hàng chậm,0
+user_0028,Rất đáng tiền,1
+user_0092,Hỗ trợ không phản hồi,0
+user_0076,Hỗ trợ khách hàng tuyệt vời,1
+user_0102,Rất đáng tiền,1
+user_0176,Dịch vụ tệ,0
+user_0156,Tôi không hài lòng,0
+user_0199,Không giống mô tả,0
+user_0091,Tôi hài lòng với dịch vụ,1
+user_0159,Hỗ trợ khách hàng tuyệt vời,1
+user_0197,Sản phẩm kém chất lượng,0
+user_0161,Hỗ trợ khách hàng tuyệt vời,1
+user_0166,Nhanh chóng và chuyên nghiệp,1
+user_0009,Hỗ trợ không phản hồi,0
+user_0034,Chất lượng tuyệt vời,1
+user_0084,Sản phẩm kém chất lượng,0
+user_0052,Rất đáng tiền,1
+user_0094,Tôi không hài lòng,0
+user_0043,Nhanh chóng và chuyên nghiệp,1
+user_0076,Tôi không hài lòng,0
+user_0030,Sản phẩm rất tốt,1
+user_0037,Sản phẩm kém chất lượng,0
+user_0174,Giao hàng chậm,0
+user_0143,Nhanh chóng và chuyên nghiệp,1
+user_0004,Sản phẩm rất tốt,1
+user_0117,Hỗ trợ khách hàng tuyệt vời,1
+user_0173,Nhanh chóng và chuyên nghiệp,1
+user_0164,Dịch vụ tệ,0
+user_0173,Sản phẩm rất tốt,1
+user_0159,Không giống mô tả,0
+user_0084,Sản phẩm kém chất lượng,0
+user_0166,Nhanh chóng và chuyên nghiệp,1
+user_0180,Nhanh chóng và chuyên nghiệp,1
+user_0030,Sản phẩm rất tốt,1
+user_0078,Dịch vụ tệ,0
+user_0025,Rất đáng tiền,1
+user_0035,Chất lượng tuyệt vời,1
+user_0172,Hỗ trợ không phản hồi,0
+user_0139,Hỗ trợ khách hàng tuyệt vời,1
+user_0187,Nhanh chóng và chuyên nghiệp,1
+user_0168,Nhanh chóng và chuyên nghiệp,1
+user_0158,Chất lượng tuyệt vời,1
+user_0009,Sản phẩm kém chất lượng,0
+user_0114,Tôi hài lòng với dịch vụ,1
+user_0093,Hỗ trợ khách hàng tuyệt vời,1
+user_0095,Hỗ trợ không phản hồi,0
+user_0092,Chất lượng tuyệt vời,1
+user_0049,Giao hàng chậm,0
+user_0024,Hỗ trợ không phản hồi,0
+user_0164,Dịch vụ tệ,0
+user_0013,Sản phẩm kém chất lượng,0
+user_0033,Sản phẩm kém chất lượng,0
+user_0018,Không giống mô tả,0
+user_0054,Sản phẩm kém chất lượng,0
+user_0085,Không giống mô tả,0
+user_0001,Tôi hài lòng với dịch vụ,1
+user_0034,Sản phẩm kém chất lượng,0
+user_0029,Dịch vụ tệ,0
+user_0034,Tôi hài lòng với dịch vụ,1
+user_0151,Tôi hài lòng với dịch vụ,1
+user_0068,Hỗ trợ khách hàng tuyệt vời,1
+user_0108,Hỗ trợ không phản hồi,0
+user_0017,Chất lượng tuyệt vời,1
+user_0132,Giao hàng chậm,0
+user_0129,Rất đáng tiền,1
+user_0012,Hỗ trợ không phản hồi,0
+user_0134,Hỗ trợ khách hàng tuyệt vời,1
+user_0008,Nhanh chóng và chuyên nghiệp,1
+user_0103,Sản phẩm rất tốt,1
+user_0126,Giao hàng chậm,0
+user_0019,Tôi không hài lòng,0
+user_0156,Tôi hài lòng với dịch vụ,1
+user_0071,Không giống mô tả,0
+user_0141,Giao hàng chậm,0
+user_0153,Giao hàng chậm,0
+user_0130,Dịch vụ tệ,0
+user_0180,Hỗ trợ khách hàng tuyệt vời,1
+user_0167,Không giống mô tả,0
+user_0185,Giao hàng chậm,0
+user_0116,Giao hàng chậm,0
+user_0087,Giao hàng chậm,0
+user_0107,Tôi không hài lòng,0
+user_0110,Chất lượng tuyệt vời,1
+user_0096,Hỗ trợ không phản hồi,0
+user_0122,Sản phẩm rất tốt,1
+user_0024,Hỗ trợ khách hàng tuyệt vời,1
+user_0190,Tôi hài lòng với dịch vụ,1
+user_0143,Rất đáng tiền,1
+user_0144,Sản phẩm rất tốt,1
+user_0106,Hỗ trợ khách hàng tuyệt vời,1
+user_0193,Hỗ trợ khách hàng tuyệt vời,1
+user_0014,Không giống mô tả,0
+user_0080,Rất đáng tiền,1
+user_0130,Hỗ trợ khách hàng tuyệt vời,1
+user_0124,Sản phẩm rất tốt,1
+user_0090,Tôi không hài lòng,0
+user_0030,Không giống mô tả,0
+user_0058,Không giống mô tả,0
+user_0197,Không giống mô tả,0
+user_0173,Dịch vụ tệ,0
+user_0156,Hỗ trợ không phản hồi,0
+user_0069,Chất lượng tuyệt vời,1
+user_0180,Tôi không hài lòng,0
+user_0090,Tôi hài lòng với dịch vụ,1
+user_0145,Dịch vụ tệ,0
+user_0037,Dịch vụ tệ,0
+user_0024,Sản phẩm kém chất lượng,0
+user_0097,Chất lượng tuyệt vời,1
+user_0041,Hỗ trợ khách hàng tuyệt vời,1
+user_0084,Không giống mô tả,0
+user_0153,Sản phẩm rất tốt,1
+user_0040,Rất đáng tiền,1
+user_0013,Tôi không hài lòng,0
+user_0114,Giao hàng chậm,0
+user_0156,Chất lượng tuyệt vời,1
+user_0056,Dịch vụ tệ,0
+user_0089,Chất lượng tuyệt vời,1
+user_0174,Giao hàng chậm,0
+user_0135,Dịch vụ tệ,0
+user_0057,Rất đáng tiền,1
+user_0015,Chất lượng tuyệt vời,1
+user_0055,Tôi không hài lòng,0
+user_0075,Sản phẩm rất tốt,1
+user_0128,Sản phẩm kém chất lượng,0
+user_0034,Hỗ trợ khách hàng tuyệt vời,1
+user_0059,Hỗ trợ không phản hồi,0
+user_0091,Hỗ trợ khách hàng tuyệt vời,1
+user_0011,Nhanh chóng và chuyên nghiệp,1
+user_0020,Không giống mô tả,0
+user_0110,Hỗ trợ không phản hồi,0
+user_0164,Sản phẩm rất tốt,1
+user_0104,Chất lượng tuyệt vời,1
+user_0044,Không giống mô tả,0
+user_0118,Tôi không hài lòng,0
+user_0023,Sản phẩm rất tốt,1
+user_0063,Nhanh chóng và chuyên nghiệp,1
+user_0135,Chất lượng tuyệt vời,1
+user_0191,Chất lượng tuyệt vời,1
+user_0200,Rất đáng tiền,1
+user_0163,Rất đáng tiền,1
+user_0050,Tôi không hài lòng,0
+user_0090,Hỗ trợ không phản hồi,0
+user_0038,Tôi hài lòng với dịch vụ,1
+user_0066,Rất đáng tiền,1
+user_0040,Hỗ trợ không phản hồi,0
+user_0020,Hỗ trợ khách hàng tuyệt vời,1
+user_0127,Rất đáng tiền,1
+user_0195,Hỗ trợ không phản hồi,0
+user_0145,Không giống mô tả,0
+user_0083,Hỗ trợ không phản hồi,0
+user_0081,Sản phẩm rất tốt,1
+user_0121,Chất lượng tuyệt vời,1
+user_0071,Tôi không hài lòng,0
+user_0130,Nhanh chóng và chuyên nghiệp,1
+user_0116,Chất lượng tuyệt vời,1
+user_0074,Sản phẩm rất tốt,1
+user_0158,Giao hàng chậm,0
+user_0119,Hỗ trợ không phản hồi,0
+user_0011,Rất đáng tiền,1
+user_0167,Rất đáng tiền,1
+user_0122,Dịch vụ tệ,0
+user_0116,Chất lượng tuyệt vời,1
+user_0183,Hỗ trợ khách hàng tuyệt vời,1
+user_0045,Hỗ trợ khách hàng tuyệt vời,1
+user_0113,Không giống mô tả,0
+user_0134,Tôi không hài lòng,0
+user_0096,Giao hàng chậm,0
+user_0105,Hỗ trợ không phản hồi,0
+user_0154,Hỗ trợ khách hàng tuyệt vời,1
+user_0166,Chất lượng tuyệt vời,1
+user_0025,Giao hàng chậm,0
+user_0073,Hỗ trợ khách hàng tuyệt vời,1
+user_0155,Tôi không hài lòng,0
+user_0021,Sản phẩm kém chất lượng,0
+user_0090,Hỗ trợ khách hàng tuyệt vời,1
+user_0179,Sản phẩm kém chất lượng,0
+user_0153,Dịch vụ tệ,0
+user_0080,Hỗ trợ không phản hồi,0
+user_0085,Hỗ trợ không phản hồi,0
+user_0180,Hỗ trợ không phản hồi,0
+user_0176,Dịch vụ tệ,0
+user_0166,Không giống mô tả,0
+user_0093,Chất lượng tuyệt vời,1
+user_0047,Tôi không hài lòng,0
+user_0197,Tôi hài lòng với dịch vụ,1
+user_0036,Chất lượng tuyệt vời,1
+user_0026,Không giống mô tả,0
+user_0190,Dịch vụ tệ,0
+user_0170,Rất đáng tiền,1
+user_0034,Sản phẩm kém chất lượng,0
+user_0042,Hỗ trợ khách hàng tuyệt vời,1
+user_0198,Sản phẩm kém chất lượng,0
+user_0185,Nhanh chóng và chuyên nghiệp,1
+user_0094,Sản phẩm kém chất lượng,0
+user_0114,Hỗ trợ không phản hồi,0
+user_0115,Tôi hài lòng với dịch vụ,1
+user_0080,Giao hàng chậm,0
+user_0050,Rất đáng tiền,1
+user_0113,Chất lượng tuyệt vời,1
+user_0200,Rất đáng tiền,1
+user_0108,Sản phẩm kém chất lượng,0
+user_0155,Chất lượng tuyệt vời,1
+user_0014,Tôi không hài lòng,0
+user_0142,Hỗ trợ không phản hồi,0
+user_0133,Tôi không hài lòng,0
+user_0022,Tôi không hài lòng,0
+user_0116,Sản phẩm kém chất lượng,0
+user_0112,Tôi hài lòng với dịch vụ,1
+user_0116,Dịch vụ tệ,0
+user_0107,Rất đáng tiền,1
+user_0096,Sản phẩm rất tốt,1
+user_0096,Chất lượng tuyệt vời,1
+user_0026,Hỗ trợ không phản hồi,0
+user_0086,Sản phẩm kém chất lượng,0
+user_0010,Nhanh chóng và chuyên nghiệp,1
+user_0179,Hỗ trợ không phản hồi,0
+user_0121,Sản phẩm rất tốt,1
+user_0021,Tôi hài lòng với dịch vụ,1
+user_0039,Hỗ trợ không phản hồi,0
+user_0156,Dịch vụ tệ,0
+user_0199,Chất lượng tuyệt vời,1
+user_0032,Nhanh chóng và chuyên nghiệp,1
+user_0164,Giao hàng chậm,0
+user_0017,Nhanh chóng và chuyên nghiệp,1
+user_0153,Hỗ trợ không phản hồi,0
+user_0132,Hỗ trợ không phản hồi,0
+user_0037,Sản phẩm rất tốt,1
+user_0158,Rất đáng tiền,1
+user_0107,Hỗ trợ khách hàng tuyệt vời,1
+user_0022,Tôi không hài lòng,0
+user_0018,Không giống mô tả,0
+user_0130,Không giống mô tả,0
+user_0142,Nhanh chóng và chuyên nghiệp,1
+user_0012,Tôi không hài lòng,0
+user_0065,Tôi không hài lòng,0
+user_0018,Hỗ trợ khách hàng tuyệt vời,1
+user_0169,Không giống mô tả,0
+user_0189,Sản phẩm kém chất lượng,0
+user_0012,Chất lượng tuyệt vời,1
+user_0165,Hỗ trợ khách hàng tuyệt vời,1
+user_0119,Giao hàng chậm,0
+user_0162,Tôi hài lòng với dịch vụ,1
+user_0017,Giao hàng chậm,0
+user_0010,Sản phẩm rất tốt,1
+user_0052,Tôi không hài lòng,0
+user_0080,Không giống mô tả,0
+user_0122,Hỗ trợ khách hàng tuyệt vời,1
+user_0049,Sản phẩm rất tốt,1
+user_0168,Sản phẩm rất tốt,1
+user_0095,Nhanh chóng và chuyên nghiệp,1
+user_0191,Nhanh chóng và chuyên nghiệp,1
+user_0087,Giao hàng chậm,0
+user_0178,Rất đáng tiền,1
+user_0069,Hỗ trợ không phản hồi,0
+user_0109,Rất đáng tiền,1
+user_0047,Tôi không hài lòng,0
+user_0027,Hỗ trợ khách hàng tuyệt vời,1
+user_0076,Rất đáng tiền,1
+user_0184,Hỗ trợ khách hàng tuyệt vời,1
+user_0114,Sản phẩm rất tốt,1
+user_0187,Tôi không hài lòng,0
+user_0158,Tôi không hài lòng,0
+user_0164,Dịch vụ tệ,0
+user_0020,Giao hàng chậm,0
+user_0094,Hỗ trợ không phản hồi,0
+user_0174,Sản phẩm rất tốt,1
+user_0037,Hỗ trợ không phản hồi,0
+user_0113,Sản phẩm rất tốt,1
+user_0061,Tôi không hài lòng,0
+user_0093,Rất đáng tiền,1
+user_0009,Hỗ trợ không phản hồi,0
+user_0116,Tôi không hài lòng,0
+user_0114,Không giống mô tả,0
+user_0036,Giao hàng chậm,0
+user_0081,Sản phẩm kém chất lượng,0
+user_0030,Tôi hài lòng với dịch vụ,1
+user_0128,Không giống mô tả,0
+user_0031,Chất lượng tuyệt vời,1
+user_0181,Rất đáng tiền,1
+user_0074,Giao hàng chậm,0
+user_0052,Sản phẩm rất tốt,1
+user_0116,Hỗ trợ khách hàng tuyệt vời,1
+user_0114,Hỗ trợ không phản hồi,0
+user_0082,Hỗ trợ không phản hồi,0
+user_0017,Tôi không hài lòng,0
+user_0077,Hỗ trợ không phản hồi,0
+user_0182,Hỗ trợ không phản hồi,0
+user_0045,Không giống mô tả,0
+user_0058,Tôi hài lòng với dịch vụ,1
+user_0036,Nhanh chóng và chuyên nghiệp,1
+user_0007,Rất đáng tiền,1
+user_0095,Rất đáng tiền,1
+user_0034,Dịch vụ tệ,0
+user_0017,Hỗ trợ khách hàng tuyệt vời,1
+user_0185,Nhanh chóng và chuyên nghiệp,1
+user_0197,Rất đáng tiền,1
+user_0019,Chất lượng tuyệt vời,1
+user_0165,Nhanh chóng và chuyên nghiệp,1
+user_0175,Sản phẩm kém chất lượng,0
+user_0200,Không giống mô tả,0
+user_0047,Sản phẩm kém chất lượng,0
+user_0111,Dịch vụ tệ,0
+user_0032,Tôi không hài lòng,0
+user_0043,Hỗ trợ khách hàng tuyệt vời,1
+user_0058,Rất đáng tiền,1
+user_0073,Tôi không hài lòng,0
+user_0051,Không giống mô tả,0
+user_0071,Chất lượng tuyệt vời,1
+user_0158,Không giống mô tả,0
+user_0165,Rất đáng tiền,1
+user_0040,Rất đáng tiền,1
+user_0185,Tôi không hài lòng,0
+user_0145,Sản phẩm rất tốt,1
+user_0021,Hỗ trợ khách hàng tuyệt vời,1
+user_0198,Hỗ trợ không phản hồi,0
+user_0054,Giao hàng chậm,0
+user_0159,Giao hàng chậm,0
+user_0161,Hỗ trợ không phản hồi,0
+user_0078,Hỗ trợ khách hàng tuyệt vời,1
+user_0104,Sản phẩm rất tốt,1
+user_0177,Nhanh chóng và chuyên nghiệp,1
+user_0107,Tôi hài lòng với dịch vụ,1
+user_0088,Tôi không hài lòng,0
+user_0184,Chất lượng tuyệt vời,1
+user_0103,Chất lượng tuyệt vời,1
+user_0132,Tôi không hài lòng,0
+user_0062,Chất lượng tuyệt vời,1
+user_0116,Sản phẩm rất tốt,1
+user_0013,Nhanh chóng và chuyên nghiệp,1
+user_0158,Tôi hài lòng với dịch vụ,1
+user_0084,Hỗ trợ không phản hồi,0
+user_0081,Tôi hài lòng với dịch vụ,1
+user_0128,Giao hàng chậm,0
+user_0128,Giao hàng chậm,0
+user_0006,Nhanh chóng và chuyên nghiệp,1
+user_0130,Tôi hài lòng với dịch vụ,1
+user_0056,Dịch vụ tệ,0
+user_0013,Rất đáng tiền,1
+user_0168,Tôi không hài lòng,0
+user_0138,Sản phẩm rất tốt,1
+user_0111,Chất lượng tuyệt vời,1
+user_0187,Nhanh chóng và chuyên nghiệp,1
+user_0094,Sản phẩm rất tốt,1
+user_0146,Tôi không hài lòng,0
+user_0142,Nhanh chóng và chuyên nghiệp,1
+user_0130,Rất đáng tiền,1
+user_0072,Không giống mô tả,0
+user_0175,Sản phẩm kém chất lượng,0
+user_0025,Chất lượng tuyệt vời,1
+user_0143,Sản phẩm kém chất lượng,0
+user_0051,Giao hàng chậm,0
+user_0129,Sản phẩm rất tốt,1
+user_0036,Giao hàng chậm,0
+user_0133,Rất đáng tiền,1
+user_0132,Rất đáng tiền,1
+user_0082,Rất đáng tiền,1
+user_0190,Không giống mô tả,0
+user_0087,Không giống mô tả,0
+user_0137,Rất đáng tiền,1
+user_0077,Sản phẩm rất tốt,1
+user_0095,Sản phẩm rất tốt,1
+user_0107,Hỗ trợ không phản hồi,0
+user_0177,Không giống mô tả,0
+user_0122,Hỗ trợ khách hàng tuyệt vời,1
+user_0199,Sản phẩm kém chất lượng,0
+user_0185,Nhanh chóng và chuyên nghiệp,1
+user_0044,Hỗ trợ không phản hồi,0
+user_0159,Giao hàng chậm,0
+user_0038,Sản phẩm kém chất lượng,0
+user_0009,Hỗ trợ không phản hồi,0
+user_0029,Nhanh chóng và chuyên nghiệp,1
+user_0081,Nhanh chóng và chuyên nghiệp,1
+user_0177,Rất đáng tiền,1
+user_0199,Giao hàng chậm,0
+user_0189,Hỗ trợ không phản hồi,0
+user_0036,Không giống mô tả,0
+user_0084,Giao hàng chậm,0
+user_0135,Tôi hài lòng với dịch vụ,1
+user_0118,Tôi không hài lòng,0
+user_0140,Hỗ trợ khách hàng tuyệt vời,1
+user_0175,Hỗ trợ không phản hồi,0
+user_0068,Sản phẩm kém chất lượng,0
+user_0064,Chất lượng tuyệt vời,1
+user_0058,Tôi không hài lòng,0
+user_0198,Tôi hài lòng với dịch vụ,1
+user_0177,Tôi không hài lòng,0
+user_0123,Hỗ trợ khách hàng tuyệt vời,1
+user_0071,Rất đáng tiền,1
+user_0174,Giao hàng chậm,0
+user_0089,Sản phẩm kém chất lượng,0
+user_0075,Hỗ trợ khách hàng tuyệt vời,1
+user_0021,Nhanh chóng và chuyên nghiệp,1
+user_0168,Nhanh chóng và chuyên nghiệp,1
+user_0055,Rất đáng tiền,1
+user_0070,Hỗ trợ không phản hồi,0
+user_0070,Rất đáng tiền,1
+user_0190,Sản phẩm kém chất lượng,0
+user_0013,Không giống mô tả,0
+user_0058,Dịch vụ tệ,0
+user_0026,Hỗ trợ khách hàng tuyệt vời,1
+user_0121,Tôi hài lòng với dịch vụ,1
+user_0002,Sản phẩm kém chất lượng,0
+user_0105,Giao hàng chậm,0
+user_0123,Tôi không hài lòng,0
+user_0083,Sản phẩm rất tốt,1
+user_0197,Rất đáng tiền,1
+user_0060,Hỗ trợ không phản hồi,0
+user_0010,Sản phẩm kém chất lượng,0
+user_0107,Sản phẩm kém chất lượng,0
+user_0010,Giao hàng chậm,0
+user_0127,Hỗ trợ khách hàng tuyệt vời,1
+user_0075,Dịch vụ tệ,0
+user_0077,Dịch vụ tệ,0
+user_0086,Hỗ trợ khách hàng tuyệt vời,1
+user_0140,Sản phẩm kém chất lượng,0
+user_0130,Tôi hài lòng với dịch vụ,1
+user_0029,Hỗ trợ khách hàng tuyệt vời,1
+user_0118,Hỗ trợ không phản hồi,0
+user_0048,Chất lượng tuyệt vời,1
+user_0076,Sản phẩm kém chất lượng,0
+user_0045,Hỗ trợ không phản hồi,0
+user_0104,Không giống mô tả,0
+user_0084,Hỗ trợ khách hàng tuyệt vời,1
+user_0025,Tôi hài lòng với dịch vụ,1
+user_0123,Tôi hài lòng với dịch vụ,1
+user_0002,Tôi hài lòng với dịch vụ,1
+user_0115,Tôi không hài lòng,0
+user_0078,Không giống mô tả,0
+user_0003,Chất lượng tuyệt vời,1
+user_0178,Hỗ trợ khách hàng tuyệt vời,1
+user_0031,Tôi hài lòng với dịch vụ,1
+user_0104,Hỗ trợ không phản hồi,0
+user_0198,Sản phẩm rất tốt,1
+user_0164,Tôi không hài lòng,0
+user_0095,Sản phẩm kém chất lượng,0
+user_0035,Nhanh chóng và chuyên nghiệp,1
+user_0192,Tôi không hài lòng,0
+user_0107,Giao hàng chậm,0
+user_0194,Hỗ trợ không phản hồi,0
+user_0056,Hỗ trợ không phản hồi,0
+user_0194,Dịch vụ tệ,0
+user_0135,Hỗ trợ khách hàng tuyệt vời,1
+user_0093,Rất đáng tiền,1
+user_0029,Rất đáng tiền,1
+user_0130,Rất đáng tiền,1
+user_0039,Rất đáng tiền,1
+user_0114,Tôi hài lòng với dịch vụ,1
+user_0184,Dịch vụ tệ,0
+user_0131,Sản phẩm rất tốt,1
+user_0117,Nhanh chóng và chuyên nghiệp,1
+user_0117,Không giống mô tả,0
+user_0119,Tôi không hài lòng,0
+user_0186,Chất lượng tuyệt vời,1
+user_0001,Không giống mô tả,0
+user_0019,Chất lượng tuyệt vời,1
+user_0180,Sản phẩm rất tốt,1
+user_0018,Giao hàng chậm,0
+user_0009,Tôi hài lòng với dịch vụ,1
+user_0197,Hỗ trợ khách hàng tuyệt vời,1
+user_0187,Giao hàng chậm,0
+user_0096,Giao hàng chậm,0
+user_0115,Giao hàng chậm,0
+user_0097,Hỗ trợ khách hàng tuyệt vời,1
+user_0139,Chất lượng tuyệt vời,1
+user_0031,Rất đáng tiền,1
+user_0101,Hỗ trợ không phản hồi,0
+user_0058,Dịch vụ tệ,0
+user_0077,Hỗ trợ khách hàng tuyệt vời,1
+user_0140,Nhanh chóng và chuyên nghiệp,1
+user_0059,Chất lượng tuyệt vời,1
+user_0040,Hỗ trợ khách hàng tuyệt vời,1
+user_0196,Hỗ trợ khách hàng tuyệt vời,1
+user_0108,Dịch vụ tệ,0
+user_0062,Sản phẩm rất tốt,1
+user_0153,Rất đáng tiền,1
+user_0173,Dịch vụ tệ,0
+user_0063,Giao hàng chậm,0
+user_0113,Tôi hài lòng với dịch vụ,1
+user_0194,Dịch vụ tệ,0
+user_0036,Tôi không hài lòng,0
+user_0060,Hỗ trợ không phản hồi,0
+user_0148,Rất đáng tiền,1
+user_0198,Tôi không hài lòng,0
+user_0061,Tôi hài lòng với dịch vụ,1
+user_0170,Giao hàng chậm,0
+user_0077,Rất đáng tiền,1
+user_0152,Sản phẩm kém chất lượng,0
+user_0161,Không giống mô tả,0
+user_0127,Chất lượng tuyệt vời,1
+user_0165,Không giống mô tả,0
+user_0082,Giao hàng chậm,0
+user_0039,Tôi hài lòng với dịch vụ,1
+user_0194,Sản phẩm kém chất lượng,0
+user_0058,Hỗ trợ khách hàng tuyệt vời,1
+user_0037,Dịch vụ tệ,0
+user_0144,Nhanh chóng và chuyên nghiệp,1
+user_0143,Giao hàng chậm,0
+user_0063,Chất lượng tuyệt vời,1
+user_0166,Nhanh chóng và chuyên nghiệp,1
+user_0095,Hỗ trợ khách hàng tuyệt vời,1
+user_0049,Nhanh chóng và chuyên nghiệp,1
+user_0173,Dịch vụ tệ,0
+user_0019,Rất đáng tiền,1
+user_0186,Sản phẩm kém chất lượng,0
+user_0123,Chất lượng tuyệt vời,1
+user_0078,Dịch vụ tệ,0
+user_0055,Hỗ trợ không phản hồi,0
+user_0031,Giao hàng chậm,0
+user_0063,Hỗ trợ không phản hồi,0
+user_0053,Tôi hài lòng với dịch vụ,1
+user_0142,Chất lượng tuyệt vời,1
+user_0098,Hỗ trợ khách hàng tuyệt vời,1
+user_0092,Chất lượng tuyệt vời,1
+user_0132,Giao hàng chậm,0
+user_0026,Hỗ trợ không phản hồi,0
+user_0121,Tôi không hài lòng,0
+user_0053,Nhanh chóng và chuyên nghiệp,1
+user_0012,Sản phẩm kém chất lượng,0
+user_0190,Chất lượng tuyệt vời,1
+user_0142,Không giống mô tả,0
+user_0185,Tôi hài lòng với dịch vụ,1
+user_0051,Nhanh chóng và chuyên nghiệp,1
+user_0146,Giao hàng chậm,0
+user_0141,Hỗ trợ không phản hồi,0
+user_0087,Nhanh chóng và chuyên nghiệp,1
+user_0186,Giao hàng chậm,0
+user_0118,Chất lượng tuyệt vời,1
+user_0044,Rất đáng tiền,1
+user_0126,Rất đáng tiền,1
+user_0165,Không giống mô tả,0
+user_0009,Dịch vụ tệ,0
+user_0172,Sản phẩm rất tốt,1
+user_0106,Hỗ trợ khách hàng tuyệt vời,1
+user_0060,Tôi hài lòng với dịch vụ,1
+user_0003,Nhanh chóng và chuyên nghiệp,1
+user_0096,Hỗ trợ khách hàng tuyệt vời,1
+user_0171,Giao hàng chậm,0
+user_0169,Sản phẩm rất tốt,1
+user_0137,Dịch vụ tệ,0
+user_0005,Tôi không hài lòng,0
+user_0138,Dịch vụ tệ,0
+user_0129,Hỗ trợ không phản hồi,0
+user_0111,Sản phẩm kém chất lượng,0
+user_0028,Không giống mô tả,0
+user_0039,Rất đáng tiền,1
+user_0135,Chất lượng tuyệt vời,1
+user_0069,Dịch vụ tệ,0
+user_0096,Giao hàng chậm,0
+user_0145,Hỗ trợ khách hàng tuyệt vời,1
+user_0058,Sản phẩm rất tốt,1
+user_0168,Hỗ trợ không phản hồi,0
+user_0195,Nhanh chóng và chuyên nghiệp,1
+user_0098,Nhanh chóng và chuyên nghiệp,1
+user_0015,Hỗ trợ không phản hồi,0
+user_0044,Nhanh chóng và chuyên nghiệp,1
+user_0166,Không giống mô tả,0
+user_0025,Dịch vụ tệ,0
+user_0059,Hỗ trợ khách hàng tuyệt vời,1
+user_0146,Sản phẩm rất tốt,1
+user_0020,Tôi không hài lòng,0
+user_0140,Dịch vụ tệ,0
+user_0046,Tôi không hài lòng,0
+user_0005,Không giống mô tả,0
+user_0037,Hỗ trợ không phản hồi,0
+user_0102,Tôi không hài lòng,0
+user_0042,Không giống mô tả,0
+user_0100,Không giống mô tả,0
+user_0085,Hỗ trợ khách hàng tuyệt vời,1
+user_0036,Hỗ trợ không phản hồi,0
+user_0186,Hỗ trợ khách hàng tuyệt vời,1
+user_0089,Nhanh chóng và chuyên nghiệp,1
+user_0060,Tôi không hài lòng,0
+user_0155,Không giống mô tả,0
+user_0102,Tôi không hài lòng,0
+user_0008,Giao hàng chậm,0
+user_0126,Rất đáng tiền,1
+user_0097,Hỗ trợ khách hàng tuyệt vời,1
+user_0150,Dịch vụ tệ,0
+user_0198,Sản phẩm kém chất lượng,0
+user_0183,Chất lượng tuyệt vời,1
+user_0040,Hỗ trợ khách hàng tuyệt vời,1
+user_0040,Tôi không hài lòng,0
+user_0093,Sản phẩm rất tốt,1
+user_0079,Chất lượng tuyệt vời,1
+user_0027,Tôi hài lòng với dịch vụ,1
+user_0111,Rất đáng tiền,1
+user_0132,Sản phẩm rất tốt,1
+user_0023,Sản phẩm rất tốt,1
+user_0153,Tôi không hài lòng,0
+user_0099,Nhanh chóng và chuyên nghiệp,1
+user_0100,Hỗ trợ không phản hồi,0
+user_0144,Sản phẩm kém chất lượng,0
+user_0147,Hỗ trợ không phản hồi,0
+user_0098,Chất lượng tuyệt vời,1
+user_0078,Tôi hài lòng với dịch vụ,1
+user_0017,Chất lượng tuyệt vời,1
+user_0108,Sản phẩm rất tốt,1
+user_0093,Tôi hài lòng với dịch vụ,1
+user_0185,Không giống mô tả,0
+user_0158,Sản phẩm rất tốt,1
+user_0035,Nhanh chóng và chuyên nghiệp,1
+user_0086,Giao hàng chậm,0
+user_0085,Nhanh chóng và chuyên nghiệp,1
+user_0167,Sản phẩm kém chất lượng,0
+user_0077,Hỗ trợ khách hàng tuyệt vời,1
+user_0052,Tôi hài lòng với dịch vụ,1
+user_0102,Tôi không hài lòng,0
+user_0189,Giao hàng chậm,0
+user_0148,Tôi không hài lòng,0
+user_0097,Nhanh chóng và chuyên nghiệp,1
+user_0094,Rất đáng tiền,1
+user_0052,Không giống mô tả,0
+user_0047,Không giống mô tả,0
+user_0007,Giao hàng chậm,0
+user_0182,Chất lượng tuyệt vời,1
+user_0178,Nhanh chóng và chuyên nghiệp,1
+user_0173,Hỗ trợ khách hàng tuyệt vời,1
+user_0078,Hỗ trợ khách hàng tuyệt vời,1
+user_0040,Giao hàng chậm,0
+user_0019,Rất đáng tiền,1
+user_0123,Không giống mô tả,0
+user_0130,Hỗ trợ không phản hồi,0
+user_0108,Tôi không hài lòng,0
+user_0180,Không giống mô tả,0
+user_0153,Dịch vụ tệ,0
+user_0028,Hỗ trợ không phản hồi,0
+user_0171,Hỗ trợ khách hàng tuyệt vời,1
+user_0157,Hỗ trợ khách hàng tuyệt vời,1
+user_0174,Tôi không hài lòng,0
+user_0111,Sản phẩm rất tốt,1
+user_0067,Hỗ trợ khách hàng tuyệt vời,1
+user_0133,Hỗ trợ không phản hồi,0
+user_0148,Chất lượng tuyệt vời,1
+user_0101,Hỗ trợ khách hàng tuyệt vời,1
+user_0151,Sản phẩm kém chất lượng,0
+user_0089,Giao hàng chậm,0
+user_0027,Sản phẩm rất tốt,1
+user_0030,Hỗ trợ không phản hồi,0
+user_0037,Chất lượng tuyệt vời,1
+user_0117,Không giống mô tả,0
+user_0124,Sản phẩm rất tốt,1
+user_0113,Giao hàng chậm,0
+user_0082,Sản phẩm rất tốt,1
+user_0182,Chất lượng tuyệt vời,1
+user_0166,Tôi hài lòng với dịch vụ,1
+user_0190,Tôi hài lòng với dịch vụ,1
+user_0142,Rất đáng tiền,1
+user_0110,Sản phẩm kém chất lượng,0
+user_0104,Sản phẩm kém chất lượng,0
+user_0164,Giao hàng chậm,0
+user_0008,Sản phẩm kém chất lượng,0
+user_0116,Giao hàng chậm,0
+user_0002,Sản phẩm kém chất lượng,0
+user_0072,Dịch vụ tệ,0
+user_0148,Rất đáng tiền,1
+user_0048,Tôi hài lòng với dịch vụ,1
+user_0118,Hỗ trợ khách hàng tuyệt vời,1
+user_0126,Hỗ trợ không phản hồi,0
+user_0081,Không giống mô tả,0
+user_0101,Tôi không hài lòng,0
+user_0091,Không giống mô tả,0
+user_0045,Hỗ trợ không phản hồi,0
+user_0077,Không giống mô tả,0
+user_0022,Tôi không hài lòng,0
+user_0031,Sản phẩm rất tốt,1
+user_0047,Tôi hài lòng với dịch vụ,1
+user_0131,Rất đáng tiền,1
+user_0036,Giao hàng chậm,0
+user_0048,Rất đáng tiền,1
+user_0178,Sản phẩm kém chất lượng,0
+user_0143,Chất lượng tuyệt vời,1
+user_0036,Nhanh chóng và chuyên nghiệp,1
+user_0159,Chất lượng tuyệt vời,1
+user_0003,Tôi hài lòng với dịch vụ,1
+user_0099,Không giống mô tả,0
+user_0168,Hỗ trợ khách hàng tuyệt vời,1
+user_0126,Nhanh chóng và chuyên nghiệp,1
+user_0126,Rất đáng tiền,1
+user_0008,Sản phẩm kém chất lượng,0
+user_0075,Tôi hài lòng với dịch vụ,1
+user_0138,Nhanh chóng và chuyên nghiệp,1
+user_0145,Giao hàng chậm,0
+user_0141,Không giống mô tả,0
+user_0030,Rất đáng tiền,1
+user_0094,Dịch vụ tệ,0
+user_0195,Không giống mô tả,0
+user_0056,Dịch vụ tệ,0
+user_0189,Sản phẩm kém chất lượng,0
+user_0077,Dịch vụ tệ,0
+user_0116,Sản phẩm rất tốt,1
+user_0113,Dịch vụ tệ,0
+user_0199,Sản phẩm kém chất lượng,0
+user_0189,Tôi không hài lòng,0
+user_0182,Giao hàng chậm,0
+user_0043,Sản phẩm kém chất lượng,0
+user_0053,Không giống mô tả,0
+user_0090,Không giống mô tả,0
+user_0138,Hỗ trợ khách hàng tuyệt vời,1
+user_0075,Chất lượng tuyệt vời,1
+user_0132,Hỗ trợ không phản hồi,0
+user_0025,Nhanh chóng và chuyên nghiệp,1
+user_0016,Hỗ trợ không phản hồi,0
+user_0033,Sản phẩm kém chất lượng,0
+user_0064,Chất lượng tuyệt vời,1
+user_0064,Hỗ trợ không phản hồi,0
+user_0101,Rất đáng tiền,1
+user_0162,Nhanh chóng và chuyên nghiệp,1
+user_0097,Hỗ trợ khách hàng tuyệt vời,1
+user_0197,Rất đáng tiền,1
+user_0192,Chất lượng tuyệt vời,1
+user_0117,Tôi không hài lòng,0
+user_0149,Hỗ trợ khách hàng tuyệt vời,1
+user_0024,Giao hàng chậm,0
+user_0163,Tôi không hài lòng,0
+user_0017,Giao hàng chậm,0
+user_0056,Sản phẩm kém chất lượng,0
+user_0127,Chất lượng tuyệt vời,1
+user_0087,Sản phẩm kém chất lượng,0
+user_0145,Tôi không hài lòng,0
+user_0175,Dịch vụ tệ,0
+user_0026,Giao hàng chậm,0
+user_0005,Tôi hài lòng với dịch vụ,1
+user_0113,Nhanh chóng và chuyên nghiệp,1
+user_0052,Sản phẩm kém chất lượng,0
+user_0167,Chất lượng tuyệt vời,1
+user_0024,Tôi không hài lòng,0
+user_0022,Hỗ trợ khách hàng tuyệt vời,1
+user_0043,Hỗ trợ khách hàng tuyệt vời,1
+user_0079,Sản phẩm kém chất lượng,0
+user_0110,Hỗ trợ không phản hồi,0
+user_0025,Nhanh chóng và chuyên nghiệp,1
+user_0020,Tôi hài lòng với dịch vụ,1
+user_0133,Dịch vụ tệ,0
+user_0003,Dịch vụ tệ,0
+user_0109,Giao hàng chậm,0
+user_0019,Sản phẩm rất tốt,1
+user_0188,Dịch vụ tệ,0
+user_0081,Chất lượng tuyệt vời,1
+user_0036,Tôi hài lòng với dịch vụ,1
+user_0165,Sản phẩm kém chất lượng,0
+user_0018,Dịch vụ tệ,0
+user_0157,Giao hàng chậm,0
+user_0090,Hỗ trợ không phản hồi,0
+user_0192,Nhanh chóng và chuyên nghiệp,1
+user_0158,Sản phẩm kém chất lượng,0
+user_0023,Sản phẩm kém chất lượng,0
+user_0193,Hỗ trợ khách hàng tuyệt vời,1
+user_0099,Nhanh chóng và chuyên nghiệp,1
+user_0081,Sản phẩm kém chất lượng,0
+user_0071,Sản phẩm kém chất lượng,0
+user_0142,Hỗ trợ không phản hồi,0
+user_0156,Hỗ trợ khách hàng tuyệt vời,1
+user_0007,Hỗ trợ không phản hồi,0
+user_0078,Rất đáng tiền,1
+user_0131,Nhanh chóng và chuyên nghiệp,1
+user_0076,Sản phẩm kém chất lượng,0
+user_0127,Tôi hài lòng với dịch vụ,1
+user_0128,Dịch vụ tệ,0
+user_0136,Dịch vụ tệ,0
+user_0093,Sản phẩm kém chất lượng,0
+user_0100,Không giống mô tả,0
+user_0108,Hỗ trợ khách hàng tuyệt vời,1
+user_0045,Dịch vụ tệ,0
+user_0005,Dịch vụ tệ,0
+user_0068,Sản phẩm rất tốt,1
+user_0102,Hỗ trợ không phản hồi,0
+user_0183,Giao hàng chậm,0
+user_0109,Dịch vụ tệ,0
+user_0164,Không giống mô tả,0
+user_0040,Chất lượng tuyệt vời,1
+user_0021,Sản phẩm kém chất lượng,0
+user_0040,Giao hàng chậm,0
+user_0151,Hỗ trợ không phản hồi,0
+user_0175,Tôi không hài lòng,0
+user_0179,Tôi hài lòng với dịch vụ,1
+user_0015,Nhanh chóng và chuyên nghiệp,1
+user_0030,Rất đáng tiền,1
+user_0015,Hỗ trợ khách hàng tuyệt vời,1
+user_0169,Dịch vụ tệ,0
+user_0004,Hỗ trợ không phản hồi,0
+user_0003,Chất lượng tuyệt vời,1
+user_0134,Hỗ trợ không phản hồi,0
+user_0067,Tôi hài lòng với dịch vụ,1
+user_0192,Tôi không hài lòng,0
+user_0188,Dịch vụ tệ,0
+user_0086,Tôi không hài lòng,0
+user_0135,Hỗ trợ khách hàng tuyệt vời,1
+user_0148,Giao hàng chậm,0
+user_0117,Dịch vụ tệ,0
+user_0128,Sản phẩm kém chất lượng,0
+user_0095,Sản phẩm rất tốt,1
+user_0147,Dịch vụ tệ,0
+user_0059,Dịch vụ tệ,0
+user_0012,Dịch vụ tệ,0
+user_0063,Chất lượng tuyệt vời,1
+user_0099,Sản phẩm kém chất lượng,0
+user_0010,Hỗ trợ không phản hồi,0
+user_0190,Sản phẩm kém chất lượng,0
+user_0083,Hỗ trợ khách hàng tuyệt vời,1
+user_0082,Sản phẩm rất tốt,1
+user_0147,Rất đáng tiền,1
+user_0173,Sản phẩm kém chất lượng,0
+user_0058,Dịch vụ tệ,0
+user_0103,Nhanh chóng và chuyên nghiệp,1
+user_0073,Tôi không hài lòng,0
+user_0084,Nhanh chóng và chuyên nghiệp,1
+user_0003,Chất lượng tuyệt vời,1
+user_0145,Hỗ trợ không phản hồi,0
+user_0160,Chất lượng tuyệt vời,1
+user_0152,Sản phẩm kém chất lượng,0
+user_0188,Sản phẩm kém chất lượng,0
+user_0039,Nhanh chóng và chuyên nghiệp,1
+user_0007,Chất lượng tuyệt vời,1
+user_0163,Dịch vụ tệ,0
+user_0086,Hỗ trợ khách hàng tuyệt vời,1
+user_0097,Hỗ trợ không phản hồi,0
+user_0079,Rất đáng tiền,1
+user_0061,Sản phẩm rất tốt,1
+user_0037,Dịch vụ tệ,0
+user_0012,Không giống mô tả,0
+user_0106,Tôi không hài lòng,0
+user_0118,Dịch vụ tệ,0
+user_0149,Tôi hài lòng với dịch vụ,1
+user_0164,Dịch vụ tệ,0
+user_0152,Giao hàng chậm,0
+user_0170,Sản phẩm kém chất lượng,0
+user_0075,Chất lượng tuyệt vời,1
+user_0101,Hỗ trợ không phản hồi,0
+user_0084,Chất lượng tuyệt vời,1
+user_0060,Tôi hài lòng với dịch vụ,1
+user_0035,Không giống mô tả,0
+user_0028,Tôi hài lòng với dịch vụ,1
+user_0116,Nhanh chóng và chuyên nghiệp,1
+user_0031,Sản phẩm kém chất lượng,0
+user_0116,Chất lượng tuyệt vời,1
+user_0031,Hỗ trợ khách hàng tuyệt vời,1
+user_0078,Hỗ trợ không phản hồi,0
+user_0155,Chất lượng tuyệt vời,1
+user_0038,Tôi hài lòng với dịch vụ,1
+user_0092,Sản phẩm rất tốt,1
+user_0174,Tôi hài lòng với dịch vụ,1
+user_0008,Giao hàng chậm,0
+user_0143,Sản phẩm kém chất lượng,0
+user_0025,Tôi hài lòng với dịch vụ,1
+user_0032,Tôi hài lòng với dịch vụ,1
+user_0034,Nhanh chóng và chuyên nghiệp,1
+user_0096,Hỗ trợ không phản hồi,0
+user_0022,Tôi không hài lòng,0
+user_0020,Sản phẩm rất tốt,1
+user_0051,Giao hàng chậm,0
+user_0033,Chất lượng tuyệt vời,1
+user_0032,Nhanh chóng và chuyên nghiệp,1
+user_0013,Rất đáng tiền,1
+user_0111,Giao hàng chậm,0
+user_0128,Hỗ trợ khách hàng tuyệt vời,1
+user_0110,Tôi hài lòng với dịch vụ,1
+user_0048,Nhanh chóng và chuyên nghiệp,1
+user_0039,Rất đáng tiền,1
+user_0158,Chất lượng tuyệt vời,1
+user_0128,Rất đáng tiền,1
+user_0123,Chất lượng tuyệt vời,1
+user_0099,Tôi hài lòng với dịch vụ,1
+user_0165,Không giống mô tả,0
+user_0064,Không giống mô tả,0
+user_0005,Hỗ trợ không phản hồi,0
+user_0092,Nhanh chóng và chuyên nghiệp,1
+user_0089,Không giống mô tả,0
+user_0083,Tôi hài lòng với dịch vụ,1
+user_0007,Tôi hài lòng với dịch vụ,1
+user_0008,Tôi không hài lòng,0
+user_0015,Giao hàng chậm,0
+user_0136,Rất đáng tiền,1
+user_0060,Dịch vụ tệ,0
+user_0064,Tôi không hài lòng,0
+user_0137,Hỗ trợ không phản hồi,0
+user_0015,Sản phẩm kém chất lượng,0
+user_0148,Giao hàng chậm,0
+user_0091,Sản phẩm kém chất lượng,0
+user_0046,Chất lượng tuyệt vời,1
+user_0189,Không giống mô tả,0
+user_0008,Tôi không hài lòng,0
+user_0146,Không giống mô tả,0
+user_0049,Giao hàng chậm,0
+user_0139,Nhanh chóng và chuyên nghiệp,1
+user_0010,Tôi hài lòng với dịch vụ,1
+user_0155,Rất đáng tiền,1
+user_0123,Rất đáng tiền,1
+user_0052,Tôi không hài lòng,0
+user_0184,Chất lượng tuyệt vời,1
+user_0016,Rất đáng tiền,1
+user_0181,Dịch vụ tệ,0
+user_0135,Dịch vụ tệ,0
+user_0096,Hỗ trợ không phản hồi,0
+user_0102,Tôi không hài lòng,0
+user_0078,Tôi hài lòng với dịch vụ,1
+user_0188,Hỗ trợ không phản hồi,0
+user_0125,Sản phẩm kém chất lượng,0
+user_0182,Hỗ trợ không phản hồi,0
+user_0158,Sản phẩm kém chất lượng,0
+user_0171,Sản phẩm kém chất lượng,0
+user_0097,Hỗ trợ khách hàng tuyệt vời,1
+user_0076,Hỗ trợ khách hàng tuyệt vời,1
+user_0001,Không giống mô tả,0
+user_0101,Không giống mô tả,0
+user_0009,Chất lượng tuyệt vời,1
+user_0157,Rất đáng tiền,1
+user_0027,Sản phẩm kém chất lượng,0
+user_0085,Sản phẩm kém chất lượng,0
+user_0089,Sản phẩm kém chất lượng,0
+user_0163,Dịch vụ tệ,0
+user_0182,Hỗ trợ không phản hồi,0
+user_0086,Chất lượng tuyệt vời,1
+user_0054,Sản phẩm rất tốt,1
+user_0090,Sản phẩm rất tốt,1
+user_0185,Nhanh chóng và chuyên nghiệp,1
+user_0113,Sản phẩm kém chất lượng,0
+user_0106,Nhanh chóng và chuyên nghiệp,1
+user_0090,Dịch vụ tệ,0
+user_0123,Không giống mô tả,0
+user_0167,Sản phẩm kém chất lượng,0
+user_0042,Sản phẩm rất tốt,1
+user_0076,Chất lượng tuyệt vời,1
+user_0027,Tôi hài lòng với dịch vụ,1
+user_0097,Sản phẩm rất tốt,1
+user_0141,Dịch vụ tệ,0
+user_0087,Không giống mô tả,0
+user_0124,Giao hàng chậm,0
+user_0168,Nhanh chóng và chuyên nghiệp,1
+user_0041,Chất lượng tuyệt vời,1
+user_0053,Giao hàng chậm,0
+user_0179,Hỗ trợ không phản hồi,0
+user_0139,Chất lượng tuyệt vời,1
+user_0077,Sản phẩm rất tốt,1
+user_0101,Giao hàng chậm,0
+user_0040,Sản phẩm rất tốt,1
+user_0110,Hỗ trợ khách hàng tuyệt vời,1
+user_0161,Sản phẩm kém chất lượng,0
+user_0025,Tôi hài lòng với dịch vụ,1
+user_0164,Sản phẩm rất tốt,1
+user_0122,Tôi không hài lòng,0
+user_0102,Hỗ trợ khách hàng tuyệt vời,1
+user_0068,Rất đáng tiền,1
+user_0100,Nhanh chóng và chuyên nghiệp,1
+user_0095,Sản phẩm rất tốt,1
+user_0068,Chất lượng tuyệt vời,1
+user_0058,Không giống mô tả,0
+user_0016,Hỗ trợ khách hàng tuyệt vời,1
+user_0171,Hỗ trợ khách hàng tuyệt vời,1
+user_0089,Giao hàng chậm,0
+user_0194,Không giống mô tả,0
+user_0016,Không giống mô tả,0
+user_0108,Hỗ trợ không phản hồi,0
+user_0122,Sản phẩm kém chất lượng,0
+user_0122,Nhanh chóng và chuyên nghiệp,1
+user_0183,Rất đáng tiền,1
+user_0133,Hỗ trợ không phản hồi,0
+user_0159,Nhanh chóng và chuyên nghiệp,1
+user_0045,Sản phẩm kém chất lượng,0
+user_0055,Sản phẩm kém chất lượng,0
+user_0011,Hỗ trợ khách hàng tuyệt vời,1
+user_0112,Hỗ trợ khách hàng tuyệt vời,1
+user_0038,Tôi không hài lòng,0
+user_0082,Dịch vụ tệ,0
+user_0023,Nhanh chóng và chuyên nghiệp,1
+user_0142,Chất lượng tuyệt vời,1
+user_0134,Sản phẩm rất tốt,1
+user_0180,Không giống mô tả,0
+user_0108,Tôi hài lòng với dịch vụ,1
+user_0038,Không giống mô tả,0
+user_0195,Dịch vụ tệ,0
+user_0028,Dịch vụ tệ,0
+user_0074,Tôi không hài lòng,0
+user_0106,Hỗ trợ khách hàng tuyệt vời,1
+user_0125,Giao hàng chậm,0
+user_0010,Nhanh chóng và chuyên nghiệp,1
+user_0037,Hỗ trợ không phản hồi,0
+user_0178,Nhanh chóng và chuyên nghiệp,1
+user_0085,Dịch vụ tệ,0
+user_0191,Chất lượng tuyệt vời,1
+user_0096,Chất lượng tuyệt vời,1
+user_0080,Nhanh chóng và chuyên nghiệp,1
+user_0179,Sản phẩm kém chất lượng,0
+user_0035,Hỗ trợ khách hàng tuyệt vời,1
+user_0114,Tôi không hài lòng,0
+user_0069,Không giống mô tả,0
+user_0166,Nhanh chóng và chuyên nghiệp,1
+user_0055,Giao hàng chậm,0
+user_0190,Rất đáng tiền,1
+user_0096,Không giống mô tả,0
+user_0041,Hỗ trợ khách hàng tuyệt vời,1
+user_0130,Rất đáng tiền,1
+user_0146,Tôi hài lòng với dịch vụ,1
+user_0052,Sản phẩm kém chất lượng,0
+user_0009,Chất lượng tuyệt vời,1
+user_0181,Chất lượng tuyệt vời,1
+user_0119,Hỗ trợ không phản hồi,0
+user_0032,Sản phẩm kém chất lượng,0
+user_0096,Nhanh chóng và chuyên nghiệp,1
+user_0046,Giao hàng chậm,0
+user_0151,Tôi không hài lòng,0
+user_0042,Tôi không hài lòng,0
+user_0192,Dịch vụ tệ,0
+user_0073,Sản phẩm rất tốt,1
+user_0042,Sản phẩm kém chất lượng,0
+user_0057,Hỗ trợ không phản hồi,0
+user_0053,Nhanh chóng và chuyên nghiệp,1
+user_0132,Hỗ trợ khách hàng tuyệt vời,1
+user_0003,Tôi hài lòng với dịch vụ,1
+user_0166,Sản phẩm rất tốt,1
+user_0058,Chất lượng tuyệt vời,1
+user_0183,Hỗ trợ không phản hồi,0
+user_0071,Nhanh chóng và chuyên nghiệp,1
+user_0090,Tôi hài lòng với dịch vụ,1
+user_0120,Rất đáng tiền,1
+user_0160,Sản phẩm rất tốt,1
+user_0002,Hỗ trợ không phản hồi,0
+user_0096,Không giống mô tả,0
+user_0156,Hỗ trợ khách hàng tuyệt vời,1
+user_0028,Chất lượng tuyệt vời,1
+user_0071,Tôi không hài lòng,0
+user_0067,Hỗ trợ không phản hồi,0
+user_0077,Rất đáng tiền,1
+user_0196,Sản phẩm rất tốt,1
+user_0154,Chất lượng tuyệt vời,1
+user_0175,Sản phẩm rất tốt,1
+user_0168,Chất lượng tuyệt vời,1
+user_0067,Giao hàng chậm,0
+user_0100,Không giống mô tả,0
+user_0182,Sản phẩm kém chất lượng,0
+user_0088,Sản phẩm kém chất lượng,0
+user_0176,Giao hàng chậm,0
+user_0172,Chất lượng tuyệt vời,1
+user_0044,Không giống mô tả,0
+user_0047,Nhanh chóng và chuyên nghiệp,1
+user_0033,Hỗ trợ không phản hồi,0
+user_0144,Sản phẩm kém chất lượng,0
+user_0175,Hỗ trợ không phản hồi,0
+user_0023,Tôi hài lòng với dịch vụ,1
+user_0191,Giao hàng chậm,0
+user_0085,Rất đáng tiền,1
+user_0076,Sản phẩm rất tốt,1
+user_0121,Hỗ trợ khách hàng tuyệt vời,1
+user_0150,Không giống mô tả,0
+user_0019,Tôi hài lòng với dịch vụ,1
+user_0129,Hỗ trợ khách hàng tuyệt vời,1
+user_0098,Giao hàng chậm,0
+user_0014,Sản phẩm kém chất lượng,0
+user_0036,Tôi không hài lòng,0
+user_0105,Giao hàng chậm,0
+user_0037,Hỗ trợ khách hàng tuyệt vời,1
+user_0047,Giao hàng chậm,0
+user_0086,Sản phẩm kém chất lượng,0
+user_0081,Dịch vụ tệ,0
+user_0116,Tôi hài lòng với dịch vụ,1
+user_0148,Giao hàng chậm,0
+user_0196,Sản phẩm kém chất lượng,0
+user_0158,Nhanh chóng và chuyên nghiệp,1
+user_0104,Nhanh chóng và chuyên nghiệp,1
+user_0099,Rất đáng tiền,1
+user_0052,Dịch vụ tệ,0
+user_0083,Không giống mô tả,0
+user_0049,Sản phẩm rất tốt,1
+user_0161,Sản phẩm kém chất lượng,0
+user_0178,Tôi không hài lòng,0
+user_0034,Rất đáng tiền,1
+user_0151,Sản phẩm rất tốt,1
+user_0012,Chất lượng tuyệt vời,1
+user_0117,Không giống mô tả,0
+user_0135,Hỗ trợ khách hàng tuyệt vời,1
+user_0035,Nhanh chóng và chuyên nghiệp,1
+user_0092,Sản phẩm kém chất lượng,0
+user_0104,Tôi hài lòng với dịch vụ,1
+user_0187,Sản phẩm kém chất lượng,0
+user_0188,Rất đáng tiền,1
+user_0044,Hỗ trợ khách hàng tuyệt vời,1
+user_0167,Giao hàng chậm,0
+user_0164,Rất đáng tiền,1
+user_0160,Sản phẩm rất tốt,1
+user_0170,Sản phẩm rất tốt,1
+user_0013,Giao hàng chậm,0
+user_0114,Rất đáng tiền,1
+user_0065,Tôi hài lòng với dịch vụ,1
+user_0053,Hỗ trợ không phản hồi,0
+user_0003,Hỗ trợ khách hàng tuyệt vời,1
+user_0026,Tôi không hài lòng,0
+user_0160,Sản phẩm kém chất lượng,0
+user_0108,Dịch vụ tệ,0
+user_0131,Dịch vụ tệ,0
+user_0073,Sản phẩm rất tốt,1
+user_0128,Tôi hài lòng với dịch vụ,1
+user_0200,Rất đáng tiền,1
+user_0052,Nhanh chóng và chuyên nghiệp,1
+user_0076,Rất đáng tiền,1
+user_0128,Hỗ trợ không phản hồi,0
+user_0124,Sản phẩm rất tốt,1
+user_0004,Dịch vụ tệ,0
+user_0147,Sản phẩm kém chất lượng,0
+user_0024,Dịch vụ tệ,0
+user_0186,Tôi không hài lòng,0
+user_0165,Chất lượng tuyệt vời,1
+user_0068,Sản phẩm rất tốt,1
+user_0045,Tôi không hài lòng,0
+user_0093,Tôi không hài lòng,0
+user_0110,Dịch vụ tệ,0
+user_0195,Dịch vụ tệ,0
+user_0036,Sản phẩm kém chất lượng,0
+user_0085,Nhanh chóng và chuyên nghiệp,1
+user_0160,Hỗ trợ khách hàng tuyệt vời,1
+user_0024,Chất lượng tuyệt vời,1
+user_0047,Nhanh chóng và chuyên nghiệp,1
+user_0117,Nhanh chóng và chuyên nghiệp,1
+user_0177,Giao hàng chậm,0
+user_0167,Sản phẩm kém chất lượng,0
+user_0029,Hỗ trợ khách hàng tuyệt vời,1
+user_0016,Sản phẩm kém chất lượng,0
+user_0027,Rất đáng tiền,1
+user_0124,Hỗ trợ không phản hồi,0
+user_0113,Nhanh chóng và chuyên nghiệp,1
+user_0200,Sản phẩm rất tốt,1
+user_0176,Hỗ trợ không phản hồi,0
+user_0034,Nhanh chóng và chuyên nghiệp,1
+user_0029,Giao hàng chậm,0
+user_0012,Hỗ trợ khách hàng tuyệt vời,1
+user_0081,Hỗ trợ khách hàng tuyệt vời,1
+user_0135,Không giống mô tả,0
+user_0186,Hỗ trợ không phản hồi,0
+user_0087,Hỗ trợ không phản hồi,0
+user_0180,Giao hàng chậm,0
+user_0170,Giao hàng chậm,0
+user_0089,Hỗ trợ không phản hồi,0
+user_0099,Rất đáng tiền,1
+user_0157,Hỗ trợ khách hàng tuyệt vời,1
+user_0041,Giao hàng chậm,0
+user_0127,Dịch vụ tệ,0
+user_0193,Tôi hài lòng với dịch vụ,1
+user_0085,Dịch vụ tệ,0
+user_0130,Hỗ trợ khách hàng tuyệt vời,1
+user_0097,Tôi hài lòng với dịch vụ,1
+user_0021,Rất đáng tiền,1
+user_0115,Nhanh chóng và chuyên nghiệp,1
+user_0115,Nhanh chóng và chuyên nghiệp,1
+user_0191,Dịch vụ tệ,0
+user_0104,Rất đáng tiền,1
+user_0141,Sản phẩm rất tốt,1
+user_0155,Hỗ trợ không phản hồi,0
+user_0078,Không giống mô tả,0
+user_0053,Giao hàng chậm,0
+user_0088,Sản phẩm rất tốt,1
+user_0058,Tôi không hài lòng,0
+user_0144,Không giống mô tả,0
+user_0122,Tôi không hài lòng,0
+user_0184,Sản phẩm rất tốt,1
+user_0195,Dịch vụ tệ,0
+user_0088,Hỗ trợ khách hàng tuyệt vời,1
+user_0075,Tôi không hài lòng,0
+user_0180,Tôi hài lòng với dịch vụ,1
+user_0127,Hỗ trợ khách hàng tuyệt vời,1
+user_0191,Dịch vụ tệ,0
+user_0066,Sản phẩm kém chất lượng,0
+user_0031,Giao hàng chậm,0
+user_0056,Tôi hài lòng với dịch vụ,1
+user_0184,Nhanh chóng và chuyên nghiệp,1
+user_0012,Hỗ trợ không phản hồi,0
+user_0151,Nhanh chóng và chuyên nghiệp,1
+user_0118,Không giống mô tả,0
+user_0035,Dịch vụ tệ,0
+user_0136,Không giống mô tả,0
+user_0111,Giao hàng chậm,0
+user_0131,Sản phẩm kém chất lượng,0
+user_0178,Hỗ trợ không phản hồi,0
+user_0033,Hỗ trợ khách hàng tuyệt vời,1
+user_0154,Tôi không hài lòng,0
+user_0130,Giao hàng chậm,0
+user_0156,Sản phẩm kém chất lượng,0
+user_0071,Chất lượng tuyệt vời,1
+user_0076,Tôi hài lòng với dịch vụ,1
+user_0036,Hỗ trợ khách hàng tuyệt vời,1
+user_0192,Hỗ trợ không phản hồi,0
+user_0141,Hỗ trợ không phản hồi,0
+user_0189,Hỗ trợ không phản hồi,0
+user_0056,Rất đáng tiền,1
+user_0183,Chất lượng tuyệt vời,1
+user_0173,Hỗ trợ khách hàng tuyệt vời,1
+user_0167,Sản phẩm kém chất lượng,0
+user_0129,Hỗ trợ không phản hồi,0
+user_0083,Tôi không hài lòng,0
+user_0144,Rất đáng tiền,1
+user_0171,Hỗ trợ không phản hồi,0
+user_0192,Không giống mô tả,0
+user_0074,Giao hàng chậm,0
+user_0004,Dịch vụ tệ,0
+user_0098,Hỗ trợ khách hàng tuyệt vời,1
+user_0015,Tôi hài lòng với dịch vụ,1
+user_0074,Sản phẩm kém chất lượng,0
+user_0016,Tôi không hài lòng,0
+user_0053,Dịch vụ tệ,0
+user_0092,Dịch vụ tệ,0
+user_0158,Hỗ trợ không phản hồi,0
+user_0144,Hỗ trợ không phản hồi,0
+user_0166,Sản phẩm kém chất lượng,0
+user_0131,Hỗ trợ không phản hồi,0
+user_0074,Dịch vụ tệ,0
+user_0098,Hỗ trợ khách hàng tuyệt vời,1
+user_0081,Dịch vụ tệ,0
+user_0004,Sản phẩm kém chất lượng,0
+user_0159,Giao hàng chậm,0
+user_0058,Hỗ trợ không phản hồi,0
+user_0182,Không giống mô tả,0
+user_0140,Sản phẩm kém chất lượng,0
+user_0199,Sản phẩm kém chất lượng,0
+user_0076,Hỗ trợ khách hàng tuyệt vời,1
+user_0020,Tôi hài lòng với dịch vụ,1
+user_0189,Giao hàng chậm,0
+user_0011,Rất đáng tiền,1
+user_0068,Rất đáng tiền,1
+user_0066,Nhanh chóng và chuyên nghiệp,1
+user_0182,Dịch vụ tệ,0
+user_0040,Không giống mô tả,0
+user_0014,Hỗ trợ không phản hồi,0
+user_0158,Tôi không hài lòng,0
+user_0126,Không giống mô tả,0
+user_0092,Hỗ trợ khách hàng tuyệt vời,1
+user_0082,Sản phẩm kém chất lượng,0
+user_0134,Rất đáng tiền,1
+user_0041,Rất đáng tiền,1
+user_0104,Tôi hài lòng với dịch vụ,1
+user_0055,Tôi không hài lòng,0
+user_0093,Rất đáng tiền,1
+user_0136,Rất đáng tiền,1
+user_0193,Dịch vụ tệ,0
+user_0030,Giao hàng chậm,0
+user_0062,Không giống mô tả,0
+user_0160,Sản phẩm rất tốt,1
+user_0175,Giao hàng chậm,0
+user_0030,Rất đáng tiền,1
+user_0186,Rất đáng tiền,1
+user_0198,Rất đáng tiền,1
+user_0115,Chất lượng tuyệt vời,1
+user_0167,Rất đáng tiền,1
+user_0022,Sản phẩm kém chất lượng,0
+user_0198,Dịch vụ tệ,0
+user_0161,Hỗ trợ khách hàng tuyệt vời,1
+user_0162,Hỗ trợ không phản hồi,0
+user_0109,Sản phẩm kém chất lượng,0
+user_0138,Hỗ trợ không phản hồi,0
+user_0199,Sản phẩm rất tốt,1
+user_0192,Dịch vụ tệ,0
+user_0118,Dịch vụ tệ,0
+user_0023,Tôi hài lòng với dịch vụ,1
+user_0065,Không giống mô tả,0
+user_0059,Giao hàng chậm,0
+user_0100,Nhanh chóng và chuyên nghiệp,1
+user_0111,Nhanh chóng và chuyên nghiệp,1
+user_0173,Sản phẩm rất tốt,1
+user_0165,Dịch vụ tệ,0
+user_0194,Dịch vụ tệ,0
+user_0180,Tôi không hài lòng,0
+user_0129,Hỗ trợ khách hàng tuyệt vời,1
+user_0078,Tôi không hài lòng,0
+user_0196,Giao hàng chậm,0
+user_0102,Dịch vụ tệ,0
+user_0122,Tôi hài lòng với dịch vụ,1
+user_0035,Không giống mô tả,0
+user_0076,Sản phẩm kém chất lượng,0
+user_0077,Hỗ trợ không phản hồi,0
+user_0166,Sản phẩm rất tốt,1
+user_0142,Sản phẩm kém chất lượng,0
+user_0032,Rất đáng tiền,1
+user_0153,Rất đáng tiền,1
+user_0022,Hỗ trợ khách hàng tuyệt vời,1
+user_0190,Tôi không hài lòng,0
+user_0055,Hỗ trợ khách hàng tuyệt vời,1
+user_0132,Tôi hài lòng với dịch vụ,1
+user_0057,Tôi không hài lòng,0
+user_0050,Hỗ trợ khách hàng tuyệt vời,1
+user_0146,Không giống mô tả,0
+user_0119,Dịch vụ tệ,0
+user_0075,Tôi không hài lòng,0
+user_0026,Rất đáng tiền,1
+user_0125,Tôi không hài lòng,0
+user_0033,Sản phẩm kém chất lượng,0
+user_0026,Sản phẩm rất tốt,1
+user_0050,Nhanh chóng và chuyên nghiệp,1
+user_0085,Tôi không hài lòng,0
+user_0178,Không giống mô tả,0
+user_0146,Chất lượng tuyệt vời,1
+user_0110,Chất lượng tuyệt vời,1
+user_0064,Hỗ trợ không phản hồi,0
+user_0190,Tôi không hài lòng,0
+user_0093,Hỗ trợ khách hàng tuyệt vời,1
+user_0085,Giao hàng chậm,0
+user_0115,Chất lượng tuyệt vời,1
+user_0125,Sản phẩm kém chất lượng,0
+user_0166,Tôi không hài lòng,0
+user_0036,Sản phẩm kém chất lượng,0
+user_0068,Hỗ trợ không phản hồi,0
+user_0020,Dịch vụ tệ,0
+user_0130,Không giống mô tả,0
+user_0149,Rất đáng tiền,1
+user_0055,Không giống mô tả,0
+user_0067,Không giống mô tả,0
+user_0121,Sản phẩm kém chất lượng,0
+user_0094,Rất đáng tiền,1
+user_0188,Sản phẩm kém chất lượng,0
+user_0119,Dịch vụ tệ,0
+user_0102,Sản phẩm rất tốt,1
+user_0170,Rất đáng tiền,1
+user_0176,Rất đáng tiền,1
+user_0036,Tôi hài lòng với dịch vụ,1
+user_0145,Hỗ trợ không phản hồi,0
+user_0038,Giao hàng chậm,0
+user_0092,Nhanh chóng và chuyên nghiệp,1
+user_0060,Chất lượng tuyệt vời,1
+user_0060,Tôi hài lòng với dịch vụ,1
+user_0133,Tôi không hài lòng,0
+user_0100,Nhanh chóng và chuyên nghiệp,1
+user_0012,Hỗ trợ khách hàng tuyệt vời,1
+user_0083,Rất đáng tiền,1
+user_0163,Hỗ trợ không phản hồi,0
+user_0068,Không giống mô tả,0
+user_0045,Nhanh chóng và chuyên nghiệp,1
+user_0094,Dịch vụ tệ,0
+user_0133,Tôi hài lòng với dịch vụ,1
+user_0133,Chất lượng tuyệt vời,1
+user_0125,Không giống mô tả,0
+user_0002,Sản phẩm kém chất lượng,0
+user_0113,Sản phẩm rất tốt,1
+user_0132,Sản phẩm kém chất lượng,0
+user_0039,Chất lượng tuyệt vời,1
+user_0155,Dịch vụ tệ,0
+user_0170,Chất lượng tuyệt vời,1
+user_0185,Hỗ trợ khách hàng tuyệt vời,1
+user_0123,Rất đáng tiền,1
+user_0042,Giao hàng chậm,0
+user_0006,Tôi hài lòng với dịch vụ,1
+user_0147,Sản phẩm kém chất lượng,0
+user_0162,Không giống mô tả,0
+user_0038,Chất lượng tuyệt vời,1
+user_0047,Giao hàng chậm,0
+user_0154,Hỗ trợ không phản hồi,0
+user_0005,Hỗ trợ không phản hồi,0
+user_0170,Dịch vụ tệ,0
+user_0056,Nhanh chóng và chuyên nghiệp,1
+user_0124,Nhanh chóng và chuyên nghiệp,1
+user_0154,Rất đáng tiền,1
+user_0197,Hỗ trợ khách hàng tuyệt vời,1
+user_0131,Hỗ trợ khách hàng tuyệt vời,1
+user_0176,Nhanh chóng và chuyên nghiệp,1
+user_0153,Sản phẩm kém chất lượng,0
+user_0097,Sản phẩm rất tốt,1
+user_0005,Rất đáng tiền,1
+user_0176,Tôi hài lòng với dịch vụ,1
+user_0156,Nhanh chóng và chuyên nghiệp,1
+user_0158,Không giống mô tả,0
+user_0129,Dịch vụ tệ,0
+user_0124,Không giống mô tả,0
+user_0139,Hỗ trợ không phản hồi,0
+user_0167,Nhanh chóng và chuyên nghiệp,1
+user_0095,Hỗ trợ không phản hồi,0
+user_0136,Nhanh chóng và chuyên nghiệp,1
+user_0197,Rất đáng tiền,1
+user_0190,Hỗ trợ không phản hồi,0
+user_0148,Tôi hài lòng với dịch vụ,1
+user_0066,Tôi hài lòng với dịch vụ,1
+user_0022,Rất đáng tiền,1
+user_0105,Sản phẩm rất tốt,1
+user_0182,Dịch vụ tệ,0
+user_0148,Không giống mô tả,0
+user_0002,Tôi hài lòng với dịch vụ,1
+user_0177,Giao hàng chậm,0
+user_0093,Nhanh chóng và chuyên nghiệp,1
+user_0167,Tôi không hài lòng,0
+user_0138,Chất lượng tuyệt vời,1
+user_0157,Hỗ trợ khách hàng tuyệt vời,1
+user_0102,Giao hàng chậm,0
+user_0142,Giao hàng chậm,0
+user_0046,Rất đáng tiền,1
+user_0124,Chất lượng tuyệt vời,1
+user_0148,Hỗ trợ khách hàng tuyệt vời,1
+user_0102,Hỗ trợ không phản hồi,0
+user_0031,Giao hàng chậm,0
+user_0180,Dịch vụ tệ,0
+user_0055,Tôi không hài lòng,0
+user_0141,Hỗ trợ không phản hồi,0
+user_0181,Nhanh chóng và chuyên nghiệp,1
+user_0163,Sản phẩm rất tốt,1
+user_0038,Rất đáng tiền,1
+user_0112,Chất lượng tuyệt vời,1
+user_0057,Rất đáng tiền,1
+user_0010,Giao hàng chậm,0
+user_0158,Tôi không hài lòng,0
+user_0183,Dịch vụ tệ,0
+user_0199,Hỗ trợ không phản hồi,0
+user_0127,Tôi hài lòng với dịch vụ,1
+user_0169,Không giống mô tả,0
+user_0074,Rất đáng tiền,1
+user_0131,Sản phẩm kém chất lượng,0
+user_0158,Sản phẩm rất tốt,1
+user_0093,Sản phẩm rất tốt,1
+user_0041,Chất lượng tuyệt vời,1
+user_0200,Hỗ trợ khách hàng tuyệt vời,1
+user_0102,Tôi hài lòng với dịch vụ,1
+user_0133,Hỗ trợ khách hàng tuyệt vời,1
+user_0018,Không giống mô tả,0
+user_0073,Không giống mô tả,0
+user_0150,Chất lượng tuyệt vời,1
+user_0058,Sản phẩm kém chất lượng,0
+user_0117,Không giống mô tả,0
+user_0002,Nhanh chóng và chuyên nghiệp,1
+user_0130,Sản phẩm rất tốt,1
+user_0129,Sản phẩm rất tốt,1
+user_0132,Không giống mô tả,0
+user_0148,Nhanh chóng và chuyên nghiệp,1
+user_0097,Sản phẩm kém chất lượng,0
+user_0194,Nhanh chóng và chuyên nghiệp,1
+user_0175,Rất đáng tiền,1
+user_0008,Chất lượng tuyệt vời,1
+user_0018,Tôi hài lòng với dịch vụ,1
+user_0174,Tôi không hài lòng,0
+user_0106,Không giống mô tả,0
+user_0138,Chất lượng tuyệt vời,1
+user_0064,Nhanh chóng và chuyên nghiệp,1
+user_0173,Tôi không hài lòng,0
+user_0020,Sản phẩm kém chất lượng,0
+user_0122,Tôi hài lòng với dịch vụ,1
+user_0147,Hỗ trợ khách hàng tuyệt vời,1
+user_0175,Sản phẩm kém chất lượng,0
+user_0128,Sản phẩm kém chất lượng,0
+user_0189,Chất lượng tuyệt vời,1
+user_0053,Tôi hài lòng với dịch vụ,1
+user_0159,Sản phẩm rất tốt,1
+user_0031,Hỗ trợ không phản hồi,0
+user_0170,Sản phẩm rất tốt,1
+user_0196,Dịch vụ tệ,0
+user_0124,Chất lượng tuyệt vời,1
+user_0127,Không giống mô tả,0
+user_0071,Rất đáng tiền,1
+user_0072,Rất đáng tiền,1
+user_0033,Nhanh chóng và chuyên nghiệp,1
+user_0123,Dịch vụ tệ,0
+user_0129,Hỗ trợ khách hàng tuyệt vời,1
+user_0199,Sản phẩm rất tốt,1
+user_0179,Tôi không hài lòng,0
+user_0177,Hỗ trợ khách hàng tuyệt vời,1
+user_0054,Sản phẩm rất tốt,1
+user_0084,Chất lượng tuyệt vời,1
+user_0048,Sản phẩm kém chất lượng,0
+user_0069,Rất đáng tiền,1
+user_0088,Nhanh chóng và chuyên nghiệp,1
+user_0109,Hỗ trợ khách hàng tuyệt vời,1
+user_0193,Nhanh chóng và chuyên nghiệp,1
+user_0072,Rất đáng tiền,1
+user_0034,Hỗ trợ không phản hồi,0
+user_0059,Hỗ trợ không phản hồi,0
+user_0070,Không giống mô tả,0
+user_0111,Sản phẩm kém chất lượng,0
+user_0038,Hỗ trợ không phản hồi,0
+user_0039,Sản phẩm rất tốt,1
+user_0046,Tôi hài lòng với dịch vụ,1
+user_0162,Hỗ trợ không phản hồi,0
+user_0081,Tôi không hài lòng,0
+user_0065,Không giống mô tả,0
+user_0013,Hỗ trợ khách hàng tuyệt vời,1
+user_0042,Chất lượng tuyệt vời,1
+user_0122,Dịch vụ tệ,0
+user_0116,Tôi không hài lòng,0
+user_0093,Rất đáng tiền,1
+user_0066,Nhanh chóng và chuyên nghiệp,1
+user_0032,Hỗ trợ khách hàng tuyệt vời,1
+user_0156,Rất đáng tiền,1
+user_0167,Sản phẩm kém chất lượng,0
+user_0200,Chất lượng tuyệt vời,1
+user_0173,Hỗ trợ không phản hồi,0
+user_0115,Giao hàng chậm,0
+user_0158,Hỗ trợ khách hàng tuyệt vời,1
+user_0038,Hỗ trợ không phản hồi,0
+user_0087,Rất đáng tiền,1
+user_0147,Sản phẩm rất tốt,1
+user_0021,Tôi hài lòng với dịch vụ,1
+user_0081,Chất lượng tuyệt vời,1
+user_0182,Hỗ trợ khách hàng tuyệt vời,1
+user_0102,Nhanh chóng và chuyên nghiệp,1
+user_0200,Tôi không hài lòng,0
+user_0192,Giao hàng chậm,0
+user_0106,Sản phẩm rất tốt,1
+user_0033,Hỗ trợ không phản hồi,0
+user_0065,Hỗ trợ không phản hồi,0
+user_0192,Tôi hài lòng với dịch vụ,1
+user_0102,Sản phẩm rất tốt,1
+user_0122,Dịch vụ tệ,0
+user_0198,Sản phẩm rất tốt,1
+user_0027,Tôi hài lòng với dịch vụ,1
+user_0022,Giao hàng chậm,0
+user_0080,Hỗ trợ khách hàng tuyệt vời,1
+user_0073,Tôi hài lòng với dịch vụ,1
+user_0034,Sản phẩm kém chất lượng,0
+user_0008,Chất lượng tuyệt vời,1
+user_0084,Giao hàng chậm,0
+user_0139,Không giống mô tả,0
+user_0114,Hỗ trợ khách hàng tuyệt vời,1
+user_0139,Rất đáng tiền,1
+user_0117,Hỗ trợ không phản hồi,0
+user_0145,Hỗ trợ khách hàng tuyệt vời,1
+user_0164,Tôi không hài lòng,0
+user_0124,Dịch vụ tệ,0
+user_0114,Nhanh chóng và chuyên nghiệp,1
+user_0067,Sản phẩm rất tốt,1
+user_0001,Sản phẩm kém chất lượng,0
+user_0089,Rất đáng tiền,1
+user_0003,Giao hàng chậm,0
+user_0194,Sản phẩm rất tốt,1
+user_0197,Chất lượng tuyệt vời,1
+user_0153,Sản phẩm rất tốt,1
+user_0141,Nhanh chóng và chuyên nghiệp,1
+user_0144,Tôi hài lòng với dịch vụ,1
+user_0042,Hỗ trợ không phản hồi,0
+user_0100,Sản phẩm kém chất lượng,0
+user_0068,Hỗ trợ khách hàng tuyệt vời,1
+user_0062,Không giống mô tả,0
+user_0178,Tôi không hài lòng,0
+user_0167,Tôi không hài lòng,0
+user_0106,Sản phẩm rất tốt,1
+user_0047,Sản phẩm rất tốt,1
+user_0164,Nhanh chóng và chuyên nghiệp,1
+user_0070,Giao hàng chậm,0
+user_0049,Tôi hài lòng với dịch vụ,1
+user_0013,Dịch vụ tệ,0
+user_0048,Tôi không hài lòng,0
+user_0069,Nhanh chóng và chuyên nghiệp,1
+user_0187,Sản phẩm rất tốt,1
+user_0039,Tôi hài lòng với dịch vụ,1
+user_0088,Nhanh chóng và chuyên nghiệp,1
+user_0096,Sản phẩm rất tốt,1
+user_0085,Tôi hài lòng với dịch vụ,1
+user_0015,Nhanh chóng và chuyên nghiệp,1
+user_0019,Sản phẩm kém chất lượng,0
+user_0050,Tôi không hài lòng,0
+user_0098,Dịch vụ tệ,0
+user_0197,Giao hàng chậm,0
+user_0198,Sản phẩm kém chất lượng,0
+user_0189,Sản phẩm kém chất lượng,0
+user_0118,Dịch vụ tệ,0
+user_0134,Sản phẩm kém chất lượng,0
+user_0122,Chất lượng tuyệt vời,1
+user_0083,Hỗ trợ khách hàng tuyệt vời,1
+user_0011,Không giống mô tả,0
+user_0134,Nhanh chóng và chuyên nghiệp,1
+user_0164,Chất lượng tuyệt vời,1
+user_0014,Sản phẩm kém chất lượng,0
+user_0029,Nhanh chóng và chuyên nghiệp,1
+user_0084,Chất lượng tuyệt vời,1
+user_0150,Tôi hài lòng với dịch vụ,1
+user_0003,Không giống mô tả,0
+user_0177,Rất đáng tiền,1
+user_0040,Sản phẩm rất tốt,1
+user_0064,Sản phẩm rất tốt,1
+user_0176,Hỗ trợ không phản hồi,0
+user_0016,Hỗ trợ khách hàng tuyệt vời,1
+user_0040,Dịch vụ tệ,0
+user_0033,Chất lượng tuyệt vời,1
+user_0143,Tôi không hài lòng,0
+user_0113,Dịch vụ tệ,0
+user_0177,Hỗ trợ khách hàng tuyệt vời,1
+user_0035,Sản phẩm rất tốt,1
+user_0125,Không giống mô tả,0
+user_0076,Giao hàng chậm,0
+user_0049,Không giống mô tả,0
+user_0090,Nhanh chóng và chuyên nghiệp,1
+user_0071,Không giống mô tả,0
+user_0142,Rất đáng tiền,1
+user_0040,Chất lượng tuyệt vời,1
+user_0139,Sản phẩm rất tốt,1
+user_0199,Giao hàng chậm,0
+user_0188,Sản phẩm rất tốt,1
+user_0159,Không giống mô tả,0
+user_0062,Sản phẩm rất tốt,1
+user_0169,Giao hàng chậm,0
+user_0049,Giao hàng chậm,0
+user_0197,Không giống mô tả,0
+user_0073,Hỗ trợ khách hàng tuyệt vời,1
+user_0083,Rất đáng tiền,1
+user_0169,Tôi hài lòng với dịch vụ,1
+user_0046,Sản phẩm kém chất lượng,0
+user_0028,Sản phẩm rất tốt,1
+user_0009,Giao hàng chậm,0
+user_0169,Rất đáng tiền,1
+user_0180,Dịch vụ tệ,0
+user_0094,Hỗ trợ khách hàng tuyệt vời,1
+user_0019,Tôi hài lòng với dịch vụ,1
+user_0168,Sản phẩm rất tốt,1
+user_0120,Dịch vụ tệ,0
+user_0093,Giao hàng chậm,0
+user_0095,Dịch vụ tệ,0
+user_0158,Sản phẩm rất tốt,1
+user_0188,Chất lượng tuyệt vời,1
+user_0020,Không giống mô tả,0
+user_0025,Tôi hài lòng với dịch vụ,1
+user_0137,Tôi hài lòng với dịch vụ,1
+user_0135,Không giống mô tả,0
+user_0161,Không giống mô tả,0
+user_0192,Hỗ trợ không phản hồi,0
+user_0028,Không giống mô tả,0
+user_0092,Hỗ trợ không phản hồi,0
+user_0171,Sản phẩm rất tốt,1
+user_0043,Không giống mô tả,0
+user_0103,Hỗ trợ không phản hồi,0
+user_0041,Không giống mô tả,0
+user_0114,Tôi không hài lòng,0
+user_0141,Tôi không hài lòng,0
+user_0096,Hỗ trợ khách hàng tuyệt vời,1
+user_0111,Tôi không hài lòng,0
+user_0156,Rất đáng tiền,1
+user_0055,Rất đáng tiền,1
+user_0191,Nhanh chóng và chuyên nghiệp,1
+user_0115,Dịch vụ tệ,0
+user_0186,Chất lượng tuyệt vời,1
+user_0153,Tôi hài lòng với dịch vụ,1
+user_0078,Tôi hài lòng với dịch vụ,1
+user_0055,Dịch vụ tệ,0
+user_0198,Hỗ trợ không phản hồi,0
+user_0071,Không giống mô tả,0
+user_0143,Không giống mô tả,0
+user_0040,Nhanh chóng và chuyên nghiệp,1
+user_0092,Chất lượng tuyệt vời,1
+user_0094,Sản phẩm kém chất lượng,0
+user_0060,Chất lượng tuyệt vời,1
+user_0024,Không giống mô tả,0
+user_0056,Hỗ trợ không phản hồi,0
+user_0084,Sản phẩm kém chất lượng,0
+user_0125,Hỗ trợ không phản hồi,0
+user_0180,Dịch vụ tệ,0
+user_0153,Dịch vụ tệ,0
+user_0188,Giao hàng chậm,0
+user_0021,Tôi không hài lòng,0
+user_0090,Giao hàng chậm,0
+user_0107,Dịch vụ tệ,0
+user_0198,Hỗ trợ khách hàng tuyệt vời,1
+user_0155,Hỗ trợ không phản hồi,0
+user_0200,Dịch vụ tệ,0
+user_0079,Tôi không hài lòng,0
+user_0139,Tôi không hài lòng,0
+user_0129,Sản phẩm kém chất lượng,0
+user_0013,Giao hàng chậm,0
+user_0115,Không giống mô tả,0
+user_0130,Nhanh chóng và chuyên nghiệp,1
+user_0075,Sản phẩm kém chất lượng,0
+user_0034,Nhanh chóng và chuyên nghiệp,1
+user_0147,Không giống mô tả,0
+user_0103,Nhanh chóng và chuyên nghiệp,1
+user_0129,Hỗ trợ khách hàng tuyệt vời,1
+user_0034,Giao hàng chậm,0
+user_0144,Nhanh chóng và chuyên nghiệp,1
+user_0167,Không giống mô tả,0
+user_0158,Không giống mô tả,0
+user_0064,Chất lượng tuyệt vời,1
+user_0199,Hỗ trợ khách hàng tuyệt vời,1
+user_0148,Hỗ trợ khách hàng tuyệt vời,1
+user_0106,Chất lượng tuyệt vời,1
+user_0049,Rất đáng tiền,1
+user_0168,Chất lượng tuyệt vời,1
+user_0044,Không giống mô tả,0
+user_0114,Giao hàng chậm,0
+user_0012,Sản phẩm kém chất lượng,0
+user_0052,Sản phẩm kém chất lượng,0
+user_0194,Dịch vụ tệ,0
+user_0029,Sản phẩm kém chất lượng,0
+user_0159,Tôi không hài lòng,0
+user_0004,Sản phẩm rất tốt,1
+user_0079,Sản phẩm rất tốt,1
+user_0085,Rất đáng tiền,1
+user_0055,Rất đáng tiền,1
+user_0193,Nhanh chóng và chuyên nghiệp,1
+user_0160,Sản phẩm kém chất lượng,0
+user_0178,Dịch vụ tệ,0
+user_0097,Hỗ trợ không phản hồi,0
+user_0135,Tôi hài lòng với dịch vụ,1
+user_0016,Hỗ trợ khách hàng tuyệt vời,1
+user_0159,Nhanh chóng và chuyên nghiệp,1
+user_0168,Dịch vụ tệ,0
+user_0100,Hỗ trợ không phản hồi,0
+user_0169,Sản phẩm rất tốt,1
+user_0005,Hỗ trợ khách hàng tuyệt vời,1
+user_0099,Nhanh chóng và chuyên nghiệp,1
+user_0131,Dịch vụ tệ,0
+user_0081,Rất đáng tiền,1
+user_0137,Tôi hài lòng với dịch vụ,1
+user_0129,Không giống mô tả,0
+user_0183,Tôi hài lòng với dịch vụ,1
+user_0136,Nhanh chóng và chuyên nghiệp,1
+user_0101,Dịch vụ tệ,0
+user_0089,Tôi không hài lòng,0
+user_0161,Rất đáng tiền,1
+user_0071,Hỗ trợ không phản hồi,0
+user_0066,Dịch vụ tệ,0
+user_0143,Sản phẩm kém chất lượng,0
+user_0039,Nhanh chóng và chuyên nghiệp,1
+user_0169,Hỗ trợ khách hàng tuyệt vời,1
+user_0098,Hỗ trợ không phản hồi,0
+user_0157,Hỗ trợ không phản hồi,0
+user_0059,Rất đáng tiền,1
+user_0040,Chất lượng tuyệt vời,1
+user_0155,Rất đáng tiền,1
+user_0034,Tôi hài lòng với dịch vụ,1
+user_0149,Sản phẩm kém chất lượng,0
+user_0036,Hỗ trợ khách hàng tuyệt vời,1
+user_0135,Giao hàng chậm,0
+user_0198,Rất đáng tiền,1
+user_0041,Rất đáng tiền,1
+user_0137,Dịch vụ tệ,0
+user_0048,Tôi hài lòng với dịch vụ,1
+user_0187,Chất lượng tuyệt vời,1
+user_0106,Tôi không hài lòng,0
+user_0114,Hỗ trợ không phản hồi,0
+user_0190,Tôi hài lòng với dịch vụ,1
+user_0028,Sản phẩm rất tốt,1
+user_0196,Không giống mô tả,0
+user_0069,Không giống mô tả,0
+user_0060,Sản phẩm kém chất lượng,0
+user_0176,Sản phẩm rất tốt,1
+user_0177,Sản phẩm kém chất lượng,0
+user_0129,Giao hàng chậm,0
+user_0183,Sản phẩm kém chất lượng,0
+user_0100,Tôi hài lòng với dịch vụ,1
+user_0042,Sản phẩm rất tốt,1
+user_0105,Dịch vụ tệ,0
+user_0070,Sản phẩm kém chất lượng,0
+user_0191,Sản phẩm kém chất lượng,0
+user_0194,Tôi hài lòng với dịch vụ,1
+user_0113,Giao hàng chậm,0
+user_0177,Nhanh chóng và chuyên nghiệp,1
+user_0064,Sản phẩm rất tốt,1
+user_0156,Giao hàng chậm,0
+user_0185,Rất đáng tiền,1
+user_0191,Không giống mô tả,0
+user_0135,Hỗ trợ không phản hồi,0
+user_0010,Giao hàng chậm,0
+user_0117,Dịch vụ tệ,0
+user_0063,Giao hàng chậm,0
+user_0189,Nhanh chóng và chuyên nghiệp,1
+user_0133,Dịch vụ tệ,0
+user_0049,Nhanh chóng và chuyên nghiệp,1
+user_0078,Tôi không hài lòng,0
+user_0119,Chất lượng tuyệt vời,1
+user_0157,Hỗ trợ không phản hồi,0
+user_0133,Giao hàng chậm,0
+user_0166,Hỗ trợ khách hàng tuyệt vời,1
+user_0129,Rất đáng tiền,1
+user_0179,Giao hàng chậm,0
+user_0106,Sản phẩm rất tốt,1
+user_0046,Hỗ trợ khách hàng tuyệt vời,1
+user_0052,Dịch vụ tệ,0
+user_0065,Hỗ trợ khách hàng tuyệt vời,1
+user_0183,Hỗ trợ không phản hồi,0
+user_0188,Sản phẩm rất tốt,1
+user_0181,Chất lượng tuyệt vời,1
+user_0022,Giao hàng chậm,0
+user_0187,Không giống mô tả,0
+user_0157,Giao hàng chậm,0
+user_0141,Tôi hài lòng với dịch vụ,1
+user_0086,Hỗ trợ không phản hồi,0
+user_0039,Tôi hài lòng với dịch vụ,1
+user_0046,Dịch vụ tệ,0
+user_0108,Hỗ trợ khách hàng tuyệt vời,1
+user_0197,Tôi không hài lòng,0
+user_0161,Tôi hài lòng với dịch vụ,1
+user_0052,Chất lượng tuyệt vời,1
+user_0004,Nhanh chóng và chuyên nghiệp,1
+user_0140,Không giống mô tả,0
+user_0127,Rất đáng tiền,1
+user_0169,Nhanh chóng và chuyên nghiệp,1
+user_0114,Rất đáng tiền,1
+user_0002,Rất đáng tiền,1
+user_0072,Không giống mô tả,0
+user_0054,Tôi hài lòng với dịch vụ,1
+user_0015,Dịch vụ tệ,0
+user_0038,Hỗ trợ không phản hồi,0
+user_0148,Tôi không hài lòng,0
+user_0085,Dịch vụ tệ,0
+user_0028,Tôi hài lòng với dịch vụ,1
+user_0042,Không giống mô tả,0
+user_0170,Không giống mô tả,0
+user_0147,Sản phẩm kém chất lượng,0
+user_0117,Tôi không hài lòng,0
+user_0010,Chất lượng tuyệt vời,1
+user_0083,Nhanh chóng và chuyên nghiệp,1
+user_0018,Không giống mô tả,0
+user_0017,Tôi hài lòng với dịch vụ,1
+user_0032,Tôi không hài lòng,0
+user_0085,Không giống mô tả,0
+user_0054,Không giống mô tả,0
+user_0015,Hỗ trợ khách hàng tuyệt vời,1
+user_0162,Dịch vụ tệ,0
+user_0124,Không giống mô tả,0
+user_0181,Rất đáng tiền,1
+user_0082,Rất đáng tiền,1
+user_0160,Tôi hài lòng với dịch vụ,1
+user_0158,Không giống mô tả,0
+user_0187,Giao hàng chậm,0
+user_0047,Sản phẩm kém chất lượng,0
+user_0182,Tôi hài lòng với dịch vụ,1
+user_0001,Nhanh chóng và chuyên nghiệp,1
+user_0161,Hỗ trợ không phản hồi,0
+user_0054,Giao hàng chậm,0
+user_0106,Chất lượng tuyệt vời,1
+user_0144,Sản phẩm kém chất lượng,0
+user_0003,Hỗ trợ không phản hồi,0
+user_0073,Sản phẩm rất tốt,1
+user_0079,Rất đáng tiền,1
+user_0083,Dịch vụ tệ,0
+user_0176,Nhanh chóng và chuyên nghiệp,1
+user_0186,Dịch vụ tệ,0
+user_0045,Chất lượng tuyệt vời,1
+user_0173,Nhanh chóng và chuyên nghiệp,1
+user_0010,Giao hàng chậm,0
+user_0040,Không giống mô tả,0
+user_0086,Nhanh chóng và chuyên nghiệp,1
+user_0191,Rất đáng tiền,1
+user_0077,Hỗ trợ không phản hồi,0
+user_0081,Dịch vụ tệ,0
+user_0054,Tôi không hài lòng,0
+user_0091,Tôi hài lòng với dịch vụ,1
+user_0072,Tôi không hài lòng,0
+user_0097,Sản phẩm kém chất lượng,0
+user_0147,Sản phẩm kém chất lượng,0
+user_0153,Chất lượng tuyệt vời,1
+user_0181,Hỗ trợ không phản hồi,0
+user_0009,Sản phẩm rất tốt,1
+user_0128,Tôi không hài lòng,0
+user_0116,Tôi không hài lòng,0
+user_0056,Sản phẩm kém chất lượng,0
+user_0029,Sản phẩm rất tốt,1
+user_0200,Sản phẩm rất tốt,1
+user_0114,Giao hàng chậm,0
+user_0129,Chất lượng tuyệt vời,1
+user_0124,Không giống mô tả,0
+user_0080,Sản phẩm kém chất lượng,0
+user_0197,Không giống mô tả,0
+user_0174,Sản phẩm kém chất lượng,0
+user_0186,Nhanh chóng và chuyên nghiệp,1
+user_0183,Dịch vụ tệ,0
+user_0002,Sản phẩm rất tốt,1
+user_0176,Dịch vụ tệ,0
+user_0086,Sản phẩm rất tốt,1
+user_0027,Hỗ trợ không phản hồi,0
+user_0191,Rất đáng tiền,1
+user_0195,Tôi hài lòng với dịch vụ,1
+user_0083,Chất lượng tuyệt vời,1
+user_0071,Giao hàng chậm,0
+user_0172,Tôi hài lòng với dịch vụ,1
+user_0041,Sản phẩm rất tốt,1
+user_0160,Dịch vụ tệ,0
+user_0053,Không giống mô tả,0
+user_0082,Hỗ trợ khách hàng tuyệt vời,1
+user_0073,Sản phẩm kém chất lượng,0
+user_0019,Chất lượng tuyệt vời,1
+user_0139,Tôi hài lòng với dịch vụ,1
+user_0008,Hỗ trợ khách hàng tuyệt vời,1
+user_0013,Sản phẩm rất tốt,1
+user_0023,Tôi hài lòng với dịch vụ,1
+user_0181,Không giống mô tả,0
+user_0162,Hỗ trợ không phản hồi,0
+user_0115,Tôi không hài lòng,0
+user_0086,Hỗ trợ không phản hồi,0
+user_0195,Không giống mô tả,0
+user_0021,Giao hàng chậm,0
+user_0146,Hỗ trợ khách hàng tuyệt vời,1
+user_0120,Chất lượng tuyệt vời,1
+user_0176,Giao hàng chậm,0
+user_0121,Tôi hài lòng với dịch vụ,1
+user_0037,Không giống mô tả,0
+user_0067,Giao hàng chậm,0
+user_0047,Hỗ trợ không phản hồi,0
+user_0085,Tôi không hài lòng,0
+user_0117,Sản phẩm rất tốt,1
+user_0122,Nhanh chóng và chuyên nghiệp,1
+user_0119,Tôi không hài lòng,0
+user_0197,Rất đáng tiền,1
+user_0033,Giao hàng chậm,0
+user_0183,Tôi không hài lòng,0
+user_0143,Tôi không hài lòng,0
+user_0137,Rất đáng tiền,1
+user_0106,Tôi hài lòng với dịch vụ,1
+user_0141,Nhanh chóng và chuyên nghiệp,1
+user_0099,Tôi hài lòng với dịch vụ,1
+user_0178,Giao hàng chậm,0
+user_0146,Không giống mô tả,0
+user_0178,Hỗ trợ khách hàng tuyệt vời,1
+user_0172,Hỗ trợ khách hàng tuyệt vời,1
+user_0147,Dịch vụ tệ,0
+user_0152,Tôi không hài lòng,0
+user_0143,Nhanh chóng và chuyên nghiệp,1
+user_0046,Nhanh chóng và chuyên nghiệp,1
+user_0018,Hỗ trợ không phản hồi,0
+user_0153,Giao hàng chậm,0
+user_0084,Hỗ trợ khách hàng tuyệt vời,1
+user_0016,Tôi hài lòng với dịch vụ,1
+user_0149,Hỗ trợ không phản hồi,0
+user_0001,Hỗ trợ không phản hồi,0
+user_0039,Chất lượng tuyệt vời,1
+user_0100,Giao hàng chậm,0
+user_0051,Chất lượng tuyệt vời,1
+user_0077,Hỗ trợ không phản hồi,0
+user_0078,Giao hàng chậm,0
+user_0184,Tôi không hài lòng,0
+user_0023,Không giống mô tả,0
+user_0131,Tôi hài lòng với dịch vụ,1
+user_0076,Rất đáng tiền,1
+user_0014,Rất đáng tiền,1
+user_0092,Chất lượng tuyệt vời,1
+user_0008,Hỗ trợ khách hàng tuyệt vời,1
+user_0152,Chất lượng tuyệt vời,1
+user_0183,Nhanh chóng và chuyên nghiệp,1
+user_0112,Hỗ trợ không phản hồi,0
+user_0045,Tôi hài lòng với dịch vụ,1
+user_0143,Chất lượng tuyệt vời,1
+user_0107,Hỗ trợ khách hàng tuyệt vời,1
+user_0033,Sản phẩm rất tốt,1
+user_0166,Hỗ trợ khách hàng tuyệt vời,1
+user_0125,Sản phẩm kém chất lượng,0
+user_0022,Nhanh chóng và chuyên nghiệp,1
+user_0117,Hỗ trợ không phản hồi,0
+user_0155,Không giống mô tả,0
+user_0047,Nhanh chóng và chuyên nghiệp,1
+user_0142,Giao hàng chậm,0
+user_0091,Nhanh chóng và chuyên nghiệp,1
+user_0155,Nhanh chóng và chuyên nghiệp,1
+user_0188,Rất đáng tiền,1
+user_0069,Rất đáng tiền,1
+user_0148,Sản phẩm rất tốt,1
+user_0146,Chất lượng tuyệt vời,1
+user_0029,Hỗ trợ không phản hồi,0
+user_0021,Hỗ trợ khách hàng tuyệt vời,1
+user_0135,Tôi không hài lòng,0
+user_0120,Không giống mô tả,0
+user_0157,Nhanh chóng và chuyên nghiệp,1
+user_0162,Hỗ trợ không phản hồi,0
+user_0020,Không giống mô tả,0
+user_0149,Sản phẩm rất tốt,1
+user_0088,Dịch vụ tệ,0
+user_0121,Nhanh chóng và chuyên nghiệp,1
+user_0147,Giao hàng chậm,0
+user_0091,Tôi không hài lòng,0
+user_0075,Hỗ trợ khách hàng tuyệt vời,1
+user_0153,Hỗ trợ không phản hồi,0
+user_0145,Hỗ trợ khách hàng tuyệt vời,1
+user_0122,Không giống mô tả,0
+user_0014,Tôi không hài lòng,0
+user_0189,Tôi không hài lòng,0
+user_0125,Rất đáng tiền,1
+user_0020,Tôi không hài lòng,0
+user_0065,Chất lượng tuyệt vời,1
+user_0071,Dịch vụ tệ,0
+user_0190,Tôi hài lòng với dịch vụ,1
+user_0152,Hỗ trợ không phản hồi,0
+user_0115,Tôi hài lòng với dịch vụ,1
+user_0067,Sản phẩm kém chất lượng,0
+user_0125,Rất đáng tiền,1
+user_0009,Sản phẩm rất tốt,1
+user_0038,Sản phẩm kém chất lượng,0
+user_0127,Giao hàng chậm,0
+user_0198,Hỗ trợ khách hàng tuyệt vời,1
+user_0113,Sản phẩm kém chất lượng,0
+user_0054,Tôi không hài lòng,0
+user_0014,Dịch vụ tệ,0
+user_0014,Nhanh chóng và chuyên nghiệp,1
+user_0122,Hỗ trợ khách hàng tuyệt vời,1
+user_0193,Sản phẩm kém chất lượng,0
+user_0098,Giao hàng chậm,0
+user_0122,Rất đáng tiền,1
+user_0112,Nhanh chóng và chuyên nghiệp,1
+user_0098,Không giống mô tả,0
+user_0175,Dịch vụ tệ,0
+user_0137,Giao hàng chậm,0
+user_0157,Tôi không hài lòng,0
+user_0086,Sản phẩm rất tốt,1
+user_0066,Giao hàng chậm,0
+user_0119,Hỗ trợ không phản hồi,0
+user_0062,Không giống mô tả,0
+user_0198,Chất lượng tuyệt vời,1
+user_0174,Sản phẩm kém chất lượng,0
+user_0081,Hỗ trợ không phản hồi,0
+user_0003,Dịch vụ tệ,0
+user_0106,Sản phẩm rất tốt,1
+user_0176,Tôi hài lòng với dịch vụ,1
+user_0186,Tôi hài lòng với dịch vụ,1
+user_0009,Sản phẩm rất tốt,1
+user_0015,Hỗ trợ không phản hồi,0
+user_0056,Hỗ trợ không phản hồi,0
+user_0032,Dịch vụ tệ,0
+user_0023,Sản phẩm kém chất lượng,0
+user_0097,Hỗ trợ không phản hồi,0
+user_0145,Sản phẩm kém chất lượng,0
+user_0029,Tôi không hài lòng,0
+user_0076,Sản phẩm rất tốt,1
+user_0164,Chất lượng tuyệt vời,1
+user_0197,Hỗ trợ khách hàng tuyệt vời,1
+user_0198,Tôi không hài lòng,0
+user_0042,Tôi không hài lòng,0
+user_0199,Nhanh chóng và chuyên nghiệp,1
+user_0086,Tôi không hài lòng,0
+user_0068,Sản phẩm rất tốt,1
+user_0126,Sản phẩm kém chất lượng,0
+user_0157,Hỗ trợ khách hàng tuyệt vời,1
+user_0126,Rất đáng tiền,1
+user_0197,Rất đáng tiền,1
+user_0165,Nhanh chóng và chuyên nghiệp,1
+user_0184,Sản phẩm rất tốt,1
+user_0019,Hỗ trợ khách hàng tuyệt vời,1
+user_0065,Dịch vụ tệ,0
+user_0128,Hỗ trợ khách hàng tuyệt vời,1
+user_0001,Hỗ trợ không phản hồi,0
+user_0100,Hỗ trợ khách hàng tuyệt vời,1
+user_0085,Không giống mô tả,0
+user_0001,Giao hàng chậm,0
+user_0123,Hỗ trợ khách hàng tuyệt vời,1
+user_0200,Dịch vụ tệ,0
+user_0139,Nhanh chóng và chuyên nghiệp,1
+user_0177,Giao hàng chậm,0
+user_0032,Tôi không hài lòng,0
+user_0086,Giao hàng chậm,0
+user_0015,Hỗ trợ không phản hồi,0
+user_0024,Chất lượng tuyệt vời,1
+user_0021,Tôi không hài lòng,0
+user_0166,Rất đáng tiền,1
+user_0011,Hỗ trợ không phản hồi,0
+user_0049,Nhanh chóng và chuyên nghiệp,1
+user_0028,Tôi không hài lòng,0
+user_0125,Hỗ trợ khách hàng tuyệt vời,1
+user_0113,Sản phẩm kém chất lượng,0
+user_0010,Hỗ trợ khách hàng tuyệt vời,1
+user_0152,Nhanh chóng và chuyên nghiệp,1
+user_0017,Hỗ trợ không phản hồi,0
+user_0079,Nhanh chóng và chuyên nghiệp,1
+user_0005,Sản phẩm rất tốt,1
+user_0087,Dịch vụ tệ,0
+user_0104,Hỗ trợ khách hàng tuyệt vời,1
+user_0171,Hỗ trợ không phản hồi,0
+user_0138,Rất đáng tiền,1
+user_0060,Dịch vụ tệ,0
+user_0189,Hỗ trợ khách hàng tuyệt vời,1
+user_0005,Rất đáng tiền,1
+user_0012,Hỗ trợ khách hàng tuyệt vời,1
+user_0034,Hỗ trợ khách hàng tuyệt vời,1
+user_0013,Dịch vụ tệ,0
+user_0117,Không giống mô tả,0
+user_0017,Dịch vụ tệ,0
+user_0030,Rất đáng tiền,1
+user_0057,Tôi hài lòng với dịch vụ,1
+user_0110,Hỗ trợ khách hàng tuyệt vời,1
+user_0174,Sản phẩm rất tốt,1
+user_0176,Sản phẩm kém chất lượng,0
+user_0083,Sản phẩm kém chất lượng,0
+user_0196,Tôi hài lòng với dịch vụ,1
+user_0086,Chất lượng tuyệt vời,1
+user_0037,Sản phẩm kém chất lượng,0
+user_0179,Tôi hài lòng với dịch vụ,1
+user_0113,Rất đáng tiền,1
+user_0011,Hỗ trợ khách hàng tuyệt vời,1
+user_0157,Tôi hài lòng với dịch vụ,1
+user_0005,Dịch vụ tệ,0
+user_0002,Sản phẩm rất tốt,1
+user_0181,Tôi không hài lòng,0
+user_0107,Giao hàng chậm,0
+user_0178,Tôi hài lòng với dịch vụ,1
+user_0164,Nhanh chóng và chuyên nghiệp,1
+user_0106,Tôi hài lòng với dịch vụ,1
+user_0157,Không giống mô tả,0
+user_0047,Không giống mô tả,0
+user_0023,Tôi không hài lòng,0
+user_0090,Rất đáng tiền,1
+user_0061,Rất đáng tiền,1
+user_0025,Không giống mô tả,0
+user_0130,Hỗ trợ khách hàng tuyệt vời,1
+user_0169,Sản phẩm rất tốt,1
+user_0050,Tôi hài lòng với dịch vụ,1
+user_0176,Giao hàng chậm,0
+user_0128,Hỗ trợ khách hàng tuyệt vời,1
+user_0012,Chất lượng tuyệt vời,1
+user_0073,Chất lượng tuyệt vời,1
+user_0086,Giao hàng chậm,0
+user_0012,Sản phẩm rất tốt,1
+user_0138,Sản phẩm rất tốt,1
+user_0125,Dịch vụ tệ,0
+user_0061,Không giống mô tả,0
+user_0149,Tôi hài lòng với dịch vụ,1
+user_0192,Tôi không hài lòng,0
+user_0059,Tôi không hài lòng,0
+user_0059,Hỗ trợ khách hàng tuyệt vời,1
+user_0106,Giao hàng chậm,0
+user_0057,Rất đáng tiền,1
+user_0125,Nhanh chóng và chuyên nghiệp,1
+user_0038,Rất đáng tiền,1
+user_0117,Chất lượng tuyệt vời,1
+user_0035,Tôi hài lòng với dịch vụ,1
+user_0162,Chất lượng tuyệt vời,1
+user_0052,Sản phẩm rất tốt,1
+user_0178,Tôi không hài lòng,0
+user_0035,Nhanh chóng và chuyên nghiệp,1
+user_0118,Chất lượng tuyệt vời,1
+user_0057,Không giống mô tả,0
+user_0041,Hỗ trợ không phản hồi,0
+user_0157,Không giống mô tả,0
+user_0142,Dịch vụ tệ,0
+user_0106,Giao hàng chậm,0
+user_0056,Giao hàng chậm,0
+user_0072,Nhanh chóng và chuyên nghiệp,1
+user_0189,Sản phẩm kém chất lượng,0
+user_0084,Tôi hài lòng với dịch vụ,1
+user_0152,Không giống mô tả,0
+user_0002,Sản phẩm rất tốt,1
+user_0011,Hỗ trợ không phản hồi,0
+user_0197,Giao hàng chậm,0
+user_0136,Hỗ trợ khách hàng tuyệt vời,1
+user_0026,Tôi hài lòng với dịch vụ,1
+user_0022,Dịch vụ tệ,0
+user_0178,Sản phẩm kém chất lượng,0
+user_0034,Tôi hài lòng với dịch vụ,1
+user_0166,Dịch vụ tệ,0
+user_0123,Sản phẩm kém chất lượng,0
+user_0181,Rất đáng tiền,1
+user_0192,Giao hàng chậm,0
+user_0119,Hỗ trợ không phản hồi,0
+user_0104,Chất lượng tuyệt vời,1
+user_0161,Hỗ trợ khách hàng tuyệt vời,1
+user_0001,Dịch vụ tệ,0
+user_0099,Tôi không hài lòng,0
+user_0136,Nhanh chóng và chuyên nghiệp,1
+user_0193,Rất đáng tiền,1
+user_0139,Sản phẩm kém chất lượng,0
+user_0176,Chất lượng tuyệt vời,1
+user_0189,Không giống mô tả,0
+user_0173,Sản phẩm rất tốt,1
+user_0029,Nhanh chóng và chuyên nghiệp,1
+user_0159,Chất lượng tuyệt vời,1
+user_0045,Hỗ trợ không phản hồi,0
+user_0018,Sản phẩm kém chất lượng,0
+user_0036,Sản phẩm kém chất lượng,0
+user_0139,Nhanh chóng và chuyên nghiệp,1
+user_0189,Không giống mô tả,0
+user_0180,Hỗ trợ khách hàng tuyệt vời,1
+user_0195,Chất lượng tuyệt vời,1
+user_0069,Giao hàng chậm,0
+user_0071,Chất lượng tuyệt vời,1
+user_0089,Rất đáng tiền,1
+user_0135,Giao hàng chậm,0
+user_0182,Không giống mô tả,0
+user_0075,Chất lượng tuyệt vời,1
+user_0173,Dịch vụ tệ,0
+user_0049,Giao hàng chậm,0
+user_0023,Tôi hài lòng với dịch vụ,1
+user_0074,Dịch vụ tệ,0
+user_0028,Sản phẩm rất tốt,1
+user_0179,Tôi hài lòng với dịch vụ,1
+user_0053,Hỗ trợ không phản hồi,0
+user_0006,Hỗ trợ khách hàng tuyệt vời,1
+user_0139,Giao hàng chậm,0
+user_0089,Hỗ trợ khách hàng tuyệt vời,1
+user_0166,Tôi hài lòng với dịch vụ,1
+user_0017,Tôi hài lòng với dịch vụ,1
+user_0134,Giao hàng chậm,0
+user_0149,Hỗ trợ khách hàng tuyệt vời,1
+user_0084,Hỗ trợ khách hàng tuyệt vời,1
+user_0179,Không giống mô tả,0
+user_0114,Rất đáng tiền,1
+user_0034,Tôi không hài lòng,0
+user_0044,Sản phẩm kém chất lượng,0
+user_0124,Chất lượng tuyệt vời,1
+user_0198,Sản phẩm kém chất lượng,0
+user_0091,Tôi hài lòng với dịch vụ,1
+user_0159,Hỗ trợ không phản hồi,0
+user_0138,Tôi hài lòng với dịch vụ,1
+user_0182,Hỗ trợ không phản hồi,0
+user_0040,Sản phẩm rất tốt,1
+user_0011,Không giống mô tả,0
+user_0033,Chất lượng tuyệt vời,1
+user_0048,Hỗ trợ khách hàng tuyệt vời,1
+user_0009,Tôi không hài lòng,0
+user_0038,Rất đáng tiền,1
+user_0042,Dịch vụ tệ,0
+user_0007,Nhanh chóng và chuyên nghiệp,1
+user_0197,Nhanh chóng và chuyên nghiệp,1
+user_0082,Hỗ trợ khách hàng tuyệt vời,1
+user_0140,Tôi không hài lòng,0
+user_0166,Giao hàng chậm,0
+user_0075,Không giống mô tả,0
+user_0171,Rất đáng tiền,1
+user_0187,Giao hàng chậm,0
+user_0087,Hỗ trợ không phản hồi,0
+user_0123,Sản phẩm kém chất lượng,0
+user_0174,Tôi không hài lòng,0
+user_0007,Tôi hài lòng với dịch vụ,1
+user_0115,Chất lượng tuyệt vời,1
+user_0015,Sản phẩm kém chất lượng,0
+user_0150,Tôi không hài lòng,0
+user_0051,Rất đáng tiền,1
+user_0115,Dịch vụ tệ,0
+user_0132,Nhanh chóng và chuyên nghiệp,1
+user_0082,Không giống mô tả,0
+user_0015,Tôi không hài lòng,0
+user_0102,Nhanh chóng và chuyên nghiệp,1
+user_0095,Sản phẩm rất tốt,1
+user_0073,Chất lượng tuyệt vời,1
+user_0115,Dịch vụ tệ,0
+user_0056,Giao hàng chậm,0
+user_0190,Giao hàng chậm,0
+user_0074,Hỗ trợ khách hàng tuyệt vời,1
+user_0109,Giao hàng chậm,0
+user_0036,Không giống mô tả,0
+user_0023,Chất lượng tuyệt vời,1
+user_0122,Không giống mô tả,0
+user_0086,Rất đáng tiền,1
+user_0194,Sản phẩm rất tốt,1
+user_0105,Tôi không hài lòng,0
+user_0107,Nhanh chóng và chuyên nghiệp,1
+user_0182,Sản phẩm kém chất lượng,0
+user_0052,Nhanh chóng và chuyên nghiệp,1
+user_0075,Dịch vụ tệ,0
+user_0078,Tôi không hài lòng,0
+user_0127,Giao hàng chậm,0
+user_0058,Sản phẩm rất tốt,1
+user_0040,Hỗ trợ khách hàng tuyệt vời,1
+user_0163,Hỗ trợ khách hàng tuyệt vời,1
+user_0171,Giao hàng chậm,0
+user_0046,Hỗ trợ khách hàng tuyệt vời,1
+user_0166,Sản phẩm rất tốt,1
+user_0196,Sản phẩm rất tốt,1
+user_0154,Không giống mô tả,0
+user_0124,Tôi không hài lòng,0
+user_0161,Hỗ trợ không phản hồi,0
+user_0031,Hỗ trợ khách hàng tuyệt vời,1
+user_0148,Chất lượng tuyệt vời,1
+user_0042,Sản phẩm kém chất lượng,0
+user_0082,Hỗ trợ khách hàng tuyệt vời,1
+user_0035,Sản phẩm rất tốt,1
+user_0070,Hỗ trợ khách hàng tuyệt vời,1
+user_0092,Chất lượng tuyệt vời,1
+user_0136,Dịch vụ tệ,0
+user_0132,Hỗ trợ khách hàng tuyệt vời,1
+user_0047,Không giống mô tả,0
+user_0193,Chất lượng tuyệt vời,1
+user_0081,Hỗ trợ không phản hồi,0
+user_0078,Hỗ trợ khách hàng tuyệt vời,1
+user_0177,Rất đáng tiền,1
+user_0149,Tôi hài lòng với dịch vụ,1
+user_0004,Chất lượng tuyệt vời,1
+user_0096,Giao hàng chậm,0
+user_0088,Sản phẩm kém chất lượng,0
+user_0027,Rất đáng tiền,1
+user_0057,Không giống mô tả,0
+user_0158,Không giống mô tả,0
+user_0137,Hỗ trợ không phản hồi,0
+user_0194,Giao hàng chậm,0
+user_0118,Dịch vụ tệ,0
+user_0034,Giao hàng chậm,0
+user_0090,Chất lượng tuyệt vời,1
+user_0036,Không giống mô tả,0
+user_0134,Tôi không hài lòng,0
+user_0045,Dịch vụ tệ,0
+user_0191,Sản phẩm kém chất lượng,0
+user_0033,Sản phẩm kém chất lượng,0
+user_0177,Tôi hài lòng với dịch vụ,1
+user_0054,Sản phẩm rất tốt,1
+user_0109,Dịch vụ tệ,0
+user_0020,Nhanh chóng và chuyên nghiệp,1
+user_0194,Tôi hài lòng với dịch vụ,1
+user_0028,Hỗ trợ khách hàng tuyệt vời,1
+user_0132,Giao hàng chậm,0
+user_0031,Dịch vụ tệ,0
+user_0017,Sản phẩm rất tốt,1
+user_0194,Sản phẩm rất tốt,1
+user_0155,Tôi hài lòng với dịch vụ,1
+user_0048,Dịch vụ tệ,0
+user_0024,Hỗ trợ khách hàng tuyệt vời,1
+user_0072,Tôi không hài lòng,0
+user_0091,Rất đáng tiền,1
+user_0200,Sản phẩm kém chất lượng,0
+user_0130,Dịch vụ tệ,0
+user_0149,Không giống mô tả,0
+user_0056,Tôi không hài lòng,0
+user_0044,Không giống mô tả,0
+user_0002,Dịch vụ tệ,0
+user_0055,Hỗ trợ không phản hồi,0
+user_0122,Rất đáng tiền,1
+user_0048,Sản phẩm rất tốt,1
+user_0047,Giao hàng chậm,0
+user_0109,Tôi hài lòng với dịch vụ,1
+user_0105,Chất lượng tuyệt vời,1
+user_0032,Rất đáng tiền,1
+user_0035,Chất lượng tuyệt vời,1
+user_0181,Hỗ trợ khách hàng tuyệt vời,1
+user_0011,Nhanh chóng và chuyên nghiệp,1
+user_0030,Nhanh chóng và chuyên nghiệp,1
+user_0154,Hỗ trợ không phản hồi,0
+user_0114,Nhanh chóng và chuyên nghiệp,1
+user_0075,Giao hàng chậm,0
+user_0049,Giao hàng chậm,0
+user_0174,Sản phẩm rất tốt,1
+user_0173,Sản phẩm rất tốt,1
+user_0102,Hỗ trợ khách hàng tuyệt vời,1
+user_0174,Tôi hài lòng với dịch vụ,1
+user_0102,Rất đáng tiền,1
+user_0027,Sản phẩm kém chất lượng,0
+user_0017,Tôi hài lòng với dịch vụ,1
+user_0087,Nhanh chóng và chuyên nghiệp,1
+user_0032,Nhanh chóng và chuyên nghiệp,1
+user_0186,Hỗ trợ khách hàng tuyệt vời,1
+user_0197,Tôi không hài lòng,0
+user_0194,Hỗ trợ không phản hồi,0
+user_0103,Hỗ trợ khách hàng tuyệt vời,1
+user_0155,Giao hàng chậm,0
+user_0131,Nhanh chóng và chuyên nghiệp,1
+user_0028,Nhanh chóng và chuyên nghiệp,1
+user_0128,Tôi hài lòng với dịch vụ,1
+user_0008,Sản phẩm rất tốt,1
+user_0018,Sản phẩm rất tốt,1
+user_0046,Hỗ trợ khách hàng tuyệt vời,1
+user_0084,Rất đáng tiền,1
+user_0160,Sản phẩm rất tốt,1
+user_0170,Giao hàng chậm,0
+user_0120,Hỗ trợ khách hàng tuyệt vời,1
+user_0128,Chất lượng tuyệt vời,1
+user_0139,Rất đáng tiền,1
+user_0140,Sản phẩm rất tốt,1
+user_0111,Dịch vụ tệ,0
+user_0099,Nhanh chóng và chuyên nghiệp,1
+user_0114,Sản phẩm rất tốt,1
+user_0046,Tôi không hài lòng,0
+user_0181,Nhanh chóng và chuyên nghiệp,1
+user_0035,Nhanh chóng và chuyên nghiệp,1
+user_0125,Không giống mô tả,0
+user_0173,Rất đáng tiền,1
+user_0176,Giao hàng chậm,0
+user_0122,Sản phẩm kém chất lượng,0
+user_0130,Chất lượng tuyệt vời,1
+user_0127,Giao hàng chậm,0
+user_0158,Tôi không hài lòng,0
+user_0083,Rất đáng tiền,1
+user_0012,Chất lượng tuyệt vời,1
+user_0090,Không giống mô tả,0
+user_0007,Hỗ trợ không phản hồi,0
+user_0088,Nhanh chóng và chuyên nghiệp,1
+user_0089,Giao hàng chậm,0
+user_0090,Tôi hài lòng với dịch vụ,1
+user_0064,Chất lượng tuyệt vời,1
+user_0152,Hỗ trợ khách hàng tuyệt vời,1
+user_0017,Dịch vụ tệ,0
+user_0087,Rất đáng tiền,1
+user_0084,Hỗ trợ khách hàng tuyệt vời,1
+user_0109,Giao hàng chậm,0
+user_0069,Nhanh chóng và chuyên nghiệp,1
+user_0151,Chất lượng tuyệt vời,1
+user_0097,Tôi không hài lòng,0
+user_0147,Nhanh chóng và chuyên nghiệp,1
+user_0026,Sản phẩm kém chất lượng,0
+user_0087,Hỗ trợ khách hàng tuyệt vời,1
+user_0087,Chất lượng tuyệt vời,1
+user_0094,Sản phẩm kém chất lượng,0
+user_0128,Dịch vụ tệ,0
+user_0138,Chất lượng tuyệt vời,1
+user_0013,Rất đáng tiền,1
+user_0103,Không giống mô tả,0
+user_0191,Hỗ trợ không phản hồi,0
+user_0149,Chất lượng tuyệt vời,1
+user_0070,Rất đáng tiền,1
+user_0122,Chất lượng tuyệt vời,1
+user_0020,Tôi không hài lòng,0
+user_0130,Giao hàng chậm,0
+user_0170,Sản phẩm kém chất lượng,0
+user_0107,Rất đáng tiền,1
+user_0132,Rất đáng tiền,1
+user_0047,Hỗ trợ không phản hồi,0
+user_0181,Sản phẩm kém chất lượng,0
+user_0148,Hỗ trợ khách hàng tuyệt vời,1
+user_0191,Tôi không hài lòng,0
+user_0164,Không giống mô tả,0
+user_0197,Không giống mô tả,0
+user_0187,Không giống mô tả,0
+user_0052,Tôi hài lòng với dịch vụ,1
+user_0062,Hỗ trợ khách hàng tuyệt vời,1
+user_0196,Nhanh chóng và chuyên nghiệp,1
+user_0106,Sản phẩm rất tốt,1
+user_0163,Nhanh chóng và chuyên nghiệp,1
+user_0069,Hỗ trợ không phản hồi,0
+user_0042,Rất đáng tiền,1
+user_0061,Sản phẩm rất tốt,1
+user_0039,Tôi hài lòng với dịch vụ,1
+user_0080,Rất đáng tiền,1
+user_0112,Sản phẩm rất tốt,1
+user_0052,Tôi hài lòng với dịch vụ,1
+user_0008,Chất lượng tuyệt vời,1
+user_0169,Hỗ trợ không phản hồi,0
+user_0011,Giao hàng chậm,0
+user_0006,Sản phẩm rất tốt,1
+user_0081,Dịch vụ tệ,0
+user_0105,Hỗ trợ không phản hồi,0
+user_0169,Giao hàng chậm,0
+user_0186,Sản phẩm kém chất lượng,0
+user_0029,Không giống mô tả,0
+user_0031,Không giống mô tả,0
+user_0199,Tôi không hài lòng,0
+user_0128,Sản phẩm kém chất lượng,0
+user_0154,Chất lượng tuyệt vời,1
+user_0085,Hỗ trợ không phản hồi,0
+user_0100,Hỗ trợ không phản hồi,0
+user_0061,Sản phẩm kém chất lượng,0
+user_0037,Tôi hài lòng với dịch vụ,1
+user_0071,Chất lượng tuyệt vời,1
+user_0151,Rất đáng tiền,1
+user_0096,Dịch vụ tệ,0
+user_0082,Giao hàng chậm,0
+user_0175,Chất lượng tuyệt vời,1
+user_0038,Hỗ trợ khách hàng tuyệt vời,1
+user_0095,Dịch vụ tệ,0
+user_0166,Không giống mô tả,0
+user_0009,Hỗ trợ không phản hồi,0
+user_0014,Hỗ trợ không phản hồi,0
+user_0062,Nhanh chóng và chuyên nghiệp,1
+user_0080,Hỗ trợ không phản hồi,0
+user_0093,Hỗ trợ không phản hồi,0
+user_0032,Sản phẩm kém chất lượng,0
+user_0114,Nhanh chóng và chuyên nghiệp,1
+user_0066,Tôi hài lòng với dịch vụ,1
+user_0077,Tôi hài lòng với dịch vụ,1
+user_0113,Hỗ trợ không phản hồi,0
+user_0105,Tôi không hài lòng,0
+user_0021,Giao hàng chậm,0
+user_0121,Tôi không hài lòng,0
+user_0184,Sản phẩm rất tốt,1
+user_0042,Không giống mô tả,0
+user_0017,Rất đáng tiền,1
+user_0187,Hỗ trợ không phản hồi,0
+user_0084,Sản phẩm rất tốt,1
+user_0196,Hỗ trợ khách hàng tuyệt vời,1
+user_0048,Hỗ trợ không phản hồi,0
+user_0035,Tôi hài lòng với dịch vụ,1
+user_0161,Rất đáng tiền,1
+user_0022,Tôi hài lòng với dịch vụ,1
+user_0133,Hỗ trợ không phản hồi,0
+user_0196,Rất đáng tiền,1
+user_0176,Chất lượng tuyệt vời,1
+user_0116,Hỗ trợ khách hàng tuyệt vời,1
+user_0035,Hỗ trợ khách hàng tuyệt vời,1
+user_0152,Tôi không hài lòng,0
+user_0051,Chất lượng tuyệt vời,1
+user_0047,Nhanh chóng và chuyên nghiệp,1
+user_0147,Sản phẩm rất tốt,1
+user_0143,Hỗ trợ không phản hồi,0
+user_0059,Giao hàng chậm,0
+user_0051,Tôi hài lòng với dịch vụ,1
+user_0013,Nhanh chóng và chuyên nghiệp,1
+user_0154,Sản phẩm rất tốt,1
+user_0095,Rất đáng tiền,1
+user_0031,Rất đáng tiền,1
+user_0112,Giao hàng chậm,0
+user_0173,Tôi hài lòng với dịch vụ,1
+user_0183,Chất lượng tuyệt vời,1
+user_0074,Giao hàng chậm,0
+user_0034,Tôi hài lòng với dịch vụ,1
+user_0154,Chất lượng tuyệt vời,1
+user_0187,Giao hàng chậm,0
+user_0047,Tôi hài lòng với dịch vụ,1
+user_0008,Chất lượng tuyệt vời,1
+user_0061,Sản phẩm kém chất lượng,0
+user_0095,Hỗ trợ không phản hồi,0
+user_0118,Nhanh chóng và chuyên nghiệp,1
+user_0035,Hỗ trợ không phản hồi,0
+user_0102,Hỗ trợ không phản hồi,0
+user_0099,Hỗ trợ không phản hồi,0
+user_0153,Sản phẩm rất tốt,1
+user_0143,Chất lượng tuyệt vời,1
+user_0061,Chất lượng tuyệt vời,1
+user_0156,Không giống mô tả,0
+user_0182,Dịch vụ tệ,0
+user_0002,Rất đáng tiền,1
+user_0098,Nhanh chóng và chuyên nghiệp,1
+user_0172,Rất đáng tiền,1
+user_0011,Tôi không hài lòng,0
+user_0044,Tôi không hài lòng,0
+user_0120,Chất lượng tuyệt vời,1
+user_0182,Sản phẩm kém chất lượng,0
+user_0067,Sản phẩm rất tốt,1
+user_0033,Chất lượng tuyệt vời,1
+user_0192,Nhanh chóng và chuyên nghiệp,1
+user_0073,Tôi không hài lòng,0
+user_0157,Tôi không hài lòng,0
+user_0133,Tôi hài lòng với dịch vụ,1
+user_0081,Giao hàng chậm,0
+user_0196,Không giống mô tả,0
+user_0169,Giao hàng chậm,0
+user_0014,Sản phẩm rất tốt,1
+user_0059,Nhanh chóng và chuyên nghiệp,1
+user_0067,Nhanh chóng và chuyên nghiệp,1
+user_0112,Nhanh chóng và chuyên nghiệp,1
+user_0011,Hỗ trợ khách hàng tuyệt vời,1
+user_0144,Nhanh chóng và chuyên nghiệp,1
+user_0029,Sản phẩm kém chất lượng,0
+user_0032,Tôi hài lòng với dịch vụ,1
+user_0073,Tôi hài lòng với dịch vụ,1
+user_0192,Tôi không hài lòng,0
+user_0145,Không giống mô tả,0
+user_0055,Dịch vụ tệ,0
+user_0135,Sản phẩm kém chất lượng,0
+user_0107,Sản phẩm kém chất lượng,0
+user_0197,Sản phẩm rất tốt,1
+user_0085,Hỗ trợ khách hàng tuyệt vời,1
+user_0175,Chất lượng tuyệt vời,1
+user_0152,Dịch vụ tệ,0
+user_0083,Sản phẩm rất tốt,1
+user_0118,Hỗ trợ không phản hồi,0
+user_0123,Chất lượng tuyệt vời,1
+user_0153,Tôi không hài lòng,0
+user_0012,Giao hàng chậm,0
+user_0084,Hỗ trợ không phản hồi,0
+user_0146,Sản phẩm rất tốt,1
+user_0165,Sản phẩm rất tốt,1
+user_0191,Rất đáng tiền,1
+user_0098,Chất lượng tuyệt vời,1
+user_0046,Nhanh chóng và chuyên nghiệp,1
+user_0023,Tôi hài lòng với dịch vụ,1
+user_0042,Nhanh chóng và chuyên nghiệp,1
+user_0073,Hỗ trợ không phản hồi,0
+user_0040,Nhanh chóng và chuyên nghiệp,1
+user_0111,Tôi không hài lòng,0
+user_0176,Tôi không hài lòng,0
+user_0171,Chất lượng tuyệt vời,1
+user_0132,Nhanh chóng và chuyên nghiệp,1
+user_0100,Rất đáng tiền,1
+user_0154,Nhanh chóng và chuyên nghiệp,1
+user_0095,Giao hàng chậm,0
+user_0162,Sản phẩm rất tốt,1
+user_0132,Nhanh chóng và chuyên nghiệp,1
+user_0174,Hỗ trợ khách hàng tuyệt vời,1
+user_0183,Nhanh chóng và chuyên nghiệp,1
+user_0135,Không giống mô tả,0
+user_0022,Nhanh chóng và chuyên nghiệp,1
+user_0021,Giao hàng chậm,0
+user_0077,Tôi hài lòng với dịch vụ,1
+user_0176,Sản phẩm kém chất lượng,0
+user_0134,Rất đáng tiền,1
+user_0013,Dịch vụ tệ,0
+user_0132,Nhanh chóng và chuyên nghiệp,1
+user_0106,Hỗ trợ khách hàng tuyệt vời,1
+user_0185,Tôi không hài lòng,0
+user_0091,Sản phẩm rất tốt,1
+user_0197,Dịch vụ tệ,0
+user_0190,Sản phẩm kém chất lượng,0
+user_0047,Dịch vụ tệ,0
+user_0022,Hỗ trợ khách hàng tuyệt vời,1
+user_0077,Hỗ trợ khách hàng tuyệt vời,1
+user_0117,Giao hàng chậm,0
+user_0160,Tôi không hài lòng,0
+user_0048,Sản phẩm rất tốt,1
+user_0192,Tôi không hài lòng,0
+user_0173,Rất đáng tiền,1
+user_0005,Sản phẩm rất tốt,1
+user_0004,Nhanh chóng và chuyên nghiệp,1
+user_0118,Hỗ trợ không phản hồi,0
+user_0191,Giao hàng chậm,0
+user_0078,Không giống mô tả,0
+user_0093,Hỗ trợ không phản hồi,0
+user_0173,Chất lượng tuyệt vời,1
+user_0023,Sản phẩm rất tốt,1
+user_0049,Sản phẩm rất tốt,1
+user_0179,Dịch vụ tệ,0
+user_0054,Tôi hài lòng với dịch vụ,1
+user_0167,Hỗ trợ khách hàng tuyệt vời,1
+user_0138,Chất lượng tuyệt vời,1
+user_0198,Nhanh chóng và chuyên nghiệp,1
+user_0109,Tôi hài lòng với dịch vụ,1
+user_0040,Giao hàng chậm,0
+user_0125,Nhanh chóng và chuyên nghiệp,1
+user_0150,Chất lượng tuyệt vời,1
+user_0146,Giao hàng chậm,0
+user_0014,Sản phẩm rất tốt,1
+user_0162,Giao hàng chậm,0
+user_0107,Hỗ trợ không phản hồi,0
+user_0149,Không giống mô tả,0
+user_0075,Nhanh chóng và chuyên nghiệp,1
+user_0125,Hỗ trợ không phản hồi,0
+user_0157,Giao hàng chậm,0
+user_0060,Không giống mô tả,0
+user_0005,Chất lượng tuyệt vời,1
+user_0142,Hỗ trợ khách hàng tuyệt vời,1
+user_0107,Dịch vụ tệ,0
+user_0127,Hỗ trợ không phản hồi,0
+user_0089,Nhanh chóng và chuyên nghiệp,1
+user_0006,Hỗ trợ khách hàng tuyệt vời,1
+user_0050,Nhanh chóng và chuyên nghiệp,1
+user_0060,Không giống mô tả,0
+user_0176,Rất đáng tiền,1
+user_0184,Sản phẩm kém chất lượng,0
+user_0076,Giao hàng chậm,0
+user_0107,Hỗ trợ không phản hồi,0
+user_0168,Giao hàng chậm,0
+user_0042,Tôi không hài lòng,0
+user_0177,Hỗ trợ không phản hồi,0
+user_0124,Tôi hài lòng với dịch vụ,1
+user_0041,Dịch vụ tệ,0
+user_0107,Giao hàng chậm,0
+user_0078,Rất đáng tiền,1
+user_0013,Tôi không hài lòng,0
+user_0067,Tôi hài lòng với dịch vụ,1
+user_0045,Không giống mô tả,0
+user_0009,Tôi không hài lòng,0
+user_0111,Tôi hài lòng với dịch vụ,1
+user_0031,Giao hàng chậm,0
+user_0067,Tôi không hài lòng,0
+user_0197,Rất đáng tiền,1
+user_0069,Hỗ trợ không phản hồi,0
+user_0132,Dịch vụ tệ,0
+user_0181,Nhanh chóng và chuyên nghiệp,1
+user_0118,Dịch vụ tệ,0
+user_0028,Không giống mô tả,0
+user_0027,Dịch vụ tệ,0
+user_0130,Hỗ trợ khách hàng tuyệt vời,1
+user_0031,Tôi không hài lòng,0
+user_0041,Hỗ trợ không phản hồi,0
+user_0114,Giao hàng chậm,0
+user_0188,Sản phẩm kém chất lượng,0
+user_0166,Tôi hài lòng với dịch vụ,1
+user_0032,Giao hàng chậm,0
+user_0107,Dịch vụ tệ,0
+user_0063,Giao hàng chậm,0
+user_0088,Tôi hài lòng với dịch vụ,1
+user_0022,Hỗ trợ khách hàng tuyệt vời,1
+user_0194,Hỗ trợ khách hàng tuyệt vời,1
+user_0171,Rất đáng tiền,1
+user_0108,Sản phẩm kém chất lượng,0
+user_0110,Nhanh chóng và chuyên nghiệp,1
+user_0118,Không giống mô tả,0
+user_0175,Sản phẩm rất tốt,1
+user_0114,Sản phẩm rất tốt,1
+user_0184,Dịch vụ tệ,0
+user_0022,Nhanh chóng và chuyên nghiệp,1
+user_0198,Sản phẩm rất tốt,1
+user_0101,Hỗ trợ không phản hồi,0
+user_0165,Rất đáng tiền,1
+user_0015,Hỗ trợ không phản hồi,0
+user_0170,Tôi không hài lòng,0
+user_0108,Hỗ trợ khách hàng tuyệt vời,1
+user_0180,Tôi không hài lòng,0
+user_0185,Tôi không hài lòng,0
+user_0003,Không giống mô tả,0
+user_0157,Hỗ trợ không phản hồi,0
+user_0104,Tôi hài lòng với dịch vụ,1
+user_0140,Không giống mô tả,0
+user_0167,Chất lượng tuyệt vời,1
+user_0167,Tôi hài lòng với dịch vụ,1
+user_0078,Rất đáng tiền,1
+user_0086,Hỗ trợ khách hàng tuyệt vời,1
+user_0190,Không giống mô tả,0
+user_0139,Sản phẩm rất tốt,1
+user_0131,Không giống mô tả,0
+user_0088,Sản phẩm kém chất lượng,0
+user_0006,Rất đáng tiền,1
+user_0152,Chất lượng tuyệt vời,1
+user_0186,Rất đáng tiền,1
+user_0029,Tôi không hài lòng,0
+user_0067,Tôi không hài lòng,0
+user_0032,Hỗ trợ khách hàng tuyệt vời,1
+user_0032,Rất đáng tiền,1
+user_0189,Chất lượng tuyệt vời,1
+user_0061,Không giống mô tả,0
+user_0145,Hỗ trợ không phản hồi,0
+user_0171,Không giống mô tả,0
+user_0060,Chất lượng tuyệt vời,1
+user_0171,Hỗ trợ không phản hồi,0
+user_0147,Hỗ trợ không phản hồi,0
+user_0097,Sản phẩm kém chất lượng,0
+user_0027,Rất đáng tiền,1
+user_0050,Tôi không hài lòng,0
+user_0117,Hỗ trợ khách hàng tuyệt vời,1
+user_0109,Dịch vụ tệ,0
+user_0024,Tôi hài lòng với dịch vụ,1
+user_0122,Sản phẩm rất tốt,1
+user_0095,Giao hàng chậm,0
+user_0151,Giao hàng chậm,0
+user_0068,Hỗ trợ không phản hồi,0
+user_0109,Hỗ trợ không phản hồi,0
+user_0126,Giao hàng chậm,0
+user_0042,Tôi hài lòng với dịch vụ,1
+user_0125,Sản phẩm kém chất lượng,0
+user_0181,Không giống mô tả,0
+user_0031,Giao hàng chậm,0
+user_0122,Tôi hài lòng với dịch vụ,1
+user_0144,Sản phẩm rất tốt,1
+user_0155,Dịch vụ tệ,0
+user_0031,Chất lượng tuyệt vời,1
+user_0011,Dịch vụ tệ,0
+user_0096,Chất lượng tuyệt vời,1
+user_0078,Sản phẩm rất tốt,1
+user_0037,Rất đáng tiền,1
+user_0108,Chất lượng tuyệt vời,1
+user_0073,Hỗ trợ khách hàng tuyệt vời,1
+user_0126,Rất đáng tiền,1
+user_0090,Sản phẩm rất tốt,1
+user_0107,Chất lượng tuyệt vời,1
+user_0145,Chất lượng tuyệt vời,1
+user_0097,Hỗ trợ khách hàng tuyệt vời,1
+user_0156,Tôi hài lòng với dịch vụ,1
+user_0130,Giao hàng chậm,0
+user_0171,Hỗ trợ khách hàng tuyệt vời,1
+user_0084,Rất đáng tiền,1
+user_0171,Giao hàng chậm,0
+user_0060,Tôi không hài lòng,0
+user_0139,Hỗ trợ khách hàng tuyệt vời,1
+user_0114,Hỗ trợ không phản hồi,0
+user_0023,Hỗ trợ không phản hồi,0
+user_0007,Hỗ trợ không phản hồi,0
+user_0080,Dịch vụ tệ,0
+user_0165,Sản phẩm kém chất lượng,0
+user_0159,Dịch vụ tệ,0
+user_0146,Giao hàng chậm,0
+user_0129,Dịch vụ tệ,0
+user_0169,Sản phẩm kém chất lượng,0
+user_0005,Tôi hài lòng với dịch vụ,1
+user_0063,Không giống mô tả,0
+user_0114,Rất đáng tiền,1
+user_0156,Rất đáng tiền,1
+user_0012,Sản phẩm rất tốt,1
+user_0088,Nhanh chóng và chuyên nghiệp,1
+user_0007,Tôi không hài lòng,0
+user_0098,Sản phẩm rất tốt,1
+user_0026,Tôi không hài lòng,0
+user_0037,Sản phẩm rất tốt,1
+user_0040,Nhanh chóng và chuyên nghiệp,1
+user_0174,Rất đáng tiền,1
+user_0084,Hỗ trợ khách hàng tuyệt vời,1
+user_0015,Sản phẩm rất tốt,1
+user_0082,Chất lượng tuyệt vời,1
+user_0067,Sản phẩm rất tốt,1
+user_0014,Rất đáng tiền,1
+user_0151,Rất đáng tiền,1
+user_0193,Dịch vụ tệ,0
+user_0069,Nhanh chóng và chuyên nghiệp,1
+user_0142,Nhanh chóng và chuyên nghiệp,1
+user_0008,Tôi hài lòng với dịch vụ,1
+user_0005,Rất đáng tiền,1
+user_0173,Rất đáng tiền,1
+user_0167,Tôi không hài lòng,0
+user_0146,Sản phẩm rất tốt,1
+user_0163,Sản phẩm kém chất lượng,0
+user_0096,Sản phẩm kém chất lượng,0
+user_0063,Giao hàng chậm,0
+user_0143,Sản phẩm rất tốt,1
+user_0119,Không giống mô tả,0
+user_0075,Sản phẩm kém chất lượng,0
+user_0001,Nhanh chóng và chuyên nghiệp,1
+user_0070,Hỗ trợ không phản hồi,0
+user_0098,Hỗ trợ không phản hồi,0
+user_0055,Không giống mô tả,0
+user_0073,Hỗ trợ khách hàng tuyệt vời,1
+user_0137,Tôi không hài lòng,0
+user_0023,Sản phẩm rất tốt,1
+user_0036,Tôi không hài lòng,0
+user_0111,Rất đáng tiền,1
+user_0082,Tôi không hài lòng,0
+user_0163,Hỗ trợ khách hàng tuyệt vời,1
+user_0116,Hỗ trợ khách hàng tuyệt vời,1
+user_0083,Nhanh chóng và chuyên nghiệp,1
+user_0154,Hỗ trợ khách hàng tuyệt vời,1
+user_0035,Dịch vụ tệ,0
+user_0156,Sản phẩm rất tốt,1
+user_0173,Rất đáng tiền,1
+user_0179,Giao hàng chậm,0
+user_0138,Hỗ trợ khách hàng tuyệt vời,1
+user_0167,Sản phẩm rất tốt,1
+user_0172,Sản phẩm rất tốt,1
+user_0091,Giao hàng chậm,0
+user_0154,Tôi hài lòng với dịch vụ,1
+user_0197,Dịch vụ tệ,0
+user_0032,Tôi hài lòng với dịch vụ,1
+user_0114,Hỗ trợ khách hàng tuyệt vời,1
+user_0006,Hỗ trợ không phản hồi,0
+user_0182,Sản phẩm rất tốt,1
+user_0158,Hỗ trợ không phản hồi,0
+user_0057,Nhanh chóng và chuyên nghiệp,1
+user_0093,Nhanh chóng và chuyên nghiệp,1
+user_0181,Sản phẩm kém chất lượng,0
+user_0002,Hỗ trợ khách hàng tuyệt vời,1
+user_0102,Chất lượng tuyệt vời,1
+user_0146,Sản phẩm kém chất lượng,0
+user_0142,Hỗ trợ khách hàng tuyệt vời,1
+user_0145,Không giống mô tả,0
+user_0145,Rất đáng tiền,1
+user_0033,Sản phẩm kém chất lượng,0
+user_0067,Sản phẩm kém chất lượng,0
+user_0134,Tôi không hài lòng,0
+user_0050,Dịch vụ tệ,0
+user_0178,Không giống mô tả,0
+user_0065,Giao hàng chậm,0
+user_0001,Hỗ trợ không phản hồi,0
+user_0173,Dịch vụ tệ,0
+user_0083,Nhanh chóng và chuyên nghiệp,1
+user_0071,Rất đáng tiền,1
+user_0120,Rất đáng tiền,1
+user_0195,Hỗ trợ khách hàng tuyệt vời,1
+user_0058,Nhanh chóng và chuyên nghiệp,1
+user_0137,Sản phẩm rất tốt,1
+user_0101,Sản phẩm rất tốt,1
+user_0147,Hỗ trợ không phản hồi,0
+user_0058,Giao hàng chậm,0
+user_0020,Sản phẩm kém chất lượng,0
+user_0043,Sản phẩm rất tốt,1
+user_0161,Dịch vụ tệ,0
+user_0123,Sản phẩm rất tốt,1
+user_0152,Tôi không hài lòng,0
+user_0065,Nhanh chóng và chuyên nghiệp,1
+user_0062,Dịch vụ tệ,0
+user_0086,Sản phẩm kém chất lượng,0
+user_0019,Không giống mô tả,0
+user_0113,Hỗ trợ không phản hồi,0
+user_0115,Dịch vụ tệ,0
+user_0016,Giao hàng chậm,0
+user_0081,Hỗ trợ không phản hồi,0
+user_0017,Dịch vụ tệ,0
+user_0114,Rất đáng tiền,1
+user_0161,Sản phẩm rất tốt,1
+user_0174,Sản phẩm rất tốt,1
+user_0076,Giao hàng chậm,0
+user_0025,Giao hàng chậm,0
+user_0060,Hỗ trợ không phản hồi,0
+user_0160,Nhanh chóng và chuyên nghiệp,1
+user_0119,Không giống mô tả,0
+user_0159,Hỗ trợ khách hàng tuyệt vời,1
+user_0173,Giao hàng chậm,0
+user_0133,Tôi hài lòng với dịch vụ,1
+user_0028,Rất đáng tiền,1
+user_0183,Tôi hài lòng với dịch vụ,1
+user_0147,Rất đáng tiền,1
+user_0066,Nhanh chóng và chuyên nghiệp,1
+user_0186,Sản phẩm kém chất lượng,0
+user_0063,Sản phẩm rất tốt,1
+user_0016,Rất đáng tiền,1
+user_0112,Hỗ trợ không phản hồi,0
+user_0194,Rất đáng tiền,1
+user_0139,Sản phẩm kém chất lượng,0
+user_0121,Chất lượng tuyệt vời,1
+user_0075,Sản phẩm rất tốt,1
+user_0133,Hỗ trợ không phản hồi,0
+user_0038,Rất đáng tiền,1
+user_0144,Giao hàng chậm,0
+user_0089,Tôi hài lòng với dịch vụ,1
+user_0164,Dịch vụ tệ,0
+user_0088,Nhanh chóng và chuyên nghiệp,1
+user_0178,Giao hàng chậm,0
+user_0154,Không giống mô tả,0
+user_0145,Không giống mô tả,0
+user_0077,Tôi hài lòng với dịch vụ,1
+user_0027,Sản phẩm rất tốt,1
+user_0127,Sản phẩm rất tốt,1
+user_0164,Tôi hài lòng với dịch vụ,1
+user_0120,Sản phẩm kém chất lượng,0
+user_0124,Tôi không hài lòng,0
+user_0190,Nhanh chóng và chuyên nghiệp,1
+user_0048,Dịch vụ tệ,0
+user_0093,Chất lượng tuyệt vời,1
+user_0008,Sản phẩm kém chất lượng,0
+user_0075,Hỗ trợ khách hàng tuyệt vời,1
+user_0150,Tôi không hài lòng,0
+user_0012,Sản phẩm kém chất lượng,0
+user_0051,Tôi hài lòng với dịch vụ,1
+user_0068,Tôi không hài lòng,0
+user_0142,Tôi hài lòng với dịch vụ,1
+user_0006,Chất lượng tuyệt vời,1
+user_0026,Hỗ trợ khách hàng tuyệt vời,1
+user_0036,Sản phẩm rất tốt,1
+user_0087,Tôi không hài lòng,0
+user_0117,Chất lượng tuyệt vời,1
+user_0170,Rất đáng tiền,1
+user_0160,Hỗ trợ không phản hồi,0
+user_0017,Tôi hài lòng với dịch vụ,1
+user_0049,Nhanh chóng và chuyên nghiệp,1
+user_0178,Rất đáng tiền,1
+user_0110,Sản phẩm kém chất lượng,0
+user_0012,Không giống mô tả,0
+user_0049,Tôi không hài lòng,0
+user_0039,Sản phẩm rất tốt,1
+user_0162,Sản phẩm kém chất lượng,0
+user_0131,Giao hàng chậm,0
+user_0054,Giao hàng chậm,0
+user_0170,Sản phẩm kém chất lượng,0
+user_0131,Hỗ trợ khách hàng tuyệt vời,1
+user_0193,Giao hàng chậm,0
+user_0133,Chất lượng tuyệt vời,1
+user_0183,Hỗ trợ khách hàng tuyệt vời,1
+user_0124,Giao hàng chậm,0
+user_0122,Nhanh chóng và chuyên nghiệp,1
+user_0164,Không giống mô tả,0
+user_0167,Tôi hài lòng với dịch vụ,1
+user_0052,Tôi hài lòng với dịch vụ,1
+user_0102,Nhanh chóng và chuyên nghiệp,1
+user_0097,Tôi không hài lòng,0
+user_0066,Sản phẩm kém chất lượng,0
+user_0193,Nhanh chóng và chuyên nghiệp,1
+user_0133,Rất đáng tiền,1
+user_0011,Rất đáng tiền,1
+user_0087,Nhanh chóng và chuyên nghiệp,1
+user_0111,Nhanh chóng và chuyên nghiệp,1
+user_0082,Sản phẩm rất tốt,1
+user_0046,Chất lượng tuyệt vời,1
+user_0166,Sản phẩm rất tốt,1
+user_0076,Không giống mô tả,0
+user_0140,Tôi không hài lòng,0
+user_0059,Sản phẩm rất tốt,1
+user_0093,Tôi hài lòng với dịch vụ,1
+user_0086,Chất lượng tuyệt vời,1
+user_0065,Hỗ trợ khách hàng tuyệt vời,1
+user_0071,Rất đáng tiền,1
+user_0036,Hỗ trợ không phản hồi,0
+user_0190,Tôi không hài lòng,0
+user_0003,Tôi không hài lòng,0
+user_0089,Giao hàng chậm,0
+user_0104,Hỗ trợ không phản hồi,0
+user_0004,Rất đáng tiền,1
+user_0195,Giao hàng chậm,0
+user_0059,Hỗ trợ khách hàng tuyệt vời,1
+user_0054,Rất đáng tiền,1
+user_0151,Giao hàng chậm,0
+user_0185,Tôi không hài lòng,0
+user_0022,Tôi hài lòng với dịch vụ,1
+user_0110,Hỗ trợ không phản hồi,0
+user_0107,Nhanh chóng và chuyên nghiệp,1
+user_0143,Tôi hài lòng với dịch vụ,1
+user_0148,Tôi không hài lòng,0
+user_0189,Hỗ trợ khách hàng tuyệt vời,1
+user_0091,Nhanh chóng và chuyên nghiệp,1
+user_0109,Giao hàng chậm,0
+user_0196,Không giống mô tả,0
+user_0077,Sản phẩm rất tốt,1
+user_0146,Sản phẩm kém chất lượng,0
+user_0040,Tôi không hài lòng,0
+user_0146,Không giống mô tả,0
+user_0156,Giao hàng chậm,0
+user_0098,Nhanh chóng và chuyên nghiệp,1
+user_0017,Sản phẩm kém chất lượng,0
+user_0122,Rất đáng tiền,1
+user_0116,Tôi không hài lòng,0
+user_0024,Hỗ trợ khách hàng tuyệt vời,1
+user_0142,Hỗ trợ khách hàng tuyệt vời,1
+user_0155,Tôi hài lòng với dịch vụ,1
+user_0051,Nhanh chóng và chuyên nghiệp,1
+user_0073,Chất lượng tuyệt vời,1
+user_0169,Giao hàng chậm,0
+user_0015,Sản phẩm rất tốt,1
+user_0044,Nhanh chóng và chuyên nghiệp,1
+user_0101,Sản phẩm rất tốt,1
+user_0034,Giao hàng chậm,0
+user_0191,Tôi hài lòng với dịch vụ,1
+user_0034,Tôi không hài lòng,0
+user_0111,Hỗ trợ không phản hồi,0
+user_0122,Rất đáng tiền,1
+user_0080,Không giống mô tả,0
+user_0184,Tôi không hài lòng,0
+user_0052,Tôi hài lòng với dịch vụ,1
+user_0115,Nhanh chóng và chuyên nghiệp,1
+user_0155,Không giống mô tả,0
+user_0085,Giao hàng chậm,0
+user_0118,Sản phẩm rất tốt,1
+user_0189,Hỗ trợ khách hàng tuyệt vời,1
+user_0117,Hỗ trợ khách hàng tuyệt vời,1
+user_0077,Tôi hài lòng với dịch vụ,1
+user_0107,Rất đáng tiền,1
+user_0188,Nhanh chóng và chuyên nghiệp,1
+user_0169,Rất đáng tiền,1
+user_0025,Sản phẩm rất tốt,1
+user_0062,Sản phẩm kém chất lượng,0
+user_0071,Không giống mô tả,0
+user_0075,Dịch vụ tệ,0
+user_0179,Sản phẩm kém chất lượng,0
+user_0127,Rất đáng tiền,1
+user_0032,Dịch vụ tệ,0
+user_0194,Chất lượng tuyệt vời,1
+user_0105,Chất lượng tuyệt vời,1
+user_0054,Giao hàng chậm,0
+user_0007,Hỗ trợ khách hàng tuyệt vời,1
+user_0173,Giao hàng chậm,0
+user_0088,Sản phẩm kém chất lượng,0
+user_0102,Chất lượng tuyệt vời,1
+user_0030,Sản phẩm kém chất lượng,0
+user_0084,Giao hàng chậm,0
+user_0125,Sản phẩm rất tốt,1
+user_0141,Hỗ trợ không phản hồi,0
+user_0113,Chất lượng tuyệt vời,1
+user_0042,Sản phẩm rất tốt,1
+user_0156,Chất lượng tuyệt vời,1
+user_0032,Giao hàng chậm,0
+user_0044,Sản phẩm rất tốt,1
+user_0174,Nhanh chóng và chuyên nghiệp,1
+user_0092,Hỗ trợ khách hàng tuyệt vời,1
+user_0009,Không giống mô tả,0
+user_0056,Sản phẩm rất tốt,1
+user_0163,Hỗ trợ không phản hồi,0
+user_0170,Dịch vụ tệ,0
+user_0100,Giao hàng chậm,0
+user_0014,Dịch vụ tệ,0
+user_0198,Tôi hài lòng với dịch vụ,1
+user_0064,Tôi hài lòng với dịch vụ,1
+user_0052,Nhanh chóng và chuyên nghiệp,1
+user_0008,Tôi không hài lòng,0
+user_0050,Dịch vụ tệ,0
+user_0057,Dịch vụ tệ,0
+user_0171,Tôi hài lòng với dịch vụ,1
+user_0012,Sản phẩm rất tốt,1
+user_0084,Hỗ trợ khách hàng tuyệt vời,1
+user_0049,Không giống mô tả,0
+user_0102,Dịch vụ tệ,0
+user_0060,Chất lượng tuyệt vời,1
+user_0083,Nhanh chóng và chuyên nghiệp,1
+user_0168,Nhanh chóng và chuyên nghiệp,1
+user_0055,Sản phẩm rất tốt,1
+user_0169,Hỗ trợ không phản hồi,0
+user_0160,Sản phẩm rất tốt,1
+user_0056,Rất đáng tiền,1
+user_0128,Dịch vụ tệ,0
+user_0183,Không giống mô tả,0
+user_0044,Sản phẩm rất tốt,1
+user_0154,Hỗ trợ khách hàng tuyệt vời,1
+user_0179,Hỗ trợ khách hàng tuyệt vời,1
+user_0035,Hỗ trợ khách hàng tuyệt vời,1
+user_0195,Tôi không hài lòng,0
+user_0171,Chất lượng tuyệt vời,1
+user_0005,Không giống mô tả,0
+user_0115,Hỗ trợ khách hàng tuyệt vời,1
+user_0190,Rất đáng tiền,1
+user_0181,Sản phẩm kém chất lượng,0
+user_0006,Dịch vụ tệ,0
+user_0080,Nhanh chóng và chuyên nghiệp,1
+user_0194,Sản phẩm rất tốt,1
+user_0016,Nhanh chóng và chuyên nghiệp,1
+user_0076,Nhanh chóng và chuyên nghiệp,1
+user_0053,Sản phẩm kém chất lượng,0
+user_0186,Giao hàng chậm,0
+user_0190,Sản phẩm kém chất lượng,0
+user_0072,Sản phẩm rất tốt,1
+user_0134,Giao hàng chậm,0
+user_0166,Dịch vụ tệ,0
+user_0059,Tôi không hài lòng,0
+user_0088,Rất đáng tiền,1
+user_0014,Hỗ trợ không phản hồi,0
+user_0064,Hỗ trợ không phản hồi,0
+user_0185,Nhanh chóng và chuyên nghiệp,1
+user_0134,Nhanh chóng và chuyên nghiệp,1
+user_0162,Nhanh chóng và chuyên nghiệp,1
+user_0018,Dịch vụ tệ,0
+user_0163,Sản phẩm kém chất lượng,0
+user_0033,Rất đáng tiền,1
+user_0141,Sản phẩm kém chất lượng,0
+user_0061,Giao hàng chậm,0
+user_0186,Tôi hài lòng với dịch vụ,1
+user_0185,Nhanh chóng và chuyên nghiệp,1
+user_0046,Tôi không hài lòng,0
+user_0074,Hỗ trợ không phản hồi,0
+user_0052,Nhanh chóng và chuyên nghiệp,1
+user_0021,Tôi không hài lòng,0
+user_0102,Nhanh chóng và chuyên nghiệp,1
+user_0113,Rất đáng tiền,1
+user_0189,Tôi hài lòng với dịch vụ,1
+user_0124,Nhanh chóng và chuyên nghiệp,1
+user_0110,Tôi không hài lòng,0
+user_0153,Không giống mô tả,0
+user_0187,Nhanh chóng và chuyên nghiệp,1
+user_0119,Chất lượng tuyệt vời,1
+user_0097,Giao hàng chậm,0
+user_0019,Hỗ trợ khách hàng tuyệt vời,1
+user_0121,Tôi hài lòng với dịch vụ,1
+user_0002,Rất đáng tiền,1
+user_0187,Giao hàng chậm,0
+user_0104,Giao hàng chậm,0
+user_0191,Nhanh chóng và chuyên nghiệp,1
+user_0079,Không giống mô tả,0
+user_0019,Sản phẩm rất tốt,1
+user_0032,Rất đáng tiền,1
+user_0042,Nhanh chóng và chuyên nghiệp,1
+user_0066,Hỗ trợ không phản hồi,0
+user_0090,Giao hàng chậm,0
+user_0163,Hỗ trợ không phản hồi,0
+user_0015,Giao hàng chậm,0
+user_0189,Nhanh chóng và chuyên nghiệp,1
+user_0009,Tôi không hài lòng,0
+user_0162,Dịch vụ tệ,0
+user_0179,Sản phẩm kém chất lượng,0
+user_0067,Hỗ trợ không phản hồi,0
+user_0038,Rất đáng tiền,1
+user_0149,Sản phẩm kém chất lượng,0
+user_0004,Sản phẩm rất tốt,1
+user_0165,Giao hàng chậm,0
+user_0102,Dịch vụ tệ,0
+user_0133,Giao hàng chậm,0
+user_0043,Tôi không hài lòng,0
+user_0178,Rất đáng tiền,1
+user_0169,Không giống mô tả,0
+user_0079,Hỗ trợ không phản hồi,0
+user_0023,Rất đáng tiền,1
+user_0199,Sản phẩm kém chất lượng,0
+user_0069,Hỗ trợ không phản hồi,0
+user_0102,Dịch vụ tệ,0
+user_0044,Dịch vụ tệ,0
+user_0025,Hỗ trợ khách hàng tuyệt vời,1
+user_0107,Hỗ trợ không phản hồi,0
+user_0074,Sản phẩm kém chất lượng,0
+user_0046,Hỗ trợ khách hàng tuyệt vời,1
+user_0035,Tôi hài lòng với dịch vụ,1
+user_0129,Giao hàng chậm,0
+user_0146,Sản phẩm kém chất lượng,0
+user_0052,Tôi hài lòng với dịch vụ,1
+user_0195,Nhanh chóng và chuyên nghiệp,1
+user_0113,Không giống mô tả,0
+user_0028,Sản phẩm kém chất lượng,0
+user_0021,Nhanh chóng và chuyên nghiệp,1
+user_0032,Chất lượng tuyệt vời,1
+user_0008,Giao hàng chậm,0
+user_0125,Dịch vụ tệ,0
+user_0003,Sản phẩm rất tốt,1
+user_0171,Dịch vụ tệ,0
+user_0025,Sản phẩm rất tốt,1
+user_0097,Tôi không hài lòng,0
+user_0125,Chất lượng tuyệt vời,1
+user_0155,Chất lượng tuyệt vời,1
+user_0175,Tôi không hài lòng,0
+user_0062,Hỗ trợ không phản hồi,0
+user_0103,Sản phẩm rất tốt,1
+user_0092,Dịch vụ tệ,0
+user_0001,Hỗ trợ khách hàng tuyệt vời,1
+user_0103,Sản phẩm kém chất lượng,0
+user_0007,Không giống mô tả,0
+user_0072,Sản phẩm kém chất lượng,0
+user_0095,Hỗ trợ khách hàng tuyệt vời,1
+user_0169,Không giống mô tả,0
+user_0106,Dịch vụ tệ,0
+user_0164,Tôi không hài lòng,0
+user_0005,Dịch vụ tệ,0
+user_0189,Nhanh chóng và chuyên nghiệp,1
+user_0060,Giao hàng chậm,0
+user_0190,Dịch vụ tệ,0
+user_0090,Nhanh chóng và chuyên nghiệp,1
+user_0169,Dịch vụ tệ,0
+user_0188,Rất đáng tiền,1
+user_0050,Không giống mô tả,0
+user_0147,Hỗ trợ không phản hồi,0
+user_0130,Nhanh chóng và chuyên nghiệp,1
+user_0023,Hỗ trợ khách hàng tuyệt vời,1
+user_0141,Giao hàng chậm,0
+user_0044,Dịch vụ tệ,0
+user_0124,Sản phẩm kém chất lượng,0
+user_0063,Hỗ trợ khách hàng tuyệt vời,1
+user_0180,Nhanh chóng và chuyên nghiệp,1
+user_0184,Chất lượng tuyệt vời,1
+user_0099,Sản phẩm kém chất lượng,0
+user_0185,Nhanh chóng và chuyên nghiệp,1
+user_0172,Tôi hài lòng với dịch vụ,1
+user_0137,Giao hàng chậm,0
+user_0024,Tôi không hài lòng,0
+user_0058,Không giống mô tả,0
+user_0017,Giao hàng chậm,0
+user_0184,Hỗ trợ không phản hồi,0
+user_0098,Không giống mô tả,0
+user_0112,Sản phẩm kém chất lượng,0
+user_0067,Sản phẩm rất tốt,1
+user_0029,Hỗ trợ khách hàng tuyệt vời,1
+user_0152,Hỗ trợ không phản hồi,0
+user_0030,Sản phẩm kém chất lượng,0
+user_0081,Không giống mô tả,0
+user_0189,Sản phẩm rất tốt,1
+user_0152,Giao hàng chậm,0
+user_0109,Chất lượng tuyệt vời,1
+user_0174,Sản phẩm kém chất lượng,0
+user_0134,Không giống mô tả,0
+user_0057,Sản phẩm rất tốt,1
+user_0138,Tôi không hài lòng,0
+user_0038,Tôi không hài lòng,0
+user_0057,Nhanh chóng và chuyên nghiệp,1
+user_0038,Sản phẩm kém chất lượng,0
+user_0192,Hỗ trợ không phản hồi,0
+user_0009,Tôi không hài lòng,0
+user_0129,Dịch vụ tệ,0
+user_0071,Hỗ trợ không phản hồi,0
+user_0147,Tôi hài lòng với dịch vụ,1
+user_0127,Nhanh chóng và chuyên nghiệp,1
+user_0016,Tôi không hài lòng,0
+user_0040,Sản phẩm kém chất lượng,0
+user_0188,Sản phẩm kém chất lượng,0
+user_0180,Sản phẩm kém chất lượng,0
+user_0125,Tôi không hài lòng,0
+user_0169,Sản phẩm kém chất lượng,0
+user_0006,Tôi không hài lòng,0
+user_0109,Tôi không hài lòng,0
+user_0194,Sản phẩm rất tốt,1
+user_0136,Tôi không hài lòng,0
+user_0179,Hỗ trợ không phản hồi,0
+user_0141,Tôi hài lòng với dịch vụ,1
+user_0083,Không giống mô tả,0
+user_0014,Hỗ trợ không phản hồi,0
+user_0078,Tôi hài lòng với dịch vụ,1
+user_0148,Hỗ trợ khách hàng tuyệt vời,1
+user_0124,Tôi hài lòng với dịch vụ,1
+user_0054,Hỗ trợ khách hàng tuyệt vời,1
+user_0051,Dịch vụ tệ,0
+user_0093,Không giống mô tả,0
+user_0027,Sản phẩm kém chất lượng,0
+user_0097,Giao hàng chậm,0
+user_0174,Dịch vụ tệ,0
+user_0025,Nhanh chóng và chuyên nghiệp,1
+user_0046,Dịch vụ tệ,0
+user_0132,Không giống mô tả,0
+user_0112,Hỗ trợ không phản hồi,0
+user_0185,Sản phẩm rất tốt,1
+user_0031,Nhanh chóng và chuyên nghiệp,1
+user_0078,Sản phẩm kém chất lượng,0
+user_0168,Hỗ trợ không phản hồi,0
+user_0172,Giao hàng chậm,0
+user_0167,Hỗ trợ khách hàng tuyệt vời,1
+user_0168,Sản phẩm rất tốt,1
+user_0031,Sản phẩm rất tốt,1
+user_0126,Không giống mô tả,0
+user_0058,Rất đáng tiền,1
+user_0147,Hỗ trợ khách hàng tuyệt vời,1
+user_0191,Rất đáng tiền,1
+user_0047,Hỗ trợ khách hàng tuyệt vời,1
+user_0180,Rất đáng tiền,1
+user_0033,Sản phẩm rất tốt,1
+user_0183,Không giống mô tả,0
+user_0048,Hỗ trợ khách hàng tuyệt vời,1
+user_0006,Rất đáng tiền,1
+user_0136,Rất đáng tiền,1
+user_0150,Hỗ trợ không phản hồi,0
+user_0032,Sản phẩm kém chất lượng,0
+user_0169,Sản phẩm kém chất lượng,0
+user_0154,Dịch vụ tệ,0
+user_0143,Chất lượng tuyệt vời,1
+user_0032,Rất đáng tiền,1
+user_0053,Dịch vụ tệ,0
+user_0144,Sản phẩm rất tốt,1
+user_0022,Không giống mô tả,0
+user_0077,Rất đáng tiền,1
+user_0044,Hỗ trợ khách hàng tuyệt vời,1
+user_0001,Sản phẩm rất tốt,1
+user_0133,Tôi không hài lòng,0
+user_0169,Sản phẩm kém chất lượng,0
+user_0148,Chất lượng tuyệt vời,1
+user_0134,Tôi không hài lòng,0
+user_0156,Sản phẩm kém chất lượng,0
+user_0177,Sản phẩm rất tốt,1
+user_0061,Tôi hài lòng với dịch vụ,1
+user_0077,Sản phẩm kém chất lượng,0
+user_0035,Sản phẩm kém chất lượng,0
+user_0152,Tôi hài lòng với dịch vụ,1
+user_0187,Dịch vụ tệ,0
+user_0141,Nhanh chóng và chuyên nghiệp,1
+user_0167,Giao hàng chậm,0
+user_0117,Chất lượng tuyệt vời,1
+user_0174,Hỗ trợ khách hàng tuyệt vời,1
+user_0037,Dịch vụ tệ,0
+user_0162,Hỗ trợ không phản hồi,0
+user_0179,Hỗ trợ không phản hồi,0
+user_0096,Hỗ trợ không phản hồi,0
+user_0131,Giao hàng chậm,0
+user_0040,Nhanh chóng và chuyên nghiệp,1
+user_0098,Rất đáng tiền,1
+user_0064,Sản phẩm rất tốt,1
+user_0137,Rất đáng tiền,1
+user_0105,Hỗ trợ khách hàng tuyệt vời,1
+user_0023,Chất lượng tuyệt vời,1
+user_0200,Tôi hài lòng với dịch vụ,1
+user_0071,Nhanh chóng và chuyên nghiệp,1
+user_0057,Sản phẩm rất tốt,1
+user_0032,Hỗ trợ khách hàng tuyệt vời,1
+user_0079,Giao hàng chậm,0
+user_0025,Hỗ trợ không phản hồi,0
+user_0147,Không giống mô tả,0
+user_0070,Dịch vụ tệ,0
+user_0044,Nhanh chóng và chuyên nghiệp,1
+user_0047,Hỗ trợ khách hàng tuyệt vời,1
+user_0174,Không giống mô tả,0
+user_0142,Giao hàng chậm,0
+user_0123,Tôi không hài lòng,0
+user_0003,Hỗ trợ không phản hồi,0
+user_0040,Sản phẩm kém chất lượng,0
+user_0097,Tôi không hài lòng,0
+user_0014,Hỗ trợ không phản hồi,0
+user_0095,Sản phẩm kém chất lượng,0
+user_0174,Hỗ trợ không phản hồi,0
+user_0118,Chất lượng tuyệt vời,1
+user_0120,Tôi không hài lòng,0
+user_0110,Hỗ trợ không phản hồi,0
+user_0059,Sản phẩm rất tốt,1
+user_0079,Chất lượng tuyệt vời,1
+user_0024,Dịch vụ tệ,0
+user_0187,Sản phẩm rất tốt,1
+user_0043,Dịch vụ tệ,0
+user_0191,Nhanh chóng và chuyên nghiệp,1
+user_0003,Giao hàng chậm,0
+user_0174,Hỗ trợ không phản hồi,0
+user_0035,Rất đáng tiền,1
+user_0176,Không giống mô tả,0
+user_0179,Sản phẩm rất tốt,1
+user_0158,Hỗ trợ khách hàng tuyệt vời,1
+user_0002,Hỗ trợ không phản hồi,0
+user_0137,Sản phẩm kém chất lượng,0
+user_0190,Không giống mô tả,0
+user_0176,Không giống mô tả,0
+user_0115,Hỗ trợ không phản hồi,0
+user_0196,Sản phẩm kém chất lượng,0
+user_0045,Tôi hài lòng với dịch vụ,1
+user_0132,Sản phẩm rất tốt,1
+user_0109,Tôi hài lòng với dịch vụ,1
+user_0096,Tôi không hài lòng,0
+user_0174,Rất đáng tiền,1
+user_0197,Tôi không hài lòng,0
+user_0077,Chất lượng tuyệt vời,1
+user_0055,Hỗ trợ khách hàng tuyệt vời,1
+user_0146,Chất lượng tuyệt vời,1
+user_0165,Dịch vụ tệ,0
+user_0119,Giao hàng chậm,0
+user_0015,Rất đáng tiền,1
+user_0118,Chất lượng tuyệt vời,1
+user_0028,Hỗ trợ khách hàng tuyệt vời,1
+user_0048,Sản phẩm rất tốt,1
+user_0026,Tôi hài lòng với dịch vụ,1
+user_0022,Sản phẩm kém chất lượng,0
+user_0106,Nhanh chóng và chuyên nghiệp,1
+user_0002,Hỗ trợ khách hàng tuyệt vời,1
+user_0065,Nhanh chóng và chuyên nghiệp,1
+user_0096,Nhanh chóng và chuyên nghiệp,1
+user_0047,Tôi không hài lòng,0
+user_0028,Hỗ trợ không phản hồi,0
+user_0113,Chất lượng tuyệt vời,1
+user_0192,Chất lượng tuyệt vời,1
+user_0182,Tôi hài lòng với dịch vụ,1
+user_0073,Nhanh chóng và chuyên nghiệp,1
+user_0108,Dịch vụ tệ,0
+user_0042,Giao hàng chậm,0
+user_0171,Dịch vụ tệ,0
+user_0108,Nhanh chóng và chuyên nghiệp,1
+user_0175,Tôi không hài lòng,0
+user_0193,Giao hàng chậm,0
+user_0129,Hỗ trợ không phản hồi,0
+user_0100,Sản phẩm rất tốt,1
+user_0006,Chất lượng tuyệt vời,1
+user_0129,Hỗ trợ khách hàng tuyệt vời,1
+user_0061,Chất lượng tuyệt vời,1
+user_0110,Hỗ trợ không phản hồi,0
+user_0003,Chất lượng tuyệt vời,1
+user_0073,Nhanh chóng và chuyên nghiệp,1
+user_0064,Hỗ trợ không phản hồi,0
+user_0131,Chất lượng tuyệt vời,1
+user_0197,Chất lượng tuyệt vời,1
+user_0180,Nhanh chóng và chuyên nghiệp,1
+user_0051,Sản phẩm rất tốt,1
+user_0180,Không giống mô tả,0
+user_0047,Rất đáng tiền,1
+user_0162,Sản phẩm kém chất lượng,0
+user_0031,Sản phẩm rất tốt,1
+user_0071,Sản phẩm kém chất lượng,0
+user_0110,Tôi hài lòng với dịch vụ,1
+user_0024,Giao hàng chậm,0
+user_0105,Hỗ trợ không phản hồi,0
+user_0163,Sản phẩm kém chất lượng,0
+user_0087,Sản phẩm rất tốt,1
+user_0131,Sản phẩm rất tốt,1
+user_0078,Chất lượng tuyệt vời,1
+user_0072,Hỗ trợ không phản hồi,0
+user_0108,Sản phẩm rất tốt,1
+user_0047,Sản phẩm rất tốt,1
+user_0170,Sản phẩm kém chất lượng,0
+user_0074,Rất đáng tiền,1
+user_0026,Chất lượng tuyệt vời,1
+user_0126,Chất lượng tuyệt vời,1
+user_0029,Sản phẩm rất tốt,1
+user_0175,Sản phẩm kém chất lượng,0
+user_0085,Chất lượng tuyệt vời,1
+user_0191,Không giống mô tả,0
+user_0155,Hỗ trợ khách hàng tuyệt vời,1
+user_0071,Nhanh chóng và chuyên nghiệp,1
+user_0023,Sản phẩm kém chất lượng,0
+user_0162,Dịch vụ tệ,0
+user_0011,Hỗ trợ không phản hồi,0
+user_0049,Nhanh chóng và chuyên nghiệp,1
+user_0026,Rất đáng tiền,1
+user_0159,Hỗ trợ khách hàng tuyệt vời,1
+user_0122,Sản phẩm kém chất lượng,0
+user_0137,Dịch vụ tệ,0
+user_0033,Rất đáng tiền,1
+user_0183,Rất đáng tiền,1
+user_0089,Giao hàng chậm,0
+user_0162,Giao hàng chậm,0
+user_0018,Rất đáng tiền,1
+user_0129,Sản phẩm kém chất lượng,0
+user_0154,Tôi hài lòng với dịch vụ,1
+user_0075,Rất đáng tiền,1
+user_0016,Hỗ trợ không phản hồi,0
+user_0049,Giao hàng chậm,0
+user_0127,Không giống mô tả,0
+user_0020,Rất đáng tiền,1
+user_0099,Giao hàng chậm,0
+user_0103,Sản phẩm kém chất lượng,0
+user_0048,Rất đáng tiền,1
+user_0056,Dịch vụ tệ,0
+user_0132,Hỗ trợ khách hàng tuyệt vời,1
+user_0185,Tôi không hài lòng,0
+user_0057,Chất lượng tuyệt vời,1
+user_0142,Tôi hài lòng với dịch vụ,1
+user_0012,Tôi không hài lòng,0
+user_0011,Tôi không hài lòng,0
+user_0035,Sản phẩm rất tốt,1
+user_0165,Sản phẩm kém chất lượng,0
+user_0137,Hỗ trợ khách hàng tuyệt vời,1
+user_0089,Tôi không hài lòng,0
+user_0084,Hỗ trợ khách hàng tuyệt vời,1
+user_0141,Tôi hài lòng với dịch vụ,1
+user_0105,Tôi không hài lòng,0
+user_0084,Hỗ trợ không phản hồi,0
+user_0003,Sản phẩm kém chất lượng,0
+user_0188,Sản phẩm kém chất lượng,0
+user_0066,Không giống mô tả,0
+user_0169,Không giống mô tả,0
+user_0028,Hỗ trợ không phản hồi,0
+user_0098,Tôi không hài lòng,0
+user_0161,Không giống mô tả,0
+user_0053,Sản phẩm kém chất lượng,0
+user_0084,Rất đáng tiền,1
+user_0162,Giao hàng chậm,0
+user_0040,Hỗ trợ khách hàng tuyệt vời,1
+user_0186,Tôi hài lòng với dịch vụ,1
+user_0123,Tôi hài lòng với dịch vụ,1
+user_0118,Tôi hài lòng với dịch vụ,1
+user_0049,Hỗ trợ không phản hồi,0
+user_0047,Dịch vụ tệ,0
+user_0080,Tôi hài lòng với dịch vụ,1
+user_0101,Sản phẩm kém chất lượng,0
+user_0018,Nhanh chóng và chuyên nghiệp,1
+user_0063,Hỗ trợ khách hàng tuyệt vời,1
+user_0104,Rất đáng tiền,1
+user_0036,Dịch vụ tệ,0
+user_0155,Nhanh chóng và chuyên nghiệp,1
+user_0006,Sản phẩm rất tốt,1
+user_0196,Dịch vụ tệ,0
+user_0034,Sản phẩm rất tốt,1
+user_0069,Hỗ trợ khách hàng tuyệt vời,1
+user_0154,Sản phẩm rất tốt,1
+user_0028,Tôi không hài lòng,0
+user_0182,Tôi hài lòng với dịch vụ,1
+user_0123,Giao hàng chậm,0
+user_0042,Nhanh chóng và chuyên nghiệp,1
+user_0040,Rất đáng tiền,1
+user_0178,Rất đáng tiền,1
+user_0032,Sản phẩm rất tốt,1
+user_0027,Dịch vụ tệ,0
+user_0131,Giao hàng chậm,0
+user_0037,Tôi hài lòng với dịch vụ,1
+user_0007,Nhanh chóng và chuyên nghiệp,1
+user_0038,Chất lượng tuyệt vời,1
+user_0058,Hỗ trợ không phản hồi,0
+user_0099,Hỗ trợ không phản hồi,0
+user_0029,Sản phẩm rất tốt,1
+user_0058,Chất lượng tuyệt vời,1
+user_0092,Chất lượng tuyệt vời,1
+user_0031,Sản phẩm rất tốt,1
+user_0012,Sản phẩm kém chất lượng,0
+user_0110,Không giống mô tả,0
+user_0047,Sản phẩm kém chất lượng,0
+user_0171,Không giống mô tả,0
+user_0074,Sản phẩm rất tốt,1
+user_0070,Hỗ trợ không phản hồi,0
+user_0095,Hỗ trợ không phản hồi,0
+user_0020,Sản phẩm kém chất lượng,0
+user_0200,Tôi không hài lòng,0
+user_0038,Hỗ trợ khách hàng tuyệt vời,1
+user_0123,Dịch vụ tệ,0
+user_0148,Hỗ trợ khách hàng tuyệt vời,1
+user_0072,Chất lượng tuyệt vời,1
+user_0033,Nhanh chóng và chuyên nghiệp,1
+user_0091,Nhanh chóng và chuyên nghiệp,1
+user_0124,Giao hàng chậm,0
+user_0155,Tôi không hài lòng,0
+user_0036,Hỗ trợ không phản hồi,0
+user_0063,Rất đáng tiền,1
+user_0128,Giao hàng chậm,0
+user_0137,Sản phẩm kém chất lượng,0
+user_0099,Hỗ trợ khách hàng tuyệt vời,1
+user_0108,Hỗ trợ không phản hồi,0
+user_0192,Sản phẩm rất tốt,1
+user_0061,Tôi hài lòng với dịch vụ,1
+user_0005,Nhanh chóng và chuyên nghiệp,1
+user_0035,Dịch vụ tệ,0
+user_0090,Tôi hài lòng với dịch vụ,1
+user_0076,Rất đáng tiền,1
+user_0108,Tôi hài lòng với dịch vụ,1
+user_0015,Dịch vụ tệ,0
+user_0179,Giao hàng chậm,0
+user_0188,Nhanh chóng và chuyên nghiệp,1
+user_0096,Sản phẩm rất tốt,1
+user_0170,Giao hàng chậm,0
+user_0153,Dịch vụ tệ,0
+user_0038,Sản phẩm rất tốt,1
+user_0063,Rất đáng tiền,1
+user_0107,Tôi hài lòng với dịch vụ,1
+user_0121,Hỗ trợ không phản hồi,0
+user_0136,Tôi không hài lòng,0
+user_0121,Chất lượng tuyệt vời,1
+user_0114,Hỗ trợ không phản hồi,0
+user_0004,Tôi hài lòng với dịch vụ,1
+user_0016,Dịch vụ tệ,0
+user_0155,Không giống mô tả,0
+user_0042,Nhanh chóng và chuyên nghiệp,1
+user_0175,Giao hàng chậm,0
+user_0142,Tôi không hài lòng,0
+user_0147,Hỗ trợ không phản hồi,0
+user_0059,Tôi hài lòng với dịch vụ,1
+user_0070,Không giống mô tả,0
+user_0097,Sản phẩm kém chất lượng,0
+user_0191,Rất đáng tiền,1
+user_0015,Tôi hài lòng với dịch vụ,1
+user_0191,Không giống mô tả,0
+user_0020,Giao hàng chậm,0
+user_0123,Hỗ trợ khách hàng tuyệt vời,1
+user_0104,Sản phẩm kém chất lượng,0
+user_0014,Hỗ trợ không phản hồi,0
+user_0109,Sản phẩm rất tốt,1
+user_0027,Rất đáng tiền,1
+user_0200,Dịch vụ tệ,0
+user_0062,Rất đáng tiền,1
+user_0028,Rất đáng tiền,1
+user_0003,Tôi không hài lòng,0
+user_0049,Hỗ trợ không phản hồi,0
+user_0009,Sản phẩm rất tốt,1
+user_0146,Không giống mô tả,0
+user_0124,Chất lượng tuyệt vời,1
+user_0024,Dịch vụ tệ,0
+user_0092,Giao hàng chậm,0
+user_0129,Nhanh chóng và chuyên nghiệp,1
+user_0186,Tôi hài lòng với dịch vụ,1
+user_0180,Tôi không hài lòng,0
+user_0105,Không giống mô tả,0
+user_0026,Sản phẩm kém chất lượng,0
+user_0007,Giao hàng chậm,0
+user_0123,Dịch vụ tệ,0
+user_0075,Hỗ trợ khách hàng tuyệt vời,1
+user_0119,Hỗ trợ khách hàng tuyệt vời,1
+user_0024,Sản phẩm kém chất lượng,0
+user_0056,Hỗ trợ không phản hồi,0
+user_0037,Sản phẩm kém chất lượng,0
+user_0129,Hỗ trợ không phản hồi,0
+user_0156,Tôi không hài lòng,0
+user_0115,Tôi không hài lòng,0
+user_0075,Nhanh chóng và chuyên nghiệp,1
+user_0011,Hỗ trợ không phản hồi,0
+user_0100,Rất đáng tiền,1
+user_0156,Tôi hài lòng với dịch vụ,1
+user_0146,Giao hàng chậm,0
+user_0025,Sản phẩm kém chất lượng,0
+user_0197,Không giống mô tả,0
+user_0023,Nhanh chóng và chuyên nghiệp,1
+user_0081,Chất lượng tuyệt vời,1
+user_0042,Rất đáng tiền,1
+user_0094,Sản phẩm rất tốt,1
+user_0046,Giao hàng chậm,0
+user_0067,Tôi không hài lòng,0
+user_0196,Hỗ trợ không phản hồi,0
+user_0036,Không giống mô tả,0
+user_0125,Chất lượng tuyệt vời,1
+user_0103,Rất đáng tiền,1
+user_0175,Chất lượng tuyệt vời,1
+user_0132,Tôi không hài lòng,0
+user_0096,Nhanh chóng và chuyên nghiệp,1
+user_0130,Hỗ trợ khách hàng tuyệt vời,1
+user_0011,Hỗ trợ không phản hồi,0
+user_0015,Sản phẩm kém chất lượng,0
+user_0180,Dịch vụ tệ,0
+user_0040,Tôi không hài lòng,0
+user_0097,Nhanh chóng và chuyên nghiệp,1
+user_0019,Nhanh chóng và chuyên nghiệp,1
+user_0172,Nhanh chóng và chuyên nghiệp,1
+user_0120,Giao hàng chậm,0
+user_0028,Hỗ trợ khách hàng tuyệt vời,1
+user_0028,Giao hàng chậm,0
+user_0197,Nhanh chóng và chuyên nghiệp,1
+user_0085,Chất lượng tuyệt vời,1
+user_0155,Hỗ trợ khách hàng tuyệt vời,1
+user_0190,Chất lượng tuyệt vời,1
+user_0117,Tôi hài lòng với dịch vụ,1
+user_0121,Tôi hài lòng với dịch vụ,1
+user_0082,Không giống mô tả,0
+user_0199,Chất lượng tuyệt vời,1
+user_0111,Sản phẩm kém chất lượng,0
+user_0014,Sản phẩm rất tốt,1
+user_0195,Tôi không hài lòng,0
+user_0065,Dịch vụ tệ,0
+user_0037,Nhanh chóng và chuyên nghiệp,1
+user_0021,Hỗ trợ khách hàng tuyệt vời,1
+user_0116,Không giống mô tả,0
+user_0055,Tôi không hài lòng,0
+user_0048,Dịch vụ tệ,0
+user_0110,Chất lượng tuyệt vời,1
+user_0043,Nhanh chóng và chuyên nghiệp,1
+user_0124,Hỗ trợ khách hàng tuyệt vời,1
+user_0042,Giao hàng chậm,0
+user_0091,Không giống mô tả,0
+user_0100,Không giống mô tả,0
+user_0153,Hỗ trợ khách hàng tuyệt vời,1
+user_0171,Sản phẩm kém chất lượng,0
+user_0083,Hỗ trợ không phản hồi,0
+user_0191,Hỗ trợ không phản hồi,0
+user_0082,Nhanh chóng và chuyên nghiệp,1
+user_0038,Chất lượng tuyệt vời,1
+user_0030,Hỗ trợ không phản hồi,0
+user_0105,Hỗ trợ khách hàng tuyệt vời,1
+user_0001,Sản phẩm kém chất lượng,0
+user_0163,Rất đáng tiền,1
+user_0025,Hỗ trợ khách hàng tuyệt vời,1
+user_0049,Rất đáng tiền,1
+user_0199,Nhanh chóng và chuyên nghiệp,1
+user_0056,Tôi hài lòng với dịch vụ,1
+user_0174,Dịch vụ tệ,0
+user_0095,Dịch vụ tệ,0
+user_0078,Không giống mô tả,0
+user_0032,Hỗ trợ không phản hồi,0
+user_0117,Chất lượng tuyệt vời,1
+user_0091,Giao hàng chậm,0
+user_0134,Tôi không hài lòng,0
+user_0030,Giao hàng chậm,0
+user_0110,Rất đáng tiền,1
+user_0153,Nhanh chóng và chuyên nghiệp,1
+user_0098,Hỗ trợ khách hàng tuyệt vời,1
+user_0177,Hỗ trợ không phản hồi,0
+user_0073,Dịch vụ tệ,0
+user_0023,Dịch vụ tệ,0
+user_0023,Không giống mô tả,0
+user_0106,Hỗ trợ khách hàng tuyệt vời,1
+user_0193,Không giống mô tả,0
+user_0026,Không giống mô tả,0
+user_0149,Hỗ trợ không phản hồi,0
+user_0075,Sản phẩm kém chất lượng,0
+user_0058,Không giống mô tả,0
+user_0098,Nhanh chóng và chuyên nghiệp,1
+user_0032,Nhanh chóng và chuyên nghiệp,1
+user_0106,Hỗ trợ không phản hồi,0
+user_0181,Giao hàng chậm,0
+user_0002,Sản phẩm kém chất lượng,0
+user_0130,Hỗ trợ khách hàng tuyệt vời,1
+user_0068,Nhanh chóng và chuyên nghiệp,1
+user_0173,Nhanh chóng và chuyên nghiệp,1
+user_0009,Tôi hài lòng với dịch vụ,1
+user_0096,Không giống mô tả,0
+user_0190,Tôi không hài lòng,0
+user_0044,Giao hàng chậm,0
+user_0062,Giao hàng chậm,0
+user_0050,Giao hàng chậm,0
+user_0014,Không giống mô tả,0
+user_0110,Hỗ trợ khách hàng tuyệt vời,1
+user_0100,Sản phẩm kém chất lượng,0
+user_0104,Không giống mô tả,0
+user_0041,Sản phẩm rất tốt,1
+user_0182,Không giống mô tả,0
+user_0031,Giao hàng chậm,0
+user_0196,Tôi không hài lòng,0
+user_0142,Chất lượng tuyệt vời,1
+user_0053,Sản phẩm rất tốt,1
+user_0112,Rất đáng tiền,1
+user_0040,Hỗ trợ khách hàng tuyệt vời,1
+user_0140,Dịch vụ tệ,0
+user_0147,Hỗ trợ khách hàng tuyệt vời,1
+user_0188,Nhanh chóng và chuyên nghiệp,1
+user_0163,Tôi không hài lòng,0
+user_0048,Tôi hài lòng với dịch vụ,1
+user_0077,Tôi hài lòng với dịch vụ,1
+user_0186,Giao hàng chậm,0
+user_0198,Sản phẩm rất tốt,1
+user_0071,Tôi hài lòng với dịch vụ,1
+user_0161,Rất đáng tiền,1
+user_0027,Rất đáng tiền,1
+user_0032,Chất lượng tuyệt vời,1
+user_0068,Dịch vụ tệ,0
+user_0020,Chất lượng tuyệt vời,1
+user_0054,Nhanh chóng và chuyên nghiệp,1
+user_0006,Nhanh chóng và chuyên nghiệp,1
+user_0161,Hỗ trợ khách hàng tuyệt vời,1
+user_0108,Chất lượng tuyệt vời,1
+user_0163,Sản phẩm kém chất lượng,0
+user_0047,Tôi hài lòng với dịch vụ,1
+user_0169,Không giống mô tả,0
+user_0009,Chất lượng tuyệt vời,1
+user_0089,Rất đáng tiền,1
+user_0154,Sản phẩm kém chất lượng,0
+user_0134,Dịch vụ tệ,0
+user_0050,Không giống mô tả,0
+user_0006,Sản phẩm kém chất lượng,0
+user_0056,Dịch vụ tệ,0
+user_0056,Tôi hài lòng với dịch vụ,1
+user_0057,Hỗ trợ khách hàng tuyệt vời,1
+user_0033,Nhanh chóng và chuyên nghiệp,1
+user_0052,Tôi không hài lòng,0
+user_0182,Tôi không hài lòng,0
+user_0120,Giao hàng chậm,0
+user_0112,Giao hàng chậm,0
+user_0050,Tôi hài lòng với dịch vụ,1
+user_0176,Hỗ trợ không phản hồi,0
+user_0072,Dịch vụ tệ,0
+user_0150,Không giống mô tả,0
+user_0080,Tôi hài lòng với dịch vụ,1
+user_0185,Nhanh chóng và chuyên nghiệp,1
+user_0109,Tôi không hài lòng,0
+user_0082,Không giống mô tả,0
+user_0099,Rất đáng tiền,1
+user_0091,Hỗ trợ khách hàng tuyệt vời,1
+user_0017,Sản phẩm rất tốt,1
+user_0131,Nhanh chóng và chuyên nghiệp,1
+user_0076,Hỗ trợ không phản hồi,0
+user_0136,Sản phẩm rất tốt,1
+user_0030,Chất lượng tuyệt vời,1
+user_0110,Tôi không hài lòng,0
+user_0063,Hỗ trợ khách hàng tuyệt vời,1
+user_0096,Chất lượng tuyệt vời,1
+user_0032,Hỗ trợ khách hàng tuyệt vời,1
+user_0003,Sản phẩm kém chất lượng,0
+user_0120,Tôi không hài lòng,0
+user_0060,Giao hàng chậm,0
+user_0073,Không giống mô tả,0
+user_0056,Chất lượng tuyệt vời,1
+user_0184,Hỗ trợ không phản hồi,0
+user_0020,Hỗ trợ không phản hồi,0
+user_0108,Giao hàng chậm,0
+user_0082,Sản phẩm kém chất lượng,0
+user_0051,Nhanh chóng và chuyên nghiệp,1
+user_0128,Chất lượng tuyệt vời,1
+user_0108,Nhanh chóng và chuyên nghiệp,1
+user_0044,Không giống mô tả,0
+user_0099,Sản phẩm rất tốt,1
+user_0073,Rất đáng tiền,1
+user_0002,Tôi không hài lòng,0
+user_0034,Giao hàng chậm,0
+user_0010,Không giống mô tả,0
+user_0011,Sản phẩm rất tốt,1
+user_0018,Nhanh chóng và chuyên nghiệp,1
+user_0186,Chất lượng tuyệt vời,1
+user_0193,Sản phẩm rất tốt,1
+user_0143,Giao hàng chậm,0
+user_0157,Chất lượng tuyệt vời,1
+user_0179,Giao hàng chậm,0
+user_0165,Dịch vụ tệ,0
+user_0096,Dịch vụ tệ,0
+user_0008,Sản phẩm rất tốt,1
+user_0036,Chất lượng tuyệt vời,1
+user_0177,Sản phẩm kém chất lượng,0
+user_0044,Hỗ trợ khách hàng tuyệt vời,1
+user_0095,Không giống mô tả,0
+user_0002,Dịch vụ tệ,0
+user_0067,Dịch vụ tệ,0
+user_0029,Chất lượng tuyệt vời,1
+user_0020,Hỗ trợ khách hàng tuyệt vời,1
+user_0157,Giao hàng chậm,0
+user_0070,Sản phẩm kém chất lượng,0
+user_0150,Tôi hài lòng với dịch vụ,1
+user_0082,Không giống mô tả,0
+user_0106,Hỗ trợ không phản hồi,0
+user_0032,Sản phẩm kém chất lượng,0
+user_0148,Nhanh chóng và chuyên nghiệp,1
+user_0072,Hỗ trợ khách hàng tuyệt vời,1
+user_0124,Chất lượng tuyệt vời,1
+user_0197,Sản phẩm rất tốt,1
+user_0091,Sản phẩm kém chất lượng,0
+user_0169,Sản phẩm kém chất lượng,0
+user_0178,Nhanh chóng và chuyên nghiệp,1
+user_0016,Hỗ trợ khách hàng tuyệt vời,1
+user_0056,Nhanh chóng và chuyên nghiệp,1
+user_0049,Chất lượng tuyệt vời,1
+user_0054,Không giống mô tả,0
+user_0132,Tôi không hài lòng,0
+user_0182,Tôi hài lòng với dịch vụ,1
+user_0130,Tôi hài lòng với dịch vụ,1
+user_0057,Giao hàng chậm,0
+user_0116,Không giống mô tả,0
+user_0052,Sản phẩm kém chất lượng,0
+user_0018,Tôi hài lòng với dịch vụ,1
+user_0176,Rất đáng tiền,1
+user_0166,Nhanh chóng và chuyên nghiệp,1
+user_0028,Sản phẩm kém chất lượng,0
+user_0005,Sản phẩm kém chất lượng,0
+user_0069,Hỗ trợ khách hàng tuyệt vời,1
+user_0136,Chất lượng tuyệt vời,1
+user_0031,Dịch vụ tệ,0
+user_0091,Tôi hài lòng với dịch vụ,1
+user_0102,Không giống mô tả,0
+user_0086,Chất lượng tuyệt vời,1
+user_0095,Hỗ trợ khách hàng tuyệt vời,1
+user_0098,Giao hàng chậm,0
+user_0050,Nhanh chóng và chuyên nghiệp,1
+user_0046,Không giống mô tả,0
+user_0156,Nhanh chóng và chuyên nghiệp,1
+user_0028,Hỗ trợ không phản hồi,0
+user_0064,Sản phẩm kém chất lượng,0
+user_0030,Sản phẩm rất tốt,1
+user_0148,Sản phẩm rất tốt,1
+user_0137,Tôi hài lòng với dịch vụ,1
+user_0159,Giao hàng chậm,0
+user_0101,Tôi hài lòng với dịch vụ,1
+user_0188,Hỗ trợ không phản hồi,0
+user_0069,Tôi hài lòng với dịch vụ,1
+user_0053,Chất lượng tuyệt vời,1
+user_0181,Hỗ trợ không phản hồi,0
+user_0001,Rất đáng tiền,1
+user_0180,Hỗ trợ không phản hồi,0
+user_0079,Hỗ trợ không phản hồi,0
+user_0062,Hỗ trợ khách hàng tuyệt vời,1
+user_0018,Chất lượng tuyệt vời,1
+user_0117,Sản phẩm rất tốt,1
+user_0171,Chất lượng tuyệt vời,1
+user_0006,Chất lượng tuyệt vời,1
+user_0020,Sản phẩm rất tốt,1
+user_0153,Nhanh chóng và chuyên nghiệp,1
+user_0150,Tôi hài lòng với dịch vụ,1
+user_0121,Sản phẩm rất tốt,1
+user_0146,Tôi không hài lòng,0
+user_0059,Sản phẩm kém chất lượng,0
+user_0194,Sản phẩm rất tốt,1
+user_0026,Hỗ trợ khách hàng tuyệt vời,1
+user_0086,Hỗ trợ khách hàng tuyệt vời,1
+user_0090,Tôi không hài lòng,0
+user_0170,Chất lượng tuyệt vời,1
+user_0118,Chất lượng tuyệt vời,1
+user_0078,Không giống mô tả,0
+user_0199,Không giống mô tả,0
+user_0124,Hỗ trợ khách hàng tuyệt vời,1
+user_0133,Dịch vụ tệ,0
+user_0038,Sản phẩm kém chất lượng,0
+user_0169,Tôi không hài lòng,0
+user_0128,Rất đáng tiền,1
+user_0190,Giao hàng chậm,0
+user_0093,Sản phẩm rất tốt,1
+user_0050,Giao hàng chậm,0
+user_0164,Chất lượng tuyệt vời,1
+user_0161,Giao hàng chậm,0
+user_0135,Hỗ trợ khách hàng tuyệt vời,1
+user_0090,Giao hàng chậm,0
+user_0151,Chất lượng tuyệt vời,1
+user_0080,Rất đáng tiền,1
+user_0134,Không giống mô tả,0
+user_0032,Nhanh chóng và chuyên nghiệp,1
+user_0146,Tôi không hài lòng,0
+user_0074,Sản phẩm rất tốt,1
+user_0128,Sản phẩm kém chất lượng,0
+user_0120,Không giống mô tả,0
+user_0075,Hỗ trợ không phản hồi,0
+user_0042,Chất lượng tuyệt vời,1
+user_0017,Dịch vụ tệ,0
+user_0117,Chất lượng tuyệt vời,1
+user_0152,Nhanh chóng và chuyên nghiệp,1
+user_0079,Chất lượng tuyệt vời,1
+user_0170,Dịch vụ tệ,0
+user_0065,Chất lượng tuyệt vời,1
+user_0129,Không giống mô tả,0
+user_0040,Hỗ trợ không phản hồi,0
+user_0070,Hỗ trợ khách hàng tuyệt vời,1
+user_0051,Sản phẩm rất tốt,1
+user_0075,Nhanh chóng và chuyên nghiệp,1
+user_0091,Hỗ trợ khách hàng tuyệt vời,1
+user_0164,Nhanh chóng và chuyên nghiệp,1
+user_0026,Tôi không hài lòng,0
+user_0153,Rất đáng tiền,1
+user_0112,Tôi không hài lòng,0
+user_0149,Tôi hài lòng với dịch vụ,1
+user_0065,Rất đáng tiền,1
+user_0052,Sản phẩm rất tốt,1
+user_0077,Hỗ trợ không phản hồi,0
+user_0119,Giao hàng chậm,0
+user_0112,Rất đáng tiền,1
+user_0114,Không giống mô tả,0
+user_0176,Giao hàng chậm,0
+user_0091,Nhanh chóng và chuyên nghiệp,1
+user_0106,Rất đáng tiền,1
+user_0007,Giao hàng chậm,0
+user_0023,Không giống mô tả,0
+user_0078,Không giống mô tả,0
+user_0132,Rất đáng tiền,1
+user_0140,Tôi không hài lòng,0
+user_0014,Giao hàng chậm,0
+user_0033,Sản phẩm rất tốt,1
+user_0119,Không giống mô tả,0
+user_0118,Dịch vụ tệ,0
+user_0015,Hỗ trợ khách hàng tuyệt vời,1
+user_0028,Sản phẩm rất tốt,1
+user_0075,Hỗ trợ không phản hồi,0
+user_0085,Dịch vụ tệ,0
+user_0190,Không giống mô tả,0
+user_0190,Hỗ trợ không phản hồi,0
+user_0053,Không giống mô tả,0
+user_0190,Sản phẩm kém chất lượng,0
+user_0058,Hỗ trợ không phản hồi,0
+user_0040,Chất lượng tuyệt vời,1
+user_0185,Dịch vụ tệ,0
+user_0125,Sản phẩm kém chất lượng,0
+user_0030,Tôi hài lòng với dịch vụ,1
+user_0155,Không giống mô tả,0
+user_0025,Sản phẩm rất tốt,1
+user_0122,Rất đáng tiền,1
+user_0114,Sản phẩm rất tốt,1
+user_0077,Tôi hài lòng với dịch vụ,1
+user_0061,Không giống mô tả,0
+user_0067,Hỗ trợ không phản hồi,0
+user_0113,Không giống mô tả,0
+user_0032,Hỗ trợ khách hàng tuyệt vời,1
+user_0006,Hỗ trợ khách hàng tuyệt vời,1
+user_0169,Rất đáng tiền,1
+user_0190,Sản phẩm kém chất lượng,0
+user_0122,Chất lượng tuyệt vời,1
+user_0171,Rất đáng tiền,1
+user_0127,Chất lượng tuyệt vời,1
+user_0101,Sản phẩm rất tốt,1
+user_0119,Nhanh chóng và chuyên nghiệp,1
+user_0038,Nhanh chóng và chuyên nghiệp,1
+user_0031,Dịch vụ tệ,0
+user_0149,Hỗ trợ khách hàng tuyệt vời,1
+user_0167,Không giống mô tả,0
+user_0114,Chất lượng tuyệt vời,1
+user_0036,Hỗ trợ khách hàng tuyệt vời,1
+user_0118,Tôi hài lòng với dịch vụ,1
+user_0092,Không giống mô tả,0
+user_0054,Hỗ trợ khách hàng tuyệt vời,1
+user_0135,Sản phẩm rất tốt,1
+user_0045,Tôi không hài lòng,0
+user_0168,Tôi không hài lòng,0
+user_0118,Sản phẩm kém chất lượng,0
+user_0072,Hỗ trợ không phản hồi,0
+user_0078,Dịch vụ tệ,0
+user_0166,Nhanh chóng và chuyên nghiệp,1
+user_0156,Không giống mô tả,0
+user_0182,Hỗ trợ không phản hồi,0
+user_0135,Hỗ trợ khách hàng tuyệt vời,1
+user_0083,Không giống mô tả,0
+user_0090,Giao hàng chậm,0
+user_0018,Hỗ trợ khách hàng tuyệt vời,1
+user_0041,Hỗ trợ khách hàng tuyệt vời,1
+user_0028,Hỗ trợ khách hàng tuyệt vời,1
+user_0122,Tôi hài lòng với dịch vụ,1
+user_0198,Hỗ trợ không phản hồi,0
+user_0061,Tôi hài lòng với dịch vụ,1
+user_0187,Giao hàng chậm,0
+user_0017,Chất lượng tuyệt vời,1
+user_0030,Hỗ trợ khách hàng tuyệt vời,1
+user_0019,Chất lượng tuyệt vời,1
+user_0156,Dịch vụ tệ,0
+user_0045,Hỗ trợ khách hàng tuyệt vời,1
+user_0116,Hỗ trợ khách hàng tuyệt vời,1
+user_0147,Sản phẩm kém chất lượng,0
+user_0065,Hỗ trợ khách hàng tuyệt vời,1
+user_0074,Hỗ trợ khách hàng tuyệt vời,1
+user_0042,Rất đáng tiền,1
+user_0050,Sản phẩm rất tốt,1
+user_0162,Dịch vụ tệ,0
+user_0053,Tôi hài lòng với dịch vụ,1
+user_0002,Nhanh chóng và chuyên nghiệp,1
+user_0146,Dịch vụ tệ,0
+user_0088,Hỗ trợ khách hàng tuyệt vời,1
+user_0187,Giao hàng chậm,0
+user_0049,Không giống mô tả,0
+user_0122,Tôi không hài lòng,0
+user_0159,Sản phẩm kém chất lượng,0
+user_0018,Hỗ trợ khách hàng tuyệt vời,1
+user_0097,Không giống mô tả,0
+user_0021,Rất đáng tiền,1
+user_0077,Nhanh chóng và chuyên nghiệp,1
+user_0060,Rất đáng tiền,1
+user_0085,Chất lượng tuyệt vời,1
+user_0065,Chất lượng tuyệt vời,1
+user_0018,Sản phẩm kém chất lượng,0
+user_0074,Rất đáng tiền,1
+user_0062,Không giống mô tả,0
+user_0129,Rất đáng tiền,1
+user_0015,Dịch vụ tệ,0
+user_0150,Chất lượng tuyệt vời,1
+user_0168,Chất lượng tuyệt vời,1
+user_0108,Chất lượng tuyệt vời,1
+user_0196,Tôi hài lòng với dịch vụ,1
+user_0141,Tôi không hài lòng,0
+user_0194,Dịch vụ tệ,0
+user_0061,Rất đáng tiền,1
+user_0157,Dịch vụ tệ,0
+user_0089,Giao hàng chậm,0
+user_0154,Dịch vụ tệ,0
+user_0142,Tôi hài lòng với dịch vụ,1
+user_0070,Dịch vụ tệ,0
+user_0010,Tôi hài lòng với dịch vụ,1
+user_0167,Nhanh chóng và chuyên nghiệp,1
+user_0078,Sản phẩm kém chất lượng,0
+user_0006,Dịch vụ tệ,0
+user_0199,Sản phẩm kém chất lượng,0
+user_0137,Giao hàng chậm,0
+user_0175,Dịch vụ tệ,0
+user_0142,Nhanh chóng và chuyên nghiệp,1
+user_0197,Tôi hài lòng với dịch vụ,1
+user_0111,Không giống mô tả,0
+user_0036,Sản phẩm rất tốt,1
+user_0158,Tôi không hài lòng,0
+user_0091,Nhanh chóng và chuyên nghiệp,1
+user_0015,Sản phẩm rất tốt,1
+user_0151,Nhanh chóng và chuyên nghiệp,1
+user_0192,Không giống mô tả,0
+user_0146,Sản phẩm rất tốt,1
+user_0185,Sản phẩm rất tốt,1
+user_0020,Nhanh chóng và chuyên nghiệp,1
+user_0047,Chất lượng tuyệt vời,1
+user_0090,Sản phẩm kém chất lượng,0
+user_0075,Nhanh chóng và chuyên nghiệp,1
+user_0123,Hỗ trợ không phản hồi,0
+user_0020,Rất đáng tiền,1
+user_0053,Hỗ trợ khách hàng tuyệt vời,1
+user_0092,Sản phẩm kém chất lượng,0
+user_0114,Tôi không hài lòng,0
+user_0200,Hỗ trợ không phản hồi,0
+user_0063,Tôi không hài lòng,0
+user_0082,Không giống mô tả,0
+user_0027,Nhanh chóng và chuyên nghiệp,1
+user_0181,Giao hàng chậm,0
+user_0072,Tôi hài lòng với dịch vụ,1
+user_0134,Hỗ trợ khách hàng tuyệt vời,1
+user_0142,Chất lượng tuyệt vời,1
+user_0186,Sản phẩm kém chất lượng,0
+user_0010,Hỗ trợ không phản hồi,0
+user_0113,Giao hàng chậm,0
+user_0030,Sản phẩm rất tốt,1
+user_0070,Nhanh chóng và chuyên nghiệp,1
+user_0077,Dịch vụ tệ,0
+user_0016,Rất đáng tiền,1
+user_0099,Nhanh chóng và chuyên nghiệp,1
+user_0099,Tôi hài lòng với dịch vụ,1
+user_0053,Hỗ trợ khách hàng tuyệt vời,1
+user_0111,Hỗ trợ không phản hồi,0
+user_0079,Chất lượng tuyệt vời,1
+user_0007,Tôi không hài lòng,0
+user_0068,Không giống mô tả,0
+user_0056,Tôi không hài lòng,0
+user_0186,Giao hàng chậm,0
+user_0110,Hỗ trợ không phản hồi,0
+user_0193,Sản phẩm rất tốt,1
+user_0142,Hỗ trợ khách hàng tuyệt vời,1
+user_0174,Rất đáng tiền,1
+user_0119,Hỗ trợ khách hàng tuyệt vời,1
+user_0146,Tôi không hài lòng,0
+user_0042,Giao hàng chậm,0
+user_0191,Sản phẩm kém chất lượng,0
+user_0034,Tôi không hài lòng,0
+user_0175,Dịch vụ tệ,0
+user_0064,Tôi không hài lòng,0
+user_0087,Dịch vụ tệ,0
+user_0158,Chất lượng tuyệt vời,1
+user_0169,Hỗ trợ khách hàng tuyệt vời,1
+user_0198,Dịch vụ tệ,0
+user_0079,Tôi không hài lòng,0
+user_0068,Giao hàng chậm,0
+user_0119,Sản phẩm rất tốt,1
+user_0120,Chất lượng tuyệt vời,1
+user_0123,Không giống mô tả,0
+user_0056,Rất đáng tiền,1
+user_0021,Rất đáng tiền,1
+user_0142,Sản phẩm rất tốt,1
+user_0113,Chất lượng tuyệt vời,1
+user_0067,Sản phẩm kém chất lượng,0
+user_0059,Sản phẩm kém chất lượng,0
+user_0159,Sản phẩm kém chất lượng,0
+user_0030,Sản phẩm kém chất lượng,0
+user_0176,Giao hàng chậm,0
+user_0149,Rất đáng tiền,1
+user_0184,Hỗ trợ khách hàng tuyệt vời,1
+user_0067,Dịch vụ tệ,0
+user_0174,Tôi không hài lòng,0
+user_0139,Không giống mô tả,0
+user_0061,Sản phẩm rất tốt,1
+user_0130,Rất đáng tiền,1
+user_0020,Chất lượng tuyệt vời,1
+user_0147,Hỗ trợ khách hàng tuyệt vời,1
+user_0107,Nhanh chóng và chuyên nghiệp,1
+user_0073,Chất lượng tuyệt vời,1
+user_0156,Tôi không hài lòng,0
+user_0105,Tôi không hài lòng,0
+user_0121,Tôi không hài lòng,0
+user_0160,Chất lượng tuyệt vời,1
+user_0012,Tôi hài lòng với dịch vụ,1
+user_0152,Rất đáng tiền,1
+user_0055,Không giống mô tả,0
+user_0184,Không giống mô tả,0
+user_0149,Sản phẩm kém chất lượng,0
+user_0097,Dịch vụ tệ,0
+user_0169,Giao hàng chậm,0
+user_0196,Dịch vụ tệ,0
+user_0020,Sản phẩm kém chất lượng,0
+user_0145,Không giống mô tả,0
+user_0162,Giao hàng chậm,0
+user_0138,Không giống mô tả,0
+user_0014,Hỗ trợ không phản hồi,0
+user_0135,Tôi không hài lòng,0
+user_0069,Rất đáng tiền,1
+user_0076,Tôi không hài lòng,0
+user_0063,Tôi không hài lòng,0
+user_0060,Hỗ trợ khách hàng tuyệt vời,1
+user_0030,Giao hàng chậm,0
+user_0188,Giao hàng chậm,0
+user_0093,Rất đáng tiền,1
+user_0130,Chất lượng tuyệt vời,1
+user_0168,Tôi hài lòng với dịch vụ,1
+user_0115,Sản phẩm kém chất lượng,0
+user_0146,Sản phẩm kém chất lượng,0
+user_0138,Nhanh chóng và chuyên nghiệp,1
+user_0173,Sản phẩm kém chất lượng,0
+user_0156,Chất lượng tuyệt vời,1
+user_0088,Sản phẩm rất tốt,1
+user_0105,Tôi hài lòng với dịch vụ,1
+user_0148,Tôi hài lòng với dịch vụ,1
+user_0047,Dịch vụ tệ,0
+user_0043,Chất lượng tuyệt vời,1
+user_0196,Giao hàng chậm,0
+user_0191,Sản phẩm rất tốt,1
+user_0111,Tôi hài lòng với dịch vụ,1
+user_0019,Rất đáng tiền,1
+user_0100,Tôi không hài lòng,0
+user_0033,Rất đáng tiền,1
+user_0062,Dịch vụ tệ,0
+user_0087,Tôi không hài lòng,0
+user_0152,Dịch vụ tệ,0
+user_0185,Hỗ trợ khách hàng tuyệt vời,1
+user_0091,Giao hàng chậm,0
+user_0162,Nhanh chóng và chuyên nghiệp,1
+user_0075,Hỗ trợ không phản hồi,0
+user_0035,Hỗ trợ không phản hồi,0
+user_0197,Không giống mô tả,0
+user_0022,Sản phẩm rất tốt,1
+user_0152,Hỗ trợ không phản hồi,0
+user_0167,Chất lượng tuyệt vời,1
+user_0113,Hỗ trợ khách hàng tuyệt vời,1
+user_0151,Sản phẩm rất tốt,1
+user_0060,Chất lượng tuyệt vời,1
+user_0013,Không giống mô tả,0
+user_0149,Giao hàng chậm,0
+user_0074,Chất lượng tuyệt vời,1
+user_0194,Tôi hài lòng với dịch vụ,1
+user_0011,Hỗ trợ không phản hồi,0
+user_0188,Rất đáng tiền,1
+user_0072,Không giống mô tả,0
+user_0081,Chất lượng tuyệt vời,1
+user_0043,Chất lượng tuyệt vời,1
+user_0125,Tôi hài lòng với dịch vụ,1
+user_0074,Tôi không hài lòng,0
+user_0156,Sản phẩm kém chất lượng,0
+user_0171,Sản phẩm rất tốt,1
+user_0053,Không giống mô tả,0
+user_0194,Rất đáng tiền,1
+user_0011,Không giống mô tả,0
+user_0138,Dịch vụ tệ,0
+user_0126,Dịch vụ tệ,0
+user_0095,Rất đáng tiền,1
+user_0110,Không giống mô tả,0
+user_0033,Tôi không hài lòng,0
+user_0029,Dịch vụ tệ,0
+user_0114,Giao hàng chậm,0
+user_0068,Tôi hài lòng với dịch vụ,1
+user_0072,Dịch vụ tệ,0
+user_0091,Hỗ trợ không phản hồi,0
+user_0057,Tôi không hài lòng,0
+user_0041,Tôi không hài lòng,0
+user_0117,Không giống mô tả,0
+user_0173,Hỗ trợ không phản hồi,0
+user_0177,Sản phẩm rất tốt,1
+user_0111,Hỗ trợ khách hàng tuyệt vời,1
+user_0134,Rất đáng tiền,1
+user_0170,Hỗ trợ không phản hồi,0
+user_0010,Hỗ trợ không phản hồi,0
+user_0003,Rất đáng tiền,1
+user_0097,Sản phẩm kém chất lượng,0
+user_0173,Nhanh chóng và chuyên nghiệp,1
+user_0039,Tôi hài lòng với dịch vụ,1
+user_0188,Tôi hài lòng với dịch vụ,1
+user_0051,Dịch vụ tệ,0
+user_0133,Hỗ trợ không phản hồi,0
+user_0055,Sản phẩm rất tốt,1
+user_0126,Sản phẩm kém chất lượng,0
+user_0182,Nhanh chóng và chuyên nghiệp,1
+user_0177,Nhanh chóng và chuyên nghiệp,1
+user_0162,Hỗ trợ không phản hồi,0
+user_0090,Hỗ trợ khách hàng tuyệt vời,1
+user_0047,Sản phẩm kém chất lượng,0
+user_0075,Giao hàng chậm,0
+user_0162,Chất lượng tuyệt vời,1
+user_0140,Sản phẩm rất tốt,1
+user_0057,Chất lượng tuyệt vời,1
+user_0108,Tôi không hài lòng,0
+user_0064,Dịch vụ tệ,0
+user_0046,Chất lượng tuyệt vời,1
+user_0170,Hỗ trợ khách hàng tuyệt vời,1
+user_0102,Giao hàng chậm,0
+user_0126,Hỗ trợ không phản hồi,0
+user_0061,Chất lượng tuyệt vời,1
+user_0130,Nhanh chóng và chuyên nghiệp,1
+user_0016,Tôi không hài lòng,0
+user_0067,Giao hàng chậm,0
+user_0101,Giao hàng chậm,0
+user_0103,Sản phẩm rất tốt,1
+user_0069,Tôi hài lòng với dịch vụ,1
+user_0087,Dịch vụ tệ,0
+user_0079,Tôi hài lòng với dịch vụ,1
+user_0147,Không giống mô tả,0
+user_0053,Dịch vụ tệ,0
+user_0158,Sản phẩm kém chất lượng,0
+user_0155,Hỗ trợ không phản hồi,0
+user_0006,Dịch vụ tệ,0
+user_0200,Tôi không hài lòng,0
+user_0197,Dịch vụ tệ,0
+user_0168,Tôi hài lòng với dịch vụ,1
+user_0093,Sản phẩm kém chất lượng,0
+user_0138,Hỗ trợ khách hàng tuyệt vời,1
+user_0059,Tôi hài lòng với dịch vụ,1
+user_0096,Tôi hài lòng với dịch vụ,1
+user_0142,Dịch vụ tệ,0
+user_0010,Không giống mô tả,0
+user_0027,Giao hàng chậm,0
+user_0011,Chất lượng tuyệt vời,1
+user_0007,Hỗ trợ khách hàng tuyệt vời,1
+user_0064,Hỗ trợ khách hàng tuyệt vời,1
+user_0032,Giao hàng chậm,0
+user_0168,Hỗ trợ khách hàng tuyệt vời,1
+user_0070,Dịch vụ tệ,0
+user_0019,Hỗ trợ không phản hồi,0
+user_0196,Dịch vụ tệ,0
+user_0004,Không giống mô tả,0
+user_0155,Dịch vụ tệ,0
+user_0189,Giao hàng chậm,0
+user_0050,Tôi không hài lòng,0
+user_0083,Hỗ trợ khách hàng tuyệt vời,1
+user_0006,Nhanh chóng và chuyên nghiệp,1
+user_0052,Hỗ trợ khách hàng tuyệt vời,1
+user_0148,Chất lượng tuyệt vời,1
+user_0110,Nhanh chóng và chuyên nghiệp,1
+user_0144,Chất lượng tuyệt vời,1
+user_0180,Sản phẩm kém chất lượng,0
+user_0098,Nhanh chóng và chuyên nghiệp,1
+user_0187,Chất lượng tuyệt vời,1
+user_0196,Dịch vụ tệ,0
+user_0116,Sản phẩm rất tốt,1
+user_0102,Giao hàng chậm,0
+user_0095,Sản phẩm rất tốt,1
+user_0165,Tôi hài lòng với dịch vụ,1
+user_0162,Dịch vụ tệ,0
+user_0144,Nhanh chóng và chuyên nghiệp,1
+user_0152,Tôi hài lòng với dịch vụ,1
+user_0104,Giao hàng chậm,0
+user_0134,Không giống mô tả,0
+user_0195,Nhanh chóng và chuyên nghiệp,1
+user_0065,Hỗ trợ khách hàng tuyệt vời,1
+user_0087,Dịch vụ tệ,0
+user_0083,Không giống mô tả,0
+user_0105,Tôi không hài lòng,0
+user_0177,Rất đáng tiền,1
+user_0126,Tôi không hài lòng,0
+user_0167,Nhanh chóng và chuyên nghiệp,1
+user_0182,Rất đáng tiền,1
+user_0190,Dịch vụ tệ,0
+user_0027,Sản phẩm rất tốt,1
+user_0097,Sản phẩm rất tốt,1
+user_0042,Dịch vụ tệ,0
+user_0043,Sản phẩm rất tốt,1
+user_0010,Giao hàng chậm,0
+user_0044,Không giống mô tả,0
+user_0125,Rất đáng tiền,1
+user_0108,Chất lượng tuyệt vời,1
+user_0031,Chất lượng tuyệt vời,1
+user_0185,Hỗ trợ không phản hồi,0
+user_0070,Không giống mô tả,0
+user_0096,Sản phẩm kém chất lượng,0
+user_0037,Hỗ trợ khách hàng tuyệt vời,1
+user_0053,Hỗ trợ không phản hồi,0
+user_0096,Tôi không hài lòng,0
+user_0121,Chất lượng tuyệt vời,1
+user_0192,Sản phẩm kém chất lượng,0
+user_0043,Giao hàng chậm,0
+user_0003,Tôi hài lòng với dịch vụ,1
+user_0039,Sản phẩm rất tốt,1
+user_0080,Sản phẩm kém chất lượng,0
+user_0178,Nhanh chóng và chuyên nghiệp,1
+user_0085,Rất đáng tiền,1
+user_0120,Dịch vụ tệ,0
+user_0090,Sản phẩm kém chất lượng,0
+user_0089,Sản phẩm kém chất lượng,0
+user_0071,Nhanh chóng và chuyên nghiệp,1
+user_0150,Tôi không hài lòng,0
+user_0160,Tôi không hài lòng,0
+user_0144,Hỗ trợ không phản hồi,0
+user_0052,Tôi hài lòng với dịch vụ,1
+user_0027,Tôi không hài lòng,0
+user_0046,Sản phẩm rất tốt,1
+user_0033,Không giống mô tả,0
+user_0166,Tôi không hài lòng,0
+user_0148,Không giống mô tả,0
+user_0155,Hỗ trợ khách hàng tuyệt vời,1
+user_0158,Giao hàng chậm,0
+user_0054,Tôi hài lòng với dịch vụ,1
+user_0056,Rất đáng tiền,1
+user_0038,Nhanh chóng và chuyên nghiệp,1
+user_0001,Sản phẩm rất tốt,1
+user_0036,Giao hàng chậm,0
+user_0109,Tôi không hài lòng,0
+user_0078,Dịch vụ tệ,0
+user_0062,Giao hàng chậm,0
+user_0199,Nhanh chóng và chuyên nghiệp,1
+user_0091,Rất đáng tiền,1
+user_0082,Không giống mô tả,0
+user_0055,Hỗ trợ không phản hồi,0
+user_0072,Giao hàng chậm,0
+user_0144,Hỗ trợ khách hàng tuyệt vời,1
+user_0065,Không giống mô tả,0
+user_0112,Sản phẩm kém chất lượng,0
+user_0007,Giao hàng chậm,0
+user_0198,Hỗ trợ không phản hồi,0
+user_0109,Rất đáng tiền,1
+user_0049,Tôi hài lòng với dịch vụ,1
+user_0192,Sản phẩm kém chất lượng,0
+user_0114,Tôi hài lòng với dịch vụ,1
+user_0002,Tôi không hài lòng,0
+user_0025,Tôi không hài lòng,0
+user_0129,Không giống mô tả,0
+user_0070,Chất lượng tuyệt vời,1
+user_0165,Sản phẩm rất tốt,1
+user_0179,Tôi không hài lòng,0
+user_0161,Rất đáng tiền,1
+user_0008,Giao hàng chậm,0
+user_0156,Giao hàng chậm,0
+user_0045,Hỗ trợ khách hàng tuyệt vời,1
+user_0193,Dịch vụ tệ,0
+user_0010,Rất đáng tiền,1
+user_0183,Hỗ trợ khách hàng tuyệt vời,1
+user_0046,Sản phẩm kém chất lượng,0
+user_0022,Sản phẩm rất tốt,1
+user_0015,Hỗ trợ khách hàng tuyệt vời,1
+user_0016,Rất đáng tiền,1
+user_0072,Sản phẩm kém chất lượng,0
+user_0168,Dịch vụ tệ,0
+user_0086,Tôi không hài lòng,0
+user_0182,Rất đáng tiền,1
+user_0185,Không giống mô tả,0
+user_0004,Giao hàng chậm,0
+user_0107,Hỗ trợ không phản hồi,0
+user_0016,Rất đáng tiền,1
+user_0038,Dịch vụ tệ,0
+user_0045,Chất lượng tuyệt vời,1
+user_0156,Rất đáng tiền,1
+user_0105,Hỗ trợ khách hàng tuyệt vời,1
+user_0001,Rất đáng tiền,1
+user_0090,Nhanh chóng và chuyên nghiệp,1
+user_0146,Dịch vụ tệ,0
+user_0145,Dịch vụ tệ,0
+user_0030,Sản phẩm kém chất lượng,0
+user_0187,Chất lượng tuyệt vời,1
+user_0152,Dịch vụ tệ,0
+user_0197,Sản phẩm rất tốt,1
+user_0056,Giao hàng chậm,0
+user_0021,Sản phẩm kém chất lượng,0
+user_0079,Hỗ trợ không phản hồi,0
+user_0049,Hỗ trợ không phản hồi,0
+user_0034,Nhanh chóng và chuyên nghiệp,1
+user_0181,Chất lượng tuyệt vời,1
+user_0036,Giao hàng chậm,0
+user_0058,Tôi không hài lòng,0
+user_0052,Chất lượng tuyệt vời,1
+user_0067,Tôi không hài lòng,0
+user_0024,Rất đáng tiền,1
+user_0094,Hỗ trợ khách hàng tuyệt vời,1
+user_0134,Hỗ trợ khách hàng tuyệt vời,1
+user_0176,Dịch vụ tệ,0
+user_0150,Rất đáng tiền,1
+user_0146,Hỗ trợ khách hàng tuyệt vời,1
+user_0112,Hỗ trợ khách hàng tuyệt vời,1
+user_0074,Hỗ trợ khách hàng tuyệt vời,1
+user_0129,Hỗ trợ không phản hồi,0
+user_0069,Tôi hài lòng với dịch vụ,1
+user_0067,Chất lượng tuyệt vời,1
+user_0009,Không giống mô tả,0
+user_0169,Giao hàng chậm,0
+user_0036,Chất lượng tuyệt vời,1
+user_0096,Hỗ trợ không phản hồi,0
+user_0151,Tôi không hài lòng,0
+user_0180,Chất lượng tuyệt vời,1
+user_0003,Nhanh chóng và chuyên nghiệp,1
+user_0086,Sản phẩm rất tốt,1
+user_0048,Tôi không hài lòng,0
+user_0042,Tôi hài lòng với dịch vụ,1
+user_0193,Rất đáng tiền,1
+user_0117,Hỗ trợ không phản hồi,0
+user_0112,Giao hàng chậm,0
+user_0063,Chất lượng tuyệt vời,1
+user_0154,Hỗ trợ khách hàng tuyệt vời,1
+user_0103,Tôi hài lòng với dịch vụ,1
+user_0196,Không giống mô tả,0
+user_0028,Chất lượng tuyệt vời,1
+user_0148,Sản phẩm rất tốt,1
+user_0042,Tôi không hài lòng,0
+user_0153,Không giống mô tả,0
+user_0051,Không giống mô tả,0
+user_0193,Hỗ trợ khách hàng tuyệt vời,1
+user_0086,Dịch vụ tệ,0
+user_0024,Tôi hài lòng với dịch vụ,1
+user_0089,Tôi hài lòng với dịch vụ,1
+user_0118,Tôi hài lòng với dịch vụ,1
+user_0052,Tôi không hài lòng,0
+user_0079,Tôi hài lòng với dịch vụ,1
+user_0053,Hỗ trợ khách hàng tuyệt vời,1
+user_0063,Rất đáng tiền,1
+user_0199,Nhanh chóng và chuyên nghiệp,1
+user_0041,Nhanh chóng và chuyên nghiệp,1
+user_0141,Hỗ trợ không phản hồi,0
+user_0055,Hỗ trợ không phản hồi,0
+user_0097,Hỗ trợ không phản hồi,0
+user_0063,Dịch vụ tệ,0
+user_0100,Tôi hài lòng với dịch vụ,1
+user_0103,Tôi không hài lòng,0
+user_0173,Giao hàng chậm,0
+user_0153,Sản phẩm rất tốt,1
+user_0089,Hỗ trợ khách hàng tuyệt vời,1
+user_0151,Rất đáng tiền,1
+user_0046,Tôi không hài lòng,0
+user_0093,Sản phẩm rất tốt,1
+user_0157,Giao hàng chậm,0
+user_0020,Sản phẩm kém chất lượng,0
+user_0128,Tôi hài lòng với dịch vụ,1
+user_0078,Chất lượng tuyệt vời,1
+user_0099,Giao hàng chậm,0
+user_0039,Nhanh chóng và chuyên nghiệp,1
+user_0173,Dịch vụ tệ,0
+user_0067,Giao hàng chậm,0
+user_0046,Hỗ trợ khách hàng tuyệt vời,1
+user_0133,Giao hàng chậm,0
+user_0022,Hỗ trợ khách hàng tuyệt vời,1
+user_0026,Giao hàng chậm,0
+user_0004,Tôi hài lòng với dịch vụ,1
+user_0148,Hỗ trợ không phản hồi,0
+user_0117,Hỗ trợ khách hàng tuyệt vời,1
+user_0172,Sản phẩm rất tốt,1
+user_0078,Hỗ trợ khách hàng tuyệt vời,1
+user_0163,Nhanh chóng và chuyên nghiệp,1
+user_0129,Nhanh chóng và chuyên nghiệp,1
+user_0183,Rất đáng tiền,1
+user_0094,Tôi hài lòng với dịch vụ,1
+user_0109,Giao hàng chậm,0
+user_0173,Sản phẩm rất tốt,1
+user_0087,Hỗ trợ không phản hồi,0
+user_0152,Rất đáng tiền,1
+user_0158,Giao hàng chậm,0
+user_0112,Chất lượng tuyệt vời,1
+user_0011,Nhanh chóng và chuyên nghiệp,1
+user_0118,Rất đáng tiền,1
+user_0176,Nhanh chóng và chuyên nghiệp,1
+user_0087,Dịch vụ tệ,0
+user_0139,Chất lượng tuyệt vời,1
+user_0092,Nhanh chóng và chuyên nghiệp,1
+user_0084,Sản phẩm rất tốt,1
+user_0153,Hỗ trợ khách hàng tuyệt vời,1
+user_0010,Giao hàng chậm,0
+user_0064,Rất đáng tiền,1
+user_0025,Tôi hài lòng với dịch vụ,1
+user_0163,Chất lượng tuyệt vời,1
+user_0089,Hỗ trợ không phản hồi,0
+user_0159,Hỗ trợ khách hàng tuyệt vời,1
+user_0135,Dịch vụ tệ,0
+user_0020,Sản phẩm rất tốt,1
+user_0038,Hỗ trợ không phản hồi,0
+user_0164,Dịch vụ tệ,0
+user_0098,Hỗ trợ không phản hồi,0
+user_0021,Hỗ trợ khách hàng tuyệt vời,1
+user_0192,Nhanh chóng và chuyên nghiệp,1
+user_0006,Hỗ trợ khách hàng tuyệt vời,1
+user_0066,Hỗ trợ không phản hồi,0
+user_0021,Giao hàng chậm,0
+user_0030,Không giống mô tả,0
+user_0067,Không giống mô tả,0
+user_0132,Sản phẩm kém chất lượng,0
+user_0178,Tôi không hài lòng,0
+user_0147,Nhanh chóng và chuyên nghiệp,1
+user_0071,Sản phẩm kém chất lượng,0
+user_0071,Dịch vụ tệ,0
+user_0155,Tôi hài lòng với dịch vụ,1
+user_0174,Sản phẩm rất tốt,1
+user_0105,Nhanh chóng và chuyên nghiệp,1
+user_0169,Chất lượng tuyệt vời,1
+user_0119,Hỗ trợ không phản hồi,0
+user_0082,Tôi hài lòng với dịch vụ,1
+user_0005,Sản phẩm kém chất lượng,0
+user_0017,Hỗ trợ không phản hồi,0
+user_0183,Giao hàng chậm,0
+user_0151,Rất đáng tiền,1
+user_0085,Giao hàng chậm,0
+user_0143,Chất lượng tuyệt vời,1
+user_0082,Nhanh chóng và chuyên nghiệp,1
+user_0039,Hỗ trợ khách hàng tuyệt vời,1
+user_0128,Hỗ trợ khách hàng tuyệt vời,1
+user_0044,Tôi không hài lòng,0
+user_0104,Rất đáng tiền,1
+user_0021,Không giống mô tả,0
+user_0089,Hỗ trợ khách hàng tuyệt vời,1
+user_0136,Chất lượng tuyệt vời,1
+user_0193,Hỗ trợ khách hàng tuyệt vời,1
+user_0120,Rất đáng tiền,1
+user_0150,Chất lượng tuyệt vời,1
+user_0145,Sản phẩm rất tốt,1
+user_0193,Không giống mô tả,0
+user_0191,Tôi hài lòng với dịch vụ,1
+user_0097,Sản phẩm kém chất lượng,0
+user_0097,Dịch vụ tệ,0
+user_0025,Tôi hài lòng với dịch vụ,1
+user_0029,Sản phẩm kém chất lượng,0
+user_0041,Hỗ trợ không phản hồi,0
+user_0103,Tôi không hài lòng,0
+user_0193,Rất đáng tiền,1
+user_0072,Chất lượng tuyệt vời,1
+user_0162,Hỗ trợ khách hàng tuyệt vời,1
+user_0163,Tôi không hài lòng,0
+user_0129,Giao hàng chậm,0
+user_0058,Giao hàng chậm,0
+user_0194,Nhanh chóng và chuyên nghiệp,1
+user_0041,Sản phẩm kém chất lượng,0
+user_0103,Rất đáng tiền,1
+user_0086,Hỗ trợ không phản hồi,0
+user_0045,Dịch vụ tệ,0
+user_0099,Giao hàng chậm,0
+user_0108,Hỗ trợ khách hàng tuyệt vời,1
+user_0008,Sản phẩm kém chất lượng,0
+user_0157,Dịch vụ tệ,0
+user_0154,Giao hàng chậm,0
+user_0006,Tôi hài lòng với dịch vụ,1
+user_0043,Giao hàng chậm,0
+user_0176,Chất lượng tuyệt vời,1
+user_0006,Hỗ trợ không phản hồi,0
+user_0100,Sản phẩm kém chất lượng,0
+user_0042,Hỗ trợ khách hàng tuyệt vời,1
+user_0062,Hỗ trợ khách hàng tuyệt vời,1
+user_0052,Chất lượng tuyệt vời,1
+user_0017,Sản phẩm kém chất lượng,0
+user_0148,Tôi hài lòng với dịch vụ,1
+user_0176,Sản phẩm kém chất lượng,0
+user_0046,Không giống mô tả,0
+user_0165,Rất đáng tiền,1
+user_0085,Sản phẩm kém chất lượng,0
+user_0063,Sản phẩm rất tốt,1
+user_0002,Hỗ trợ không phản hồi,0
+user_0174,Rất đáng tiền,1
+user_0121,Dịch vụ tệ,0
+user_0107,Hỗ trợ không phản hồi,0
+user_0138,Rất đáng tiền,1
+user_0166,Hỗ trợ không phản hồi,0
+user_0007,Hỗ trợ khách hàng tuyệt vời,1
+user_0016,Nhanh chóng và chuyên nghiệp,1
+user_0186,Tôi không hài lòng,0
+user_0103,Không giống mô tả,0
+user_0162,Giao hàng chậm,0
+user_0032,Chất lượng tuyệt vời,1
+user_0195,Dịch vụ tệ,0
+user_0185,Nhanh chóng và chuyên nghiệp,1
+user_0169,Tôi hài lòng với dịch vụ,1
+user_0124,Sản phẩm rất tốt,1
+user_0085,Dịch vụ tệ,0
+user_0118,Giao hàng chậm,0
+user_0193,Chất lượng tuyệt vời,1
+user_0088,Nhanh chóng và chuyên nghiệp,1
+user_0085,Hỗ trợ không phản hồi,0
+user_0067,Không giống mô tả,0
+user_0010,Sản phẩm kém chất lượng,0
+user_0134,Tôi hài lòng với dịch vụ,1
+user_0095,Hỗ trợ không phản hồi,0
+user_0075,Hỗ trợ khách hàng tuyệt vời,1
+user_0041,Tôi không hài lòng,0
+user_0122,Hỗ trợ không phản hồi,0
+user_0076,Hỗ trợ khách hàng tuyệt vời,1
+user_0033,Chất lượng tuyệt vời,1
+user_0099,Tôi hài lòng với dịch vụ,1
+user_0008,Không giống mô tả,0
+user_0078,Sản phẩm rất tốt,1
+user_0067,Rất đáng tiền,1
+user_0191,Không giống mô tả,0
+user_0104,Tôi hài lòng với dịch vụ,1
+user_0089,Không giống mô tả,0
+user_0129,Chất lượng tuyệt vời,1
+user_0097,Giao hàng chậm,0
+user_0166,Rất đáng tiền,1
+user_0124,Nhanh chóng và chuyên nghiệp,1
+user_0004,Dịch vụ tệ,0
+user_0088,Tôi hài lòng với dịch vụ,1
+user_0058,Rất đáng tiền,1
+user_0200,Dịch vụ tệ,0
+user_0167,Nhanh chóng và chuyên nghiệp,1
+user_0118,Hỗ trợ không phản hồi,0
+user_0004,Không giống mô tả,0
+user_0059,Tôi không hài lòng,0
+user_0171,Hỗ trợ khách hàng tuyệt vời,1
+user_0026,Không giống mô tả,0
+user_0018,Rất đáng tiền,1
+user_0190,Dịch vụ tệ,0
+user_0015,Rất đáng tiền,1
+user_0064,Hỗ trợ khách hàng tuyệt vời,1
+user_0047,Hỗ trợ không phản hồi,0
+user_0063,Hỗ trợ khách hàng tuyệt vời,1
+user_0117,Rất đáng tiền,1
+user_0069,Dịch vụ tệ,0
+user_0191,Sản phẩm rất tốt,1
+user_0034,Dịch vụ tệ,0
+user_0054,Rất đáng tiền,1
+user_0195,Giao hàng chậm,0
+user_0026,Dịch vụ tệ,0
+user_0082,Dịch vụ tệ,0
+user_0051,Nhanh chóng và chuyên nghiệp,1
+user_0022,Sản phẩm rất tốt,1
+user_0139,Không giống mô tả,0
+user_0125,Sản phẩm rất tốt,1
+user_0149,Sản phẩm rất tốt,1
+user_0185,Hỗ trợ không phản hồi,0
+user_0050,Hỗ trợ không phản hồi,0
+user_0158,Dịch vụ tệ,0
+user_0065,Không giống mô tả,0
+user_0070,Tôi hài lòng với dịch vụ,1
+user_0085,Không giống mô tả,0
+user_0073,Tôi không hài lòng,0
+user_0068,Sản phẩm kém chất lượng,0
+user_0088,Rất đáng tiền,1
